@@ -166,3 +166,5 @@ void QConfigurationDialog::addConfigurationWidget(QWidget *widget, const QString
 }
 
 }
+
+// tune-pass-0
