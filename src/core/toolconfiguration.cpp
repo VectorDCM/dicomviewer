@@ -32,3 +32,5 @@ bool ToolConfiguration::containsValue(const QString &attributeName)
 }
 
 }
+
+// tune-pass-2

@@ -204,3 +204,5 @@ void VoxelInformationTool::computeCaptionAttachmentPointAndTextAlignment(double 
 }
 
 }
+
+// tune-pass-2
