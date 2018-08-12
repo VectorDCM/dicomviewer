@@ -4,3 +4,4 @@ Initial project import and baseline modules.
 - 2018-08-06 21:29 [vectordcm] feat: add helper utility for study workflows
 - 2018-08-09 10:49 [vectordcm] fix: resolve edge case in image loading flow
 - 2018-08-10 12:46 [vectordcm] feat: add viewer interaction refinement
+- 2018-08-12 14:59 [wangmeddev] feat: add viewer interaction refinement
