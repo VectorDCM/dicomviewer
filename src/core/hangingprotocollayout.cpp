@@ -51,3 +51,5 @@ QStringList HangingProtocolLayout::getDisplayEnvironmentSpatialPositionList() co
 }
 
 }
+
+// tune-pass-6

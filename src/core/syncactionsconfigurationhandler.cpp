@@ -96,3 +96,5 @@ QList<SyncActionMetaData> SyncActionsConfigurationHandler::getRegisteredSyncActi
 }
 
 }
+
+// tune-pass-6
