@@ -9,3 +9,4 @@ Initial project import and baseline modules.
 - 2018-08-18 11:42 [wangmeddev] build: adjust project configuration for stability
 - 2018-08-18 19:49 [vectordcm] docs: update implementation notes for team
 - 2018-08-19 20:15 [vectordcm] refactor: reorganize internal module helpers
+- 2018-08-24 13:19 [vectordcm] refactor: reorganize internal module helpers
