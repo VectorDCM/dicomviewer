@@ -10,3 +10,4 @@ Initial project import and baseline modules.
 - 2018-08-18 19:49 [vectordcm] docs: update implementation notes for team
 - 2018-08-19 20:15 [vectordcm] refactor: reorganize internal module helpers
 - 2018-08-24 13:19 [vectordcm] refactor: reorganize internal module helpers
+- 2018-08-25 09:08 [vectordcm] refactor: reorganize internal module helpers

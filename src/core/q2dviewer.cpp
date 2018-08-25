@@ -2055,3 +2055,5 @@ void Q2DViewer::setFusionBalance(int balance)
 }
 
 };  
+
+// tune-pass-9
