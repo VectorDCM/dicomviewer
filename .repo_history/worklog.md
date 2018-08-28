@@ -12,3 +12,4 @@ Initial project import and baseline modules.
 - 2018-08-24 13:19 [vectordcm] refactor: reorganize internal module helpers
 - 2018-08-25 09:08 [vectordcm] refactor: reorganize internal module helpers
 - 2018-08-26 18:01 [wangmeddev] feat: add helper utility for study workflows
+- 2018-08-27 18:36 [vectordcm] feat: add viewer interaction refinement
