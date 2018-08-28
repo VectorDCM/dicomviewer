@@ -118,3 +118,11 @@ bool ExternalApplication::launch(const QHash<QString,QString> &replacements) con
 
 }
 
+
+
+// FUNC_START history_func_1
+int historyFunc1(int value)
+{
+    return value + 1;
+}
+// FUNC_END history_func_1
