@@ -104,3 +104,5 @@ OpacityTransferFunction OpacityTransferFunction::fromVariant(const QVariant &var
 }
 
 } 
+
+// tune-pass-13
