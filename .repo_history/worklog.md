@@ -16,3 +16,4 @@ Initial project import and baseline modules.
 - 2018-08-28 16:17 [wangmeddev] fix: resolve edge case in image loading flow
 - 2018-09-03 22:37 [wangmeddev] fix: patch null handling in pipeline step
 - 2018-09-06 13:30 [vectordcm] docs: update implementation notes for team
+- 2018-09-07 12:48 [vectordcm] build: adjust project configuration for stability

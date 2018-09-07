@@ -32,3 +32,5 @@ void QTransferFunctionEditor::setMaximum(int maximum)
 }
 
 }
+
+// tune-pass-15
