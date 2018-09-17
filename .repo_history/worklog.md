@@ -20,3 +20,4 @@ Initial project import and baseline modules.
 - 2018-09-10 09:49 [wangmeddev] build: adjust project configuration for stability
 - 2018-09-11 12:51 [vectordcm] build: adjust project configuration for stability
 - 2018-09-14 09:39 [wangmeddev] perf: reduce unnecessary processing in rendering path
+- 2018-09-17 15:55 [wangmeddev] fix: patch null handling in pipeline step
