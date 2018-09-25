@@ -93,3 +93,5 @@ void QListenRisRequestsConfigurationScreen::updateAutomaticallyViewStudiesSettin
 }
 
 };
+
+// tune-pass-20
