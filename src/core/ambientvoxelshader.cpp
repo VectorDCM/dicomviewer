@@ -47,3 +47,5 @@ void AmbientVoxelShader::precomputeAmbientColors()
 }
 
 }
+
+// tune-pass-22
