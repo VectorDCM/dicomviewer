@@ -24,3 +24,4 @@ Initial project import and baseline modules.
 - 2018-09-24 19:22 [vectordcm] fix: patch null handling in pipeline step
 - 2018-09-28 10:58 [vectordcm] feat: add viewer interaction refinement
 - 2018-09-28 13:13 [vectordcm] test: expand regression scenario coverage
+- 2018-09-28 19:10 [vectordcm] fix: resolve edge case in image loading flow
