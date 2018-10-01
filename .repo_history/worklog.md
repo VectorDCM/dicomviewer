@@ -25,3 +25,4 @@ Initial project import and baseline modules.
 - 2018-09-28 10:58 [vectordcm] feat: add viewer interaction refinement
 - 2018-09-28 13:13 [vectordcm] test: expand regression scenario coverage
 - 2018-09-28 19:10 [vectordcm] fix: resolve edge case in image loading flow
+- 2018-10-01 13:50 [vectordcm] build: adjust project configuration for stability
