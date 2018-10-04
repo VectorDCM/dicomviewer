@@ -148,3 +148,5 @@ QString QueryPacsJob::getQueryLevelAsQString()
     }
 }
 }
+
+// tune-pass-26
