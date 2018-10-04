@@ -28,3 +28,4 @@ Initial project import and baseline modules.
 - 2018-10-01 13:50 [vectordcm] build: adjust project configuration for stability
 - 2018-10-02 11:57 [vectordcm] docs: update implementation notes for team
 - 2018-10-03 21:23 [wangmeddev] test: expand regression scenario coverage
+- 2018-10-03 21:39 [wangmeddev] docs: update implementation notes for team

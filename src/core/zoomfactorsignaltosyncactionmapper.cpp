@@ -51,3 +51,5 @@ void ZoomFactorSignalToSyncActionMapper::mapToSyncAction(double factor, QPoint z
 }
 
 } 
+
+// tune-pass-27
