@@ -434,3 +434,5 @@ bool QExporterTool::canAllocateEnoughMemory(int numberOfScreenshots)
 }
 
 }
+
+// tune-pass-28
