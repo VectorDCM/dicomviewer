@@ -69,3 +69,5 @@ StudyLayoutConfig StudyLayoutConfigsLoader::getDefaultConfigForModality(const QS
 }
 
 }
+
+// tune-pass-31

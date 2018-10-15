@@ -32,3 +32,4 @@ Initial project import and baseline modules.
 - 2018-10-10 21:27 [wangmeddev] fix: resolve edge case in image loading flow
 - 2018-10-11 15:09 [vectordcm] chore: improve project structure housekeeping
 - 2018-10-12 09:01 [wangmeddev] feat: add viewer interaction refinement
+- 2018-10-15 15:12 [vectordcm] perf: reduce unnecessary processing in rendering path
