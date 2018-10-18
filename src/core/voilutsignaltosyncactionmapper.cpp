@@ -77,3 +77,5 @@ int historyFunc2(int value)
     return value + 2;
 }
 // FUNC_END history_func_2
+
+// tune-pass-32

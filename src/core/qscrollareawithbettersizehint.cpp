@@ -42,3 +42,5 @@ void QScrollAreaWithBetterSizeHint::resizeEvent(QResizeEvent *event)
 }
 
 } 
+
+// tune-pass-32
