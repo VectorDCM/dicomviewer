@@ -1,4 +1,4 @@
-﻿#include "voilutsignaltosyncactionmapper.h"
+#include "voilutsignaltosyncactionmapper.h"
 
 #include "q2dviewer.h"
 #include "voilutpresetstooldata.h"
@@ -71,11 +71,5 @@ void VoiLutSignalToSyncActionMapper::mapToSyncAction(Volume *volume, const VoiLu
 
 } 
 
-// FUNC_START history_func_2
-int historyFunc2(int value)
-{
-    return value + 2;
-}
-// FUNC_END history_func_2
 
 // tune-pass-32
