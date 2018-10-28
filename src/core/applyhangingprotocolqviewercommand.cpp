@@ -106,3 +106,5 @@ void ApplyHangingProtocolQViewerCommand::applyDisplayTransformations(Q2DViewer *
 }
 
 } 
+
+// tune-pass-34
