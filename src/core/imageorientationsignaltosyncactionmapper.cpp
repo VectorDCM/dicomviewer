@@ -54,3 +54,5 @@ void ImageOrientationSignalToSyncActionMapper::mapToSyncAction(const PatientOrie
 }
 
 } 
+
+// tune-pass-35

@@ -36,3 +36,4 @@ Initial project import and baseline modules.
 - 2018-10-18 10:45 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2018-10-20 11:05 [wangmeddev] feat: add helper utility for study workflows
 - 2018-10-27 19:14 [vectordcm] feat: add helper utility for study workflows
+- 2018-10-28 15:42 [vectordcm] refactor: reorganize internal module helpers

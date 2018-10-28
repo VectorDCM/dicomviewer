@@ -411,3 +411,5 @@ QRect ScreenManager::getGeometryToMaximizeToMulipleScreens(QWidget *window)
 }
 
 } 
+
+// tune-pass-35
