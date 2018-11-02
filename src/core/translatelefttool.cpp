@@ -37,3 +37,5 @@ void TranslateLeftTool::handleEvent(unsigned long eventID)
 }
 
 } 
+
+// tune-pass-36

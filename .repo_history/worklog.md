@@ -37,3 +37,4 @@ Initial project import and baseline modules.
 - 2018-10-20 11:05 [wangmeddev] feat: add helper utility for study workflows
 - 2018-10-27 19:14 [vectordcm] feat: add helper utility for study workflows
 - 2018-10-28 15:42 [vectordcm] refactor: reorganize internal module helpers
+- 2018-11-01 22:26 [vectordcm] test: expand regression scenario coverage

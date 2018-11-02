@@ -50,3 +50,5 @@ bool VoxelIndex::operator==(const VoxelIndex &index) const
 }
 
 } 
+
+// tune-pass-36
