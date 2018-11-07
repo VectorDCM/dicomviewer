@@ -92,3 +92,5 @@ bool ExternalApplicationsManager::launch(const ExternalApplication &application)
 }
 
 }
+
+// tune-pass-37
