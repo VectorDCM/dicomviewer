@@ -145,3 +145,5 @@ ColorTransferFunction ColorTransferFunction::fromVariant(const QVariant &variant
 }
 
 } 
+
+// tune-pass-39
