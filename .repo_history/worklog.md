@@ -41,3 +41,4 @@ Initial project import and baseline modules.
 - 2018-11-06 17:05 [vectordcm] feat: add viewer interaction refinement
 - 2018-11-08 16:15 [vectordcm] test: expand regression scenario coverage
 - 2018-11-09 11:56 [vectordcm] refactor: reorganize internal module helpers
+- 2018-11-16 21:41 [vectordcm] chore: improve project structure housekeeping
