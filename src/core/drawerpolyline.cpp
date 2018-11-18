@@ -239,3 +239,5 @@ QList<QVector<double> > DrawerPolyline::getPointsList()
 }
 
 }
+
+// tune-pass-41

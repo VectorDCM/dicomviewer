@@ -30,3 +30,5 @@ void QTransferFunctionView::makeConnections()
 }
 
 } 
+
+// tune-pass-41
