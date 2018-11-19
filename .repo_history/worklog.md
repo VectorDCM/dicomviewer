@@ -43,3 +43,4 @@ Initial project import and baseline modules.
 - 2018-11-09 11:56 [vectordcm] refactor: reorganize internal module helpers
 - 2018-11-16 21:41 [vectordcm] chore: improve project structure housekeeping
 - 2018-11-18 12:08 [vectordcm] refactor: reorganize internal module helpers
+- 2018-11-18 17:45 [wangmeddev] refactor: reorganize internal module helpers
