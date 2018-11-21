@@ -67,3 +67,5 @@ QString NMROIDataPrinter::getFormattedDataString() const
 }
 
 } 
+
+// tune-pass-45
