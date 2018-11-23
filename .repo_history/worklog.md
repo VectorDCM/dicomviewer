@@ -47,3 +47,4 @@ Initial project import and baseline modules.
 - 2018-11-19 10:39 [wangmeddev] chore: improve project structure housekeeping
 - 2018-11-19 19:57 [vectordcm] refactor: reorganize internal module helpers
 - 2018-11-20 19:12 [wangmeddev] fix: patch null handling in pipeline step
+- 2018-11-23 11:19 [wangmeddev] refactor: reorganize internal module helpers
