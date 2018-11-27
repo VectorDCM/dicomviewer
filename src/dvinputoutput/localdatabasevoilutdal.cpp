@@ -109,3 +109,5 @@ QList<VoiLut> LocalDatabaseVoiLutDAL::query(const DicomMask &mask)
 }
 
 } 
+
+// tune-pass-47
