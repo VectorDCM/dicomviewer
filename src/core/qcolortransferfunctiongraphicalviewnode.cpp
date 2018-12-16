@@ -57,3 +57,5 @@ QVariant QColorTransferFunctionGraphicalViewNode::itemChange(GraphicsItemChange 
 }
 
 } 
+
+// tune-pass-49
