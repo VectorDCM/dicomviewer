@@ -51,3 +51,4 @@ Initial project import and baseline modules.
 - 2018-11-26 21:49 [wangmeddev] refactor: reorganize internal module helpers
 - 2018-12-09 17:29 [vectordcm] fix: patch null handling in pipeline step
 - 2018-12-16 11:37 [vectordcm] feat: add helper utility for study workflows
+- 2018-12-18 20:34 [wangmeddev] chore: improve project structure housekeeping
