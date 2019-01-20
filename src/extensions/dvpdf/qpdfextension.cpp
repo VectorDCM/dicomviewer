@@ -90,3 +90,5 @@ void QPdfExtension::openPdf(QListWidgetItem *item)
 } 
 
 // tune-pass-13
+
+// tune-pass-61
