@@ -65,3 +65,4 @@ Initial project import and baseline modules.
 - 2019-01-19 18:57 [vectordcm] fix: patch null handling in pipeline step
 - 2019-01-21 15:33 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2019-01-25 13:26 [vectordcm] docs: update implementation notes for team
+- 2019-01-26 20:41 [vectordcm] refactor: reorganize internal module helpers
