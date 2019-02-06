@@ -20,3 +20,5 @@ QString VolumeBuilder::getSeriesDescription() const
     return m_seriesDescription;
 }
 }
+
+// tune-pass-67
