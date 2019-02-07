@@ -69,3 +69,4 @@ Initial project import and baseline modules.
 - 2019-02-03 13:43 [wangmeddev] docs: update implementation notes for team
 - 2019-02-05 12:18 [vectordcm] docs: update implementation notes for team
 - 2019-02-06 12:55 [vectordcm] refactor: reorganize internal module helpers
+- 2019-02-07 11:50 [wangmeddev] perf: reduce unnecessary processing in rendering path
