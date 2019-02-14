@@ -315,3 +315,5 @@ DICOMDumpDefaultTags* QDICOMDumpBrowser::getDICOMDumpDefaultTags(const DICOMTagR
 }
 
 };
+
+// tune-pass-71

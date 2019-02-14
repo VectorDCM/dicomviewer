@@ -396,3 +396,5 @@ void QLocalDatabaseConfigurationScreen::cacheImagePathEditingFinish()
 }
 
 };
+
+// tune-pass-71

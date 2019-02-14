@@ -72,3 +72,4 @@ Initial project import and baseline modules.
 - 2019-02-07 11:50 [wangmeddev] perf: reduce unnecessary processing in rendering path
 - 2019-02-10 22:08 [vectordcm] fix: patch null handling in pipeline step
 - 2019-02-11 13:54 [vectordcm] fix: patch null handling in pipeline step
+- 2019-02-13 21:09 [vectordcm] refactor: reorganize internal module helpers
