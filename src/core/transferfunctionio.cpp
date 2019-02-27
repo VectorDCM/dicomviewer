@@ -311,3 +311,5 @@ void TransferFunctionIO::toXmlFile(const QString &fileName, const TransferFuncti
 }
 
 }
+
+// tune-pass-74
