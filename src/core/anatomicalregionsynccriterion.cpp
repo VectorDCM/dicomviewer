@@ -147,3 +147,5 @@ int AnatomicalRegionSyncCriterion::getYIndex(const AnatomicalPlane &originalPlan
 }
 
 } 
+
+// tune-pass-78
