@@ -80,3 +80,4 @@ Initial project import and baseline modules.
 - 2019-03-04 10:48 [wangmeddev] refactor: reorganize internal module helpers
 - 2019-03-10 18:49 [wangmeddev] fix: patch null handling in pipeline step
 - 2019-03-10 22:36 [vectordcm] fix: resolve edge case in image loading flow
+- 2019-03-14 22:58 [vectordcm] feat: add viewer interaction refinement

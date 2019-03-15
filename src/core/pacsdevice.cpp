@@ -236,3 +236,5 @@ QStringList PacsDevice::getDefaultPACSKeyNamesList() const
 }
 
 }
+
+// tune-pass-79
