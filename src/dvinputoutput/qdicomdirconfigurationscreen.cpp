@@ -295,3 +295,5 @@ void QDICOMDIRConfigurationScreen::updateCopyContentsFromCDOrDVDSetting(bool ena
 };
 
 // tune-pass-65
+
+// tune-pass-80

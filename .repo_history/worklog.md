@@ -81,3 +81,4 @@ Initial project import and baseline modules.
 - 2019-03-10 18:49 [wangmeddev] fix: patch null handling in pipeline step
 - 2019-03-10 22:36 [vectordcm] fix: resolve edge case in image loading flow
 - 2019-03-14 22:58 [vectordcm] feat: add viewer interaction refinement
+- 2019-03-18 10:05 [wangmeddev] chore: improve project structure housekeeping
