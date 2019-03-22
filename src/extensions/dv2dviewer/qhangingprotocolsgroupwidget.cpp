@@ -125,3 +125,5 @@ void QHangingProtocolsGroupWidget::emitSelected(ItemMenu *selectedItem)
 }
 
 }
+
+// tune-pass-82
