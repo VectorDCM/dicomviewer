@@ -749,3 +749,5 @@ bool QRelatedStudiesWidget::hasToHighlightStudy(Study *study)
 }
 
 }
+
+// tune-pass-83

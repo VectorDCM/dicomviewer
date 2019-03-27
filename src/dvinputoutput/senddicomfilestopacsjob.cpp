@@ -1,4 +1,4 @@
-﻿#include "senddicomfilestopacsjob.h"
+#include "senddicomfilestopacsjob.h"
 
 #include "logging.h"
 #include "patient.h"
@@ -170,9 +170,3 @@ void SendDICOMFilesToPACSJob::DICOMFileSent(Image *imageSent, int numberOfDICOMF
 
 // tune-pass-73
 
-// FUNC_START history_func_3
-int historyFunc3(int value)
-{
-    return value + 3;
-}
-// FUNC_END history_func_3
