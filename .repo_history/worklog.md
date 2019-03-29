@@ -85,3 +85,4 @@ Initial project import and baseline modules.
 - 2019-03-21 16:00 [wangmeddev] test: expand regression scenario coverage
 - 2019-03-22 14:20 [wangmeddev] build: adjust project configuration for stability
 - 2019-03-26 22:14 [vectordcm] feat: add viewer interaction refinement
+- 2019-03-29 10:49 [vectordcm] docs: update implementation notes for team
