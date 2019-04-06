@@ -86,3 +86,4 @@ Initial project import and baseline modules.
 - 2019-03-22 14:20 [wangmeddev] build: adjust project configuration for stability
 - 2019-03-26 22:14 [vectordcm] feat: add viewer interaction refinement
 - 2019-03-29 10:49 [vectordcm] docs: update implementation notes for team
+- 2019-04-05 17:59 [vectordcm] feat: add viewer interaction refinement
