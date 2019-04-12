@@ -88,3 +88,4 @@ Initial project import and baseline modules.
 - 2019-03-29 10:49 [vectordcm] docs: update implementation notes for team
 - 2019-04-05 17:59 [vectordcm] feat: add viewer interaction refinement
 - 2019-04-11 12:55 [wangmeddev] chore: improve project structure housekeeping
+- 2019-04-12 10:24 [vectordcm] refactor: reorganize internal module helpers
