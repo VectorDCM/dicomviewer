@@ -91,3 +91,4 @@ Initial project import and baseline modules.
 - 2019-04-12 10:24 [vectordcm] refactor: reorganize internal module helpers
 - 2019-04-13 10:10 [vectordcm] refactor: reorganize internal module helpers
 - 2019-04-14 16:59 [vectordcm] fix: patch null handling in pipeline step
+- 2019-04-19 11:58 [vectordcm] fix: patch null handling in pipeline step
