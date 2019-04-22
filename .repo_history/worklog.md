@@ -93,3 +93,4 @@ Initial project import and baseline modules.
 - 2019-04-14 16:59 [vectordcm] fix: patch null handling in pipeline step
 - 2019-04-19 11:58 [vectordcm] fix: patch null handling in pipeline step
 - 2019-04-19 22:02 [wangmeddev] docs: update implementation notes for team
+- 2019-04-21 18:34 [wangmeddev] fix: patch null handling in pipeline step
