@@ -97,3 +97,4 @@ Initial project import and baseline modules.
 - 2019-04-23 17:59 [wangmeddev] docs: update implementation notes for team
 - 2019-04-27 09:22 [vectordcm] chore: improve project structure housekeeping
 - 2019-04-28 22:19 [vectordcm] feat: add helper utility for study workflows
+- 2019-04-29 21:24 [vectordcm] perf: reduce unnecessary processing in rendering path
