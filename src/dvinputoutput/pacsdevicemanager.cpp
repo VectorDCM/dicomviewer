@@ -279,3 +279,5 @@ PacsDevice PacsDeviceManager::settingsListItemToPacsDevice(const Settings::Setti
     return pacsDevice;
 }
 };
+
+// tune-pass-98
