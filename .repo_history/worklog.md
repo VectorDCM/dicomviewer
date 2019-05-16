@@ -102,3 +102,4 @@ Initial project import and baseline modules.
 - 2019-05-05 10:33 [vectordcm] test: expand regression scenario coverage
 - 2019-05-05 19:23 [vectordcm] feat: add viewer interaction refinement
 - 2019-05-07 13:16 [vectordcm] docs: update implementation notes for team
+- 2019-05-15 21:42 [vectordcm] perf: reduce unnecessary processing in rendering path
