@@ -106,3 +106,4 @@ Initial project import and baseline modules.
 - 2019-05-17 14:37 [wangmeddev] fix: resolve edge case in image loading flow
 - 2019-05-17 21:03 [vectordcm] fix: patch null handling in pipeline step
 - 2019-05-24 21:09 [vectordcm] test: expand regression scenario coverage
+- 2019-05-30 22:56 [vectordcm] feat: add viewer interaction refinement
