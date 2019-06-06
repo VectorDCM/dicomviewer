@@ -108,3 +108,4 @@ Initial project import and baseline modules.
 - 2019-05-24 21:09 [vectordcm] test: expand regression scenario coverage
 - 2019-05-30 22:56 [vectordcm] feat: add viewer interaction refinement
 - 2019-06-04 13:44 [vectordcm] feat: add helper utility for study workflows
+- 2019-06-06 14:55 [vectordcm] fix: resolve edge case in image loading flow
