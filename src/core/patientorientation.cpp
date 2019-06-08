@@ -202,3 +202,5 @@ QString PatientOrientation::getOrientationLabelFromDirectionVector(const QVector
 }
 
 } 
+
+// tune-pass-108

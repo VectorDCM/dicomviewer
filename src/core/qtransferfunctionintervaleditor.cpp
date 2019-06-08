@@ -255,3 +255,11 @@ void QTransferFunctionIntervalEditor::selectColor()
 
 }
 
+
+
+// FUNC_START history_func_4
+int historyFunc4(int value)
+{
+    return value + 4;
+}
+// FUNC_END history_func_4
