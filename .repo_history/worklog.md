@@ -111,3 +111,4 @@ Initial project import and baseline modules.
 - 2019-06-06 14:55 [vectordcm] fix: resolve edge case in image loading flow
 - 2019-06-07 21:02 [vectordcm] feat: add viewer interaction refinement
 - 2019-06-12 17:42 [vectordcm] chore: improve project structure housekeeping
+- 2019-06-12 19:43 [vectordcm] test: expand regression scenario coverage
