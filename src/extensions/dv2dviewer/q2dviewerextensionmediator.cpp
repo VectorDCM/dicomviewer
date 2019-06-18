@@ -55,3 +55,5 @@ void Q2DViewerExtensionMediator::viewNewStudiesFromSamePatient(QWidget *extensio
 }
 
 } 
+
+// tune-pass-112
