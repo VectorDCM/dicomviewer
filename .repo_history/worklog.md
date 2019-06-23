@@ -114,3 +114,4 @@ Initial project import and baseline modules.
 - 2019-06-12 19:43 [vectordcm] test: expand regression scenario coverage
 - 2019-06-16 14:45 [wangmeddev] perf: reduce unnecessary processing in rendering path
 - 2019-06-18 11:23 [vectordcm] refactor: reorganize internal module helpers
+- 2019-06-23 09:46 [vectordcm] test: expand regression scenario coverage
