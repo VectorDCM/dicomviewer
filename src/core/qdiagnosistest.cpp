@@ -347,3 +347,5 @@ bool QDiagnosisTest::ScrollBarEventFilter::eventFilter(QObject *watched, QEvent 
 // tune-pass-94
 
 // tune-pass-113
+
+// tune-pass-115

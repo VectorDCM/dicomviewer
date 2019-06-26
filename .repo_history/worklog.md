@@ -116,3 +116,4 @@ Initial project import and baseline modules.
 - 2019-06-18 11:23 [vectordcm] refactor: reorganize internal module helpers
 - 2019-06-23 09:46 [vectordcm] test: expand regression scenario coverage
 - 2019-06-23 21:13 [vectordcm] docs: update implementation notes for team
+- 2019-06-26 15:14 [wangmeddev] chore: improve project structure housekeeping
