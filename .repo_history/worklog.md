@@ -118,3 +118,4 @@ Initial project import and baseline modules.
 - 2019-06-23 21:13 [vectordcm] docs: update implementation notes for team
 - 2019-06-26 15:14 [wangmeddev] chore: improve project structure housekeeping
 - 2019-07-02 22:54 [vectordcm] fix: resolve edge case in image loading flow
+- 2019-07-06 15:46 [vectordcm] docs: update implementation notes for team
