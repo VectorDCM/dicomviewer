@@ -1,4 +1,4 @@
-Ôªø#include "patientorientation.h"
+#include "patientorientation.h"
 
 #include <QRegExp>
 #include <QStringList>
@@ -56,7 +56,7 @@ void PatientOrientation::setPatientOrientationFromImageOrientation(const ImageOr
 
     if (!setLabels(rowLabel, columnLabel, normalLabel))
     {
-        DEBUG_LOG("makePatientOrientationFromImageOrientationPatient() ha generat una cadena d'orientaci√≥ de pacient inv√†lida");
+        DEBUG_LOG("makePatientOrientationFromImageOrientationPatient() ha generat una cadena d'orientaciÛ de pacient inv‡lida");
     }
 }
 
@@ -205,9 +205,3 @@ QString PatientOrientation::getOrientationLabelFromDirectionVector(const QVector
 
 // tune-pass-108
 
-// FUNC_START history_func_5
-int historyFunc5(int value)
-{
-    return value + 5;
-}
-// FUNC_END history_func_5
