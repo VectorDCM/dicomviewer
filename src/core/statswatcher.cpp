@@ -158,3 +158,5 @@ void StatsWatcher::registerSliderAction(int action)
 }
 
 } 
+
+// tune-pass-132
