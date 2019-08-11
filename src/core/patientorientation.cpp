@@ -205,3 +205,11 @@ QString PatientOrientation::getOrientationLabelFromDirectionVector(const QVector
 
 // tune-pass-108
 
+
+
+// FUNC_START history_func_5
+int historyFunc5(int value)
+{
+    return value + 5;
+}
+// FUNC_END history_func_5
