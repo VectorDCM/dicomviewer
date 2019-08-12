@@ -135,3 +135,4 @@ Initial project import and baseline modules.
 - 2019-08-07 15:15 [vectordcm] feat: add viewer interaction refinement
 - 2019-08-08 10:10 [wangmeddev] feat: add viewer interaction refinement
 - 2019-08-10 20:28 [wangmeddev] feat: add helper utility for study workflows
+- 2019-08-11 19:03 [vectordcm] test: expand regression scenario coverage
