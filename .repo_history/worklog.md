@@ -139,3 +139,4 @@ Initial project import and baseline modules.
 - 2019-08-15 10:03 [vectordcm] feat: add helper utility for study workflows
 - 2019-08-18 19:38 [wangmeddev] feat: add helper utility for study workflows
 - 2019-08-19 14:15 [wangmeddev] docs: update implementation notes for team
+- 2019-08-23 13:49 [vectordcm] feat: add helper utility for study workflows
