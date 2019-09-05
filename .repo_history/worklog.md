@@ -144,3 +144,4 @@ Initial project import and baseline modules.
 - 2019-08-26 15:47 [vectordcm] fix: resolve edge case in image loading flow
 - 2019-08-31 19:17 [vectordcm] build: adjust project configuration for stability
 - 2019-08-31 21:33 [vectordcm] build: adjust project configuration for stability
+- 2019-09-04 18:11 [vectordcm] perf: reduce unnecessary processing in rendering path
