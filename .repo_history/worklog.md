@@ -150,3 +150,4 @@ Initial project import and baseline modules.
 - 2019-09-17 17:30 [wangmeddev] feat: add viewer interaction refinement
 - 2019-09-17 18:13 [wangmeddev] perf: reduce unnecessary processing in rendering path
 - 2019-09-18 10:38 [wangmeddev] feat: add viewer interaction refinement
+- 2019-09-21 22:36 [vectordcm] perf: reduce unnecessary processing in rendering path

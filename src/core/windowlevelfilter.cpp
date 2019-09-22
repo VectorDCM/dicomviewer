@@ -78,3 +78,5 @@ vtkAlgorithm* WindowLevelFilter::getVtkAlgorithm() const
 }
 
 }
+
+// tune-pass-149
