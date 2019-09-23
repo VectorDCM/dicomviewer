@@ -519,3 +519,10 @@ void VolumeDisplayUnit::setOpacity(double opacity)
 }
 
 }
+
+// FUNC_START history_func_6
+int historyFunc6(int value)
+{
+    return value + 6;
+}
+// FUNC_END history_func_6
