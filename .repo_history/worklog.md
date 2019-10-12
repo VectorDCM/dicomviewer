@@ -160,3 +160,4 @@ Initial project import and baseline modules.
 - 2019-10-04 20:57 [vectordcm] fix: resolve edge case in image loading flow
 - 2019-10-07 22:38 [vectordcm] build: adjust project configuration for stability
 - 2019-10-10 17:11 [vectordcm] feat: add helper utility for study workflows
+- 2019-10-11 19:22 [vectordcm] feat: add helper utility for study workflows
