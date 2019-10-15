@@ -162,3 +162,4 @@ Initial project import and baseline modules.
 - 2019-10-10 17:11 [vectordcm] feat: add helper utility for study workflows
 - 2019-10-11 19:22 [vectordcm] feat: add helper utility for study workflows
 - 2019-10-13 22:36 [vectordcm] fix: patch null handling in pipeline step
+- 2019-10-14 19:32 [vectordcm] fix: resolve edge case in image loading flow
