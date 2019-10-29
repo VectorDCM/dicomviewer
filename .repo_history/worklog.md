@@ -166,3 +166,4 @@ Initial project import and baseline modules.
 - 2019-10-15 18:50 [wangmeddev] feat: add viewer interaction refinement
 - 2019-10-21 15:23 [vectordcm] chore: improve project structure housekeeping
 - 2019-10-28 14:35 [vectordcm] test: expand regression scenario coverage
+- 2019-10-29 15:38 [vectordcm] perf: reduce unnecessary processing in rendering path
