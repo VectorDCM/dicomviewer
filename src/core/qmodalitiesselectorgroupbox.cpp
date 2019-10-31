@@ -171,3 +171,5 @@ bool QModalitiesSelectorGroupBox::isAllModalitiesCheckBoxChecked() const
 }
 
 // tune-pass-114
+
+// tune-pass-166
