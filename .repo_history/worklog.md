@@ -172,3 +172,4 @@ Initial project import and baseline modules.
 - 2019-11-09 16:34 [vectordcm] feat: add helper utility for study workflows
 - 2019-11-14 14:28 [wangmeddev] build: adjust project configuration for stability
 - 2019-11-16 16:44 [vectordcm] refactor: reorganize internal module helpers
+- 2019-11-17 16:26 [vectordcm] docs: update implementation notes for team
