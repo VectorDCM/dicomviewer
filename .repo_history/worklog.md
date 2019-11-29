@@ -176,3 +176,4 @@ Initial project import and baseline modules.
 - 2019-11-20 09:33 [wangmeddev] perf: reduce unnecessary processing in rendering path
 - 2019-11-23 11:20 [wangmeddev] docs: update implementation notes for team
 - 2019-11-24 12:45 [vectordcm] chore: improve project structure housekeeping
+- 2019-11-29 14:34 [vectordcm] fix: patch null handling in pipeline step
