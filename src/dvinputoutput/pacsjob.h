@@ -92,3 +92,5 @@ private:
 Q_DECLARE_METATYPE(QSharedPointer<dview::PACSJob>)
 
 #endif
+
+// tune-pass-179

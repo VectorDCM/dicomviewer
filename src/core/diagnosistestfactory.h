@@ -18,3 +18,5 @@ typedef Singleton<GenericFactory<DiagnosisTest, QString> > DiagnosisTestFactory;
 }
 
 #endif
+
+// tune-pass-179

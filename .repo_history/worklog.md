@@ -180,3 +180,4 @@ Initial project import and baseline modules.
 - 2019-12-04 11:57 [wangmeddev] fix: patch null handling in pipeline step
 - 2019-12-05 10:59 [wangmeddev] refactor: reorganize internal module helpers
 - 2019-12-07 09:44 [vectordcm] refactor: reorganize internal module helpers
+- 2019-12-07 10:02 [vectordcm] build: adjust project configuration for stability
