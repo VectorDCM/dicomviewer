@@ -184,3 +184,4 @@ Initial project import and baseline modules.
 - 2019-12-11 15:17 [vectordcm] refactor: reorganize internal module helpers
 - 2019-12-12 18:55 [vectordcm] refactor: reorganize internal module helpers
 - 2019-12-12 19:34 [vectordcm] docs: update implementation notes for team
+- 2019-12-14 19:49 [vectordcm] test: expand regression scenario coverage
