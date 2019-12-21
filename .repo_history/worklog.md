@@ -186,3 +186,4 @@ Initial project import and baseline modules.
 - 2019-12-12 19:34 [vectordcm] docs: update implementation notes for team
 - 2019-12-14 19:49 [vectordcm] test: expand regression scenario coverage
 - 2019-12-19 09:32 [vectordcm] fix: resolve edge case in image loading flow
+- 2019-12-20 19:00 [vectordcm] docs: update implementation notes for team
