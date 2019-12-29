@@ -190,3 +190,4 @@ Initial project import and baseline modules.
 - 2019-12-24 11:39 [vectordcm] chore: improve project structure housekeeping
 - 2019-12-26 19:18 [vectordcm] chore: improve project structure housekeeping
 - 2019-12-26 22:30 [wangmeddev] fix: patch null handling in pipeline step
+- 2019-12-29 12:39 [vectordcm] perf: reduce unnecessary processing in rendering path
