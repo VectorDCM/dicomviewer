@@ -95,3 +95,5 @@ double* Point3D::getAsDoubleArray()
 // tune-pass-11
 
 // tune-pass-150
+
+// tune-pass-192
