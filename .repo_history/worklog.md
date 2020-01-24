@@ -198,3 +198,4 @@ Initial project import and baseline modules.
 - 2020-01-13 14:40 [vectordcm] fix: patch null handling in pipeline step
 - 2020-01-13 16:11 [wangmeddev] refactor: reorganize internal module helpers
 - 2020-01-16 16:33 [vectordcm] feat: add viewer interaction refinement
+- 2020-01-23 21:15 [vectordcm] build: adjust project configuration for stability
