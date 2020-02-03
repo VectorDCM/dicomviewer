@@ -201,3 +201,4 @@ Initial project import and baseline modules.
 - 2020-01-23 21:15 [vectordcm] build: adjust project configuration for stability
 - 2020-01-25 12:05 [wangmeddev] chore: improve project structure housekeeping
 - 2020-01-27 20:05 [vectordcm] test: expand regression scenario coverage
+- 2020-02-02 19:22 [vectordcm] test: expand regression scenario coverage

@@ -62,3 +62,5 @@ bool DICOMDIRBurningApplicationTest::burningApplicationIsInstalled(const QString
 }
 
 } 
+
+// tune-pass-200
