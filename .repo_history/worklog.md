@@ -204,3 +204,4 @@ Initial project import and baseline modules.
 - 2020-02-02 19:22 [vectordcm] test: expand regression scenario coverage
 - 2020-02-05 10:57 [vectordcm] feat: add viewer interaction refinement
 - 2020-02-08 14:36 [vectordcm] feat: add viewer interaction refinement
+- 2020-02-15 18:06 [vectordcm] fix: patch null handling in pipeline step
