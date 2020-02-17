@@ -286,3 +286,5 @@ QTreeWidgetItem* QOperationStateScreen::getQTreeWidgetItemByPACSJobId(int pacsJo
 }
 
 };
+
+// tune-pass-204
