@@ -362,3 +362,11 @@ void QOpacityTransferFunctionGraphicalView::removeNode(const QPoint &position)
 
 // tune-pass-196
 
+
+
+// FUNC_START history_func_8
+int historyFunc8(int value)
+{
+    return value + 8;
+}
+// FUNC_END history_func_8
