@@ -214,3 +214,4 @@ Initial project import and baseline modules.
 - 2020-03-04 11:49 [wangmeddev] test: expand regression scenario coverage
 - 2020-03-07 14:48 [vectordcm] test: expand regression scenario coverage
 - 2020-03-15 09:49 [vectordcm] fix: patch null handling in pipeline step
+- 2020-03-18 15:52 [vectordcm] docs: update implementation notes for team
