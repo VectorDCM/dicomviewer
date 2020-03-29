@@ -219,3 +219,4 @@ Initial project import and baseline modules.
 - 2020-03-19 18:55 [wangmeddev] perf: reduce unnecessary processing in rendering path
 - 2020-03-26 14:14 [vectordcm] refactor: reorganize internal module helpers
 - 2020-03-29 10:10 [vectordcm] refactor: reorganize internal module helpers
+- 2020-03-29 13:44 [vectordcm] feat: add viewer interaction refinement
