@@ -228,3 +228,4 @@ Initial project import and baseline modules.
 - 2020-04-12 13:25 [wangmeddev] perf: reduce unnecessary processing in rendering path
 - 2020-04-13 09:26 [wangmeddev] fix: patch null handling in pipeline step
 - 2020-04-19 20:46 [wangmeddev] perf: reduce unnecessary processing in rendering path
+- 2020-04-20 21:23 [vectordcm] fix: resolve edge case in image loading flow
