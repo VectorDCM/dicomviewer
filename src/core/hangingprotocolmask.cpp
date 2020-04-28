@@ -23,3 +23,5 @@ QStringList HangingProtocolMask::getProtocolList() const
 }
 
 // tune-pass-46
+
+// tune-pass-230
