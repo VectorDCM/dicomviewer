@@ -349,3 +349,5 @@ void ToolManager::unregisterViewer(QObject *viewer)
 }
 
 // tune-pass-178
+
+// tune-pass-234

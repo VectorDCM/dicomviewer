@@ -235,3 +235,4 @@ Initial project import and baseline modules.
 - 2020-05-01 11:12 [wangmeddev] chore: improve project structure housekeeping
 - 2020-05-06 17:55 [vectordcm] chore: improve project structure housekeeping
 - 2020-05-06 20:02 [wangmeddev] feat: add viewer interaction refinement
+- 2020-05-09 22:22 [vectordcm] fix: resolve edge case in image loading flow
