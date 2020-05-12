@@ -237,3 +237,4 @@ Initial project import and baseline modules.
 - 2020-05-06 20:02 [wangmeddev] feat: add viewer interaction refinement
 - 2020-05-09 22:22 [vectordcm] fix: resolve edge case in image loading flow
 - 2020-05-10 12:15 [vectordcm] fix: patch null handling in pipeline step
+- 2020-05-11 17:21 [vectordcm] perf: reduce unnecessary processing in rendering path
