@@ -239,3 +239,4 @@ Initial project import and baseline modules.
 - 2020-05-10 12:15 [vectordcm] fix: patch null handling in pipeline step
 - 2020-05-11 17:21 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2020-05-11 19:21 [vectordcm] build: adjust project configuration for stability
+- 2020-05-11 20:44 [vectordcm] build: adjust project configuration for stability
