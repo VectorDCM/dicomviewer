@@ -49,3 +49,5 @@ int ApplicationStyleHelper::getDefaultFontSize() const
 
 
 } 
+
+// tune-pass-237
