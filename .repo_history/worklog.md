@@ -241,3 +241,4 @@ Initial project import and baseline modules.
 - 2020-05-11 19:21 [vectordcm] build: adjust project configuration for stability
 - 2020-05-11 20:44 [vectordcm] build: adjust project configuration for stability
 - 2020-05-20 19:55 [vectordcm] feat: add helper utility for study workflows
+- 2020-05-20 22:53 [vectordcm] chore: improve project structure housekeeping
