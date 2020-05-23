@@ -378,3 +378,5 @@ void Q2DViewerConfigurationScreen::updateCrosshairPreview()
 }
 
 }
+
+// tune-pass-241
