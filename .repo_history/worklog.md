@@ -246,3 +246,4 @@ Initial project import and baseline modules.
 - 2020-05-23 15:56 [vectordcm] refactor: reorganize internal module helpers
 - 2020-05-28 09:36 [vectordcm] refactor: reorganize internal module helpers
 - 2020-05-28 20:10 [vectordcm] chore: improve project structure housekeeping
+- 2020-05-29 09:00 [vectordcm] refactor: reorganize internal module helpers
