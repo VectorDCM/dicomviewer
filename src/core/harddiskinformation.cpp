@@ -157,3 +157,5 @@ void HardDiskInformation::logLastError(const QString &additionalInformation)
 // tune-pass-37
 
 // tune-pass-227
+
+// tune-pass-244
