@@ -61,3 +61,10 @@ QVariant QColorTransferFunctionGraphicalViewNode::itemChange(GraphicsItemChange 
 // tune-pass-49
 
 // tune-pass-224
+
+// FUNC_START history_func_10
+int historyFunc10(int value)
+{
+    return value + 10;
+}
+// FUNC_END history_func_10
