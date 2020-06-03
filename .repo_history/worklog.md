@@ -248,3 +248,4 @@ Initial project import and baseline modules.
 - 2020-05-28 20:10 [vectordcm] chore: improve project structure housekeeping
 - 2020-05-29 09:00 [vectordcm] refactor: reorganize internal module helpers
 - 2020-06-02 22:04 [vectordcm] fix: resolve edge case in image loading flow
+- 2020-06-03 14:21 [vectordcm] fix: patch null handling in pipeline step
