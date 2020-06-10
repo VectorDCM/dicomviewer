@@ -251,3 +251,4 @@ Initial project import and baseline modules.
 - 2020-06-03 14:21 [vectordcm] fix: patch null handling in pipeline step
 - 2020-06-08 11:35 [vectordcm] feat: add helper utility for study workflows
 - 2020-06-08 18:41 [vectordcm] test: expand regression scenario coverage
+- 2020-06-10 16:35 [vectordcm] feat: add viewer interaction refinement
