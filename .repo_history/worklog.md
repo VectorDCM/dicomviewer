@@ -255,3 +255,4 @@ Initial project import and baseline modules.
 - 2020-06-10 22:44 [wangmeddev] refactor: reorganize internal module helpers
 - 2020-06-15 18:52 [vectordcm] feat: add viewer interaction refinement
 - 2020-06-16 12:10 [wangmeddev] perf: reduce unnecessary processing in rendering path
+- 2020-06-17 12:11 [vectordcm] docs: update implementation notes for team

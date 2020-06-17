@@ -374,3 +374,5 @@ bool DisplayShutter::shapeMatchesPointsStringFormat(ShapeType shape, const QStri
 }
 
 } 
+
+// tune-pass-254
