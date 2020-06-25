@@ -258,3 +258,4 @@ Initial project import and baseline modules.
 - 2020-06-17 12:11 [vectordcm] docs: update implementation notes for team
 - 2020-06-18 20:03 [vectordcm] fix: patch null handling in pipeline step
 - 2020-06-24 09:29 [vectordcm] refactor: reorganize internal module helpers
+- 2020-06-25 15:17 [wangmeddev] refactor: reorganize internal module helpers
