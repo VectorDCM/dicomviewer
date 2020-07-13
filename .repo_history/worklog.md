@@ -264,3 +264,4 @@ Initial project import and baseline modules.
 - 2020-07-01 11:34 [vectordcm] build: adjust project configuration for stability
 - 2020-07-06 13:09 [vectordcm] docs: update implementation notes for team
 - 2020-07-08 11:24 [vectordcm] refactor: reorganize internal module helpers
+- 2020-07-13 09:44 [vectordcm] feat: add helper utility for study workflows
