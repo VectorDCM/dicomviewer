@@ -265,3 +265,4 @@ Initial project import and baseline modules.
 - 2020-07-06 13:09 [vectordcm] docs: update implementation notes for team
 - 2020-07-08 11:24 [vectordcm] refactor: reorganize internal module helpers
 - 2020-07-13 09:44 [vectordcm] feat: add helper utility for study workflows
+- 2020-07-20 09:04 [wangmeddev] fix: resolve edge case in image loading flow

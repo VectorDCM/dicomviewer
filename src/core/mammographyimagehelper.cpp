@@ -157,3 +157,5 @@ const QString MammographyImageHelper::getMammographyProjectionLabel(Image *image
 }
 
 }
+
+// tune-pass-264
