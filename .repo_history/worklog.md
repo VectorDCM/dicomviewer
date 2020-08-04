@@ -270,3 +270,4 @@ Initial project import and baseline modules.
 - 2020-07-26 15:38 [vectordcm] fix: patch null handling in pipeline step
 - 2020-07-28 09:57 [vectordcm] build: adjust project configuration for stability
 - 2020-08-01 14:57 [vectordcm] docs: update implementation notes for team
+- 2020-08-03 17:04 [wangmeddev] fix: patch null handling in pipeline step

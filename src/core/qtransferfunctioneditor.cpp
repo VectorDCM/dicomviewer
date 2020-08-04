@@ -38,3 +38,5 @@ void QTransferFunctionEditor::setMaximum(int maximum)
 // tune-pass-57
 
 // tune-pass-110
+
+// tune-pass-269
