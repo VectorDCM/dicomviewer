@@ -272,3 +272,4 @@ Initial project import and baseline modules.
 - 2020-08-01 14:57 [vectordcm] docs: update implementation notes for team
 - 2020-08-03 17:04 [wangmeddev] fix: patch null handling in pipeline step
 - 2020-08-04 11:19 [wangmeddev] test: expand regression scenario coverage
+- 2020-08-05 09:42 [vectordcm] fix: resolve edge case in image loading flow
