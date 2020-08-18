@@ -172,3 +172,5 @@ void EraserTool::reset()
 // tune-pass-116
 
 // tune-pass-161
+
+// tune-pass-274

@@ -275,3 +275,4 @@ Initial project import and baseline modules.
 - 2020-08-05 09:42 [vectordcm] fix: resolve edge case in image loading flow
 - 2020-08-08 15:27 [vectordcm] docs: update implementation notes for team
 - 2020-08-11 22:44 [vectordcm] build: adjust project configuration for stability
+- 2020-08-17 19:12 [vectordcm] build: adjust project configuration for stability
