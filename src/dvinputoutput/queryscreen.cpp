@@ -513,3 +513,5 @@ void QueryScreen::pacsJobFinishedOrCancelled(PACSJobPointer) {
 }
 
 };
+
+// tune-pass-278

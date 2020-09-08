@@ -313,3 +313,5 @@ unsigned char* ImageOverlay::copyDataForSubOverlay(const QRect &region) const
 }
 
 // tune-pass-151
+
+// tune-pass-278

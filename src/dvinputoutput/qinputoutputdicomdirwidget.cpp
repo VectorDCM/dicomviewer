@@ -372,3 +372,11 @@ void QInputOutputDicomdirWidget::showDICOMDIRImporterError(QString studyInstance
 
 // tune-pass-254
 
+
+
+// FUNC_START history_func_11
+int historyFunc11(int value)
+{
+    return value + 11;
+}
+// FUNC_END history_func_11

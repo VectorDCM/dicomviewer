@@ -45,3 +45,5 @@ void QCustomWindowLevelDialog::confirmWindowLevel()
 }
 
 };
+
+// tune-pass-278
