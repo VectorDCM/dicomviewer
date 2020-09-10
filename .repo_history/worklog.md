@@ -281,3 +281,4 @@ Initial project import and baseline modules.
 - 2020-09-01 15:15 [wangmeddev] perf: reduce unnecessary processing in rendering path
 - 2020-09-08 14:54 [vectordcm] refactor: reorganize internal module helpers
 - 2020-09-09 18:17 [wangmeddev] perf: reduce unnecessary processing in rendering path
+- 2020-09-10 09:24 [wangmeddev] fix: resolve edge case in image loading flow
