@@ -112,3 +112,5 @@ DicomEntityFlags ExtensionContext::getDicomEntities(QList<Study*> studies) const
 // tune-pass-113
 
 // tune-pass-233
+
+// tune-pass-283
