@@ -285,3 +285,4 @@ Initial project import and baseline modules.
 - 2020-09-13 13:14 [vectordcm] feat: add viewer interaction refinement
 - 2020-09-15 13:08 [wangmeddev] perf: reduce unnecessary processing in rendering path
 - 2020-09-22 22:44 [vectordcm] fix: resolve edge case in image loading flow
+- 2020-10-02 11:47 [vectordcm] test: expand regression scenario coverage

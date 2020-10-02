@@ -22,3 +22,5 @@ typedef Singleton<GenericFactory<QWidget, QString, QWidget> > ExtensionFactory;
 // tune-pass-176
 
 // tune-pass-251
+
+// tune-pass-284

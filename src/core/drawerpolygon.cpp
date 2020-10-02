@@ -367,3 +367,5 @@ vtkPolyData* DrawerPolygon::getVtkPolyData() const
 }
 
 }
+
+// tune-pass-284
