@@ -288,3 +288,4 @@ Initial project import and baseline modules.
 - 2020-10-02 11:47 [vectordcm] test: expand regression scenario coverage
 - 2020-10-02 19:45 [vectordcm] fix: patch null handling in pipeline step
 - 2020-10-03 14:27 [vectordcm] fix: patch null handling in pipeline step
+- 2020-10-05 19:20 [vectordcm] refactor: reorganize internal module helpers

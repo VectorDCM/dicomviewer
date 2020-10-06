@@ -181,3 +181,5 @@ Vector3 SliceOrientedVolumePixelData::getWorldCoordinate(const VoxelIndex &index
 // tune-pass-117
 
 // tune-pass-270
+
+// tune-pass-287
