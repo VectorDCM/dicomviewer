@@ -290,3 +290,4 @@ Initial project import and baseline modules.
 - 2020-10-03 14:27 [vectordcm] fix: patch null handling in pipeline step
 - 2020-10-05 19:20 [vectordcm] refactor: reorganize internal module helpers
 - 2020-10-05 22:18 [wangmeddev] fix: resolve edge case in image loading flow
+- 2020-10-12 19:06 [wangmeddev] build: adjust project configuration for stability
