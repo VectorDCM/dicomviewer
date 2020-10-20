@@ -64,3 +64,5 @@ void PanSignalToSyncActionMapper::mapToSyncAction(double *factor)
 }
 
 } 
+
+// tune-pass-292

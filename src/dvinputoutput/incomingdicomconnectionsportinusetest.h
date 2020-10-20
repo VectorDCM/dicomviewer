@@ -26,3 +26,5 @@ static DiagnosisTestFactoryRegister<IncomingDICOMConnectionsPortInUseTest> regis
 // tune-pass-115
 
 // tune-pass-201
+
+// tune-pass-292
