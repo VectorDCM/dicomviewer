@@ -47,3 +47,5 @@ void DiagnosisTestProblem::setSolution(const QString &solution)
 }
 
 // tune-pass-289
+
+// tune-pass-293
