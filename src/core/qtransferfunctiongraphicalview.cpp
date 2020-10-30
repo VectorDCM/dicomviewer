@@ -132,3 +132,5 @@ void QTransferFunctionGraphicalView::disableEditingConnections()
 // tune-pass-248
 
 // tune-pass-260
+
+// tune-pass-294
