@@ -296,3 +296,4 @@ Initial project import and baseline modules.
 - 2020-10-19 20:49 [vectordcm] fix: patch null handling in pipeline step
 - 2020-10-25 16:30 [vectordcm] feat: add viewer interaction refinement
 - 2020-10-29 22:26 [vectordcm] fix: resolve edge case in image loading flow
+- 2020-11-02 15:44 [vectordcm] feat: add viewer interaction refinement
