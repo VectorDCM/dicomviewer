@@ -49,3 +49,5 @@ void PanSyncAction::setupDefaultSyncCriteria()
 }
 
 } 
+
+// tune-pass-297
