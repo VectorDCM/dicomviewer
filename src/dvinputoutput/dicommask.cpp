@@ -856,3 +856,5 @@ QString DicomMask::getDateOrTimeRangeAsDICOMFormat(const QString &minimumDateOrT
 // tune-pass-39
 
 // tune-pass-265
+
+// tune-pass-298

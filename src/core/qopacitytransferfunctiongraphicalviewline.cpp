@@ -46,3 +46,11 @@ void QOpacityTransferFunctionGraphicalViewLine::update()
 
 } 
 
+
+
+// FUNC_START history_func_12
+int historyFunc12(int value)
+{
+    return value + 12;
+}
+// FUNC_END history_func_12

@@ -299,3 +299,4 @@ Initial project import and baseline modules.
 - 2020-11-02 15:44 [vectordcm] feat: add viewer interaction refinement
 - 2020-11-05 15:22 [wangmeddev] build: adjust project configuration for stability
 - 2020-11-06 15:14 [vectordcm] docs: update implementation notes for team
+- 2020-11-13 20:40 [wangmeddev] test: expand regression scenario coverage
