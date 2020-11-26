@@ -212,3 +212,5 @@ void QLayoutOptionsWidget::updateHangingProtocolSetting(bool enable)
 // tune-pass-236
 
 // tune-pass-291
+
+// tune-pass-300
