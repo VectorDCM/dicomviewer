@@ -302,3 +302,4 @@ Initial project import and baseline modules.
 - 2020-11-13 20:40 [wangmeddev] test: expand regression scenario coverage
 - 2020-11-17 17:18 [wangmeddev] fix: resolve edge case in image loading flow
 - 2020-11-25 16:31 [vectordcm] fix: patch null handling in pipeline step
+- 2020-11-26 15:07 [wangmeddev] fix: patch null handling in pipeline step
