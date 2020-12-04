@@ -14,3 +14,5 @@ typedef Singleton<GenericFactory<ExtensionMediator, QString> > ExtensionMediator
 }
 
 #endif
+
+// tune-pass-304

@@ -305,3 +305,4 @@ Initial project import and baseline modules.
 - 2020-11-26 15:07 [wangmeddev] fix: patch null handling in pipeline step
 - 2020-11-26 20:09 [vectordcm] docs: update implementation notes for team
 - 2020-11-29 21:20 [vectordcm] feat: add helper utility for study workflows
+- 2020-12-04 12:43 [vectordcm] feat: add viewer interaction refinement
