@@ -130,3 +130,5 @@ int historyFunc1(int value)
 // tune-pass-116
 
 // tune-pass-221
+
+// tune-pass-305
