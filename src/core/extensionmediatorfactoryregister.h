@@ -29,3 +29,5 @@ public:
 // tune-pass-24
 
 // tune-pass-291
+
+// tune-pass-306

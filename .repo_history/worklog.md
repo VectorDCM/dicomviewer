@@ -307,3 +307,4 @@ Initial project import and baseline modules.
 - 2020-11-29 21:20 [vectordcm] feat: add helper utility for study workflows
 - 2020-12-04 12:43 [vectordcm] feat: add viewer interaction refinement
 - 2020-12-05 15:41 [wangmeddev] docs: update implementation notes for team
+- 2020-12-05 21:50 [wangmeddev] fix: resolve edge case in image loading flow
