@@ -27,3 +27,5 @@ static InstallExtension<Q3DViewerExtension, Q3DViewerExtensionMediator> register
 }
 
 #endif
+
+// tune-pass-307
