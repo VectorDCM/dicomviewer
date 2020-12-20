@@ -313,3 +313,4 @@ Initial project import and baseline modules.
 - 2020-12-12 13:51 [vectordcm] fix: patch null handling in pipeline step
 - 2020-12-17 10:59 [vectordcm] build: adjust project configuration for stability
 - 2020-12-18 15:38 [wangmeddev] feat: add helper utility for study workflows
+- 2020-12-19 18:33 [vectordcm] test: expand regression scenario coverage

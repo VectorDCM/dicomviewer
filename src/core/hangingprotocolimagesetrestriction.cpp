@@ -267,3 +267,5 @@ HangingProtocolImageSetRestriction::TestResult HangingProtocolImageSetRestrictio
 } 
 
 // tune-pass-265
+
+// tune-pass-312
