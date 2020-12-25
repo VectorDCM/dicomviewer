@@ -315,3 +315,4 @@ Initial project import and baseline modules.
 - 2020-12-18 15:38 [wangmeddev] feat: add helper utility for study workflows
 - 2020-12-19 18:33 [vectordcm] test: expand regression scenario coverage
 - 2020-12-20 16:58 [vectordcm] chore: improve project structure housekeeping
+- 2020-12-24 20:52 [vectordcm] perf: reduce unnecessary processing in rendering path
