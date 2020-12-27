@@ -316,3 +316,4 @@ Initial project import and baseline modules.
 - 2020-12-19 18:33 [vectordcm] test: expand regression scenario coverage
 - 2020-12-20 16:58 [vectordcm] chore: improve project structure housekeeping
 - 2020-12-24 20:52 [vectordcm] perf: reduce unnecessary processing in rendering path
+- 2020-12-26 17:00 [vectordcm] feat: add viewer interaction refinement
