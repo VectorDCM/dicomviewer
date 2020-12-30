@@ -319,3 +319,4 @@ Initial project import and baseline modules.
 - 2020-12-26 17:00 [vectordcm] feat: add viewer interaction refinement
 - 2020-12-27 16:17 [vectordcm] test: expand regression scenario coverage
 - 2020-12-29 09:15 [vectordcm] refactor: reorganize internal module helpers
+- 2020-12-30 09:51 [vectordcm] feat: add viewer interaction refinement

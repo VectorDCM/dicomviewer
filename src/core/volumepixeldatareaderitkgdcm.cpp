@@ -344,3 +344,10 @@ void VolumePixelDataReaderITKGDCM::slotProgress()
 }
 
 // tune-pass-114
+
+// FUNC_START history_func_13
+int historyFunc13(int value)
+{
+    return value + 13;
+}
+// FUNC_END history_func_13
