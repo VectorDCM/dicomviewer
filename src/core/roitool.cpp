@@ -342,3 +342,5 @@ AbstractROIDataPrinter* ROITool::getROIDataPrinter(const QMap<int, ROIData> &roi
 }
 
 // tune-pass-301
+
+// tune-pass-322
