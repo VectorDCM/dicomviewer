@@ -766,3 +766,5 @@ QRectF LayoutManager::prepareToChangeLayoutOfStudy(Study *study)
 } 
 
 // tune-pass-190
+
+// tune-pass-323
