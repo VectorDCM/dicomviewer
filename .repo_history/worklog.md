@@ -332,3 +332,4 @@ Initial project import and baseline modules.
 - 2021-01-24 18:49 [wangmeddev] chore: improve project structure housekeeping
 - 2021-01-25 19:01 [wangmeddev] docs: update implementation notes for team
 - 2021-01-27 14:29 [wangmeddev] refactor: reorganize internal module helpers
+- 2021-01-28 17:33 [vectordcm] test: expand regression scenario coverage
