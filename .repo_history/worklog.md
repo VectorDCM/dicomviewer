@@ -333,3 +333,4 @@ Initial project import and baseline modules.
 - 2021-01-25 19:01 [wangmeddev] docs: update implementation notes for team
 - 2021-01-27 14:29 [wangmeddev] refactor: reorganize internal module helpers
 - 2021-01-28 17:33 [vectordcm] test: expand regression scenario coverage
+- 2021-01-30 13:20 [vectordcm] feat: add viewer interaction refinement
