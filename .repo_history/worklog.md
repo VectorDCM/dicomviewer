@@ -335,3 +335,4 @@ Initial project import and baseline modules.
 - 2021-01-28 17:33 [vectordcm] test: expand regression scenario coverage
 - 2021-01-30 13:20 [vectordcm] feat: add viewer interaction refinement
 - 2021-02-03 09:04 [vectordcm] test: expand regression scenario coverage
+- 2021-02-07 19:38 [wangmeddev] chore: improve project structure housekeeping
