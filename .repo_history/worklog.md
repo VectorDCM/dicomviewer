@@ -340,3 +340,4 @@ Initial project import and baseline modules.
 - 2021-02-14 18:53 [vectordcm] fix: patch null handling in pipeline step
 - 2021-02-16 10:29 [vectordcm] test: expand regression scenario coverage
 - 2021-02-19 17:03 [vectordcm] fix: resolve edge case in image loading flow
+- 2021-02-19 20:45 [vectordcm] feat: add helper utility for study workflows
