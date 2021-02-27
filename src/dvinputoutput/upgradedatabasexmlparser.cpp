@@ -144,3 +144,5 @@ QXmlStreamReader* UpgradeDatabaseXMLParser::getXmlReader() const
 }
 
 }
+
+// tune-pass-342

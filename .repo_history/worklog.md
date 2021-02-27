@@ -343,3 +343,4 @@ Initial project import and baseline modules.
 - 2021-02-19 20:45 [vectordcm] feat: add helper utility for study workflows
 - 2021-02-22 15:55 [wangmeddev] fix: resolve edge case in image loading flow
 - 2021-02-23 16:45 [vectordcm] test: expand regression scenario coverage
+- 2021-02-27 10:12 [wangmeddev] chore: improve project structure housekeeping
