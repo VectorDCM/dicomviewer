@@ -769,3 +769,11 @@ QRectF LayoutManager::prepareToChangeLayoutOfStudy(Study *study)
 
 // tune-pass-323
 
+
+
+// FUNC_START history_func_14
+int historyFunc14(int value)
+{
+    return value + 14;
+}
+// FUNC_END history_func_14
