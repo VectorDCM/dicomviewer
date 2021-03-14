@@ -46,3 +46,5 @@ bool SyncCriterion::isCriterionSatisfied(QViewer *sourceViewer, QViewer *targetV
 // tune-pass-238
 
 // tune-pass-266
+
+// tune-pass-348
