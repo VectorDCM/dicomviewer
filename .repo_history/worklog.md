@@ -348,3 +348,4 @@ Initial project import and baseline modules.
 - 2021-03-04 11:19 [vectordcm] feat: add helper utility for study workflows
 - 2021-03-05 10:00 [vectordcm] feat: add helper utility for study workflows
 - 2021-03-10 19:29 [vectordcm] docs: update implementation notes for team
+- 2021-03-13 16:12 [wangmeddev] test: expand regression scenario coverage
