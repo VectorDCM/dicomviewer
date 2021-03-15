@@ -350,3 +350,4 @@ Initial project import and baseline modules.
 - 2021-03-10 19:29 [vectordcm] docs: update implementation notes for team
 - 2021-03-13 16:12 [wangmeddev] test: expand regression scenario coverage
 - 2021-03-14 11:14 [vectordcm] chore: improve project structure housekeeping
+- 2021-03-14 20:48 [wangmeddev] docs: update implementation notes for team
