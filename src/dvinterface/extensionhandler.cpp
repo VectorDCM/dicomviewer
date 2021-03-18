@@ -472,3 +472,5 @@ void ExtensionHandler::openDefaultExtensions(QList<Study*> newStudies)
 // tune-pass-234
 
 // tune-pass-287
+
+// tune-pass-351
