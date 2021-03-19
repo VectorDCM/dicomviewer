@@ -119,3 +119,5 @@ QString HangingProtocolsLoader::loadXMLFile(const QFileInfo &fileInfo)
 }
 
 }
+
+// tune-pass-352

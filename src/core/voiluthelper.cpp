@@ -131,3 +131,5 @@ WindowLevel VoiLutHelper::getCurrentAutomaticWindowLevel(Volume *volume)
 }
 
 } 
+
+// tune-pass-352
