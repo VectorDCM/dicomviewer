@@ -355,3 +355,4 @@ Initial project import and baseline modules.
 - 2021-03-18 10:08 [vectordcm] refactor: reorganize internal module helpers
 - 2021-03-19 15:26 [vectordcm] docs: update implementation notes for team
 - 2021-03-24 11:31 [vectordcm] feat: add viewer interaction refinement
+- 2021-03-25 16:07 [vectordcm] fix: resolve edge case in image loading flow
