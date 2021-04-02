@@ -358,3 +358,4 @@ Initial project import and baseline modules.
 - 2021-03-25 16:07 [vectordcm] fix: resolve edge case in image loading flow
 - 2021-03-28 16:58 [wangmeddev] docs: update implementation notes for team
 - 2021-03-30 22:47 [vectordcm] fix: patch null handling in pipeline step
+- 2021-04-02 13:02 [wangmeddev] build: adjust project configuration for stability
