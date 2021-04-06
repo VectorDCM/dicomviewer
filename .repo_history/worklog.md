@@ -361,3 +361,4 @@ Initial project import and baseline modules.
 - 2021-04-02 13:02 [wangmeddev] build: adjust project configuration for stability
 - 2021-04-02 13:21 [vectordcm] build: adjust project configuration for stability
 - 2021-04-03 22:30 [vectordcm] build: adjust project configuration for stability
+- 2021-04-05 18:21 [vectordcm] fix: resolve edge case in image loading flow
