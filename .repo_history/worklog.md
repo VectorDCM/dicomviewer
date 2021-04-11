@@ -364,3 +364,4 @@ Initial project import and baseline modules.
 - 2021-04-05 18:21 [vectordcm] fix: resolve edge case in image loading flow
 - 2021-04-06 10:25 [vectordcm] refactor: reorganize internal module helpers
 - 2021-04-07 17:22 [vectordcm] perf: reduce unnecessary processing in rendering path
+- 2021-04-11 09:32 [vectordcm] test: expand regression scenario coverage
