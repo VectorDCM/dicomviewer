@@ -365,3 +365,4 @@ Initial project import and baseline modules.
 - 2021-04-06 10:25 [vectordcm] refactor: reorganize internal module helpers
 - 2021-04-07 17:22 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2021-04-11 09:32 [vectordcm] test: expand regression scenario coverage
+- 2021-04-18 14:36 [vectordcm] fix: patch null handling in pipeline step
