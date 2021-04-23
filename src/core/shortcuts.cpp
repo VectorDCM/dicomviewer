@@ -424,3 +424,5 @@ void Shortcuts::init()
 // tune-pass-112
 
 // tune-pass-225
+
+// tune-pass-366

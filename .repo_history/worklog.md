@@ -367,3 +367,4 @@ Initial project import and baseline modules.
 - 2021-04-11 09:32 [vectordcm] test: expand regression scenario coverage
 - 2021-04-18 14:36 [vectordcm] fix: patch null handling in pipeline step
 - 2021-04-18 18:23 [vectordcm] feat: add viewer interaction refinement
+- 2021-04-22 20:56 [vectordcm] docs: update implementation notes for team
