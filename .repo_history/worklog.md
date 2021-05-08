@@ -369,3 +369,4 @@ Initial project import and baseline modules.
 - 2021-04-18 18:23 [vectordcm] feat: add viewer interaction refinement
 - 2021-04-22 20:56 [vectordcm] docs: update implementation notes for team
 - 2021-04-26 11:44 [vectordcm] perf: reduce unnecessary processing in rendering path
+- 2021-05-08 11:47 [vectordcm] fix: patch null handling in pipeline step
