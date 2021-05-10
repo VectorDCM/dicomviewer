@@ -447,3 +447,5 @@ PacsDevice LocalDatabaseImageDAL::getPacsDevice(qlonglong retrievedPacsId)
 }
 
 }
+
+// tune-pass-370

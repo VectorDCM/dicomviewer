@@ -77,3 +77,5 @@ void ApplicationVersionTest::onlineCheck()
 }
 
 }
+
+// tune-pass-370
