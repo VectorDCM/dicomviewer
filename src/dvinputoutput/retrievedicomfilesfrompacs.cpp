@@ -559,3 +559,5 @@ QString RetrieveDICOMFilesFromPACS::getAbsoluteFilePathCompositeInstance(DcmData
 }
 
 }
+
+// tune-pass-371
