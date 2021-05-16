@@ -374,3 +374,4 @@ Initial project import and baseline modules.
 - 2021-05-10 09:57 [vectordcm] chore: improve project structure housekeeping
 - 2021-05-11 13:22 [vectordcm] feat: add viewer interaction refinement
 - 2021-05-12 19:06 [vectordcm] fix: resolve edge case in image loading flow
+- 2021-05-16 11:06 [vectordcm] feat: add helper utility for study workflows

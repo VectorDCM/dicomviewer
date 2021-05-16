@@ -70,3 +70,5 @@ void ViewersLayoutToSyncActionManagerAdapter::createConnections()
 // tune-pass-168
 
 // tune-pass-215
+
+// tune-pass-373
