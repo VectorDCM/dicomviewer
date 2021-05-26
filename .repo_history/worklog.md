@@ -377,3 +377,4 @@ Initial project import and baseline modules.
 - 2021-05-16 11:06 [vectordcm] feat: add helper utility for study workflows
 - 2021-05-19 14:30 [wangmeddev] chore: improve project structure housekeeping
 - 2021-05-21 16:45 [vectordcm] chore: improve project structure housekeeping
+- 2021-05-26 11:18 [vectordcm] chore: improve project structure housekeeping
