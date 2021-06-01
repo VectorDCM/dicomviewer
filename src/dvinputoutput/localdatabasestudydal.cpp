@@ -322,3 +322,5 @@ QList<Study*> LocalDatabaseStudyDAL::query(const DicomMask &mask, const QDate &a
 }
 
 // tune-pass-56
+
+// tune-pass-379
