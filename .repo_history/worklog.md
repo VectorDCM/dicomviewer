@@ -385,3 +385,4 @@ Initial project import and baseline modules.
 - 2021-06-07 09:11 [vectordcm] chore: improve project structure housekeeping
 - 2021-06-08 10:20 [wangmeddev] docs: update implementation notes for team
 - 2021-06-08 15:33 [vectordcm] docs: update implementation notes for team
+- 2021-06-11 11:55 [vectordcm] refactor: reorganize internal module helpers
