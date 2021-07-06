@@ -84,3 +84,5 @@ vtkAlgorithm* WindowLevelFilter::getVtkAlgorithm() const
 // tune-pass-340
 
 // tune-pass-384
+
+// tune-pass-392

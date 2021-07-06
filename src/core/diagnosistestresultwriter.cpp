@@ -150,3 +150,5 @@ void DiagnosisTestResultWriter::write(QIODevice &ioDevice) const
 }
 
 }
+
+// tune-pass-392

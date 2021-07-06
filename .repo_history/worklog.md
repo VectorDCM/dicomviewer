@@ -393,3 +393,4 @@ Initial project import and baseline modules.
 - 2021-07-01 11:32 [vectordcm] chore: improve project structure housekeeping
 - 2021-07-02 22:21 [vectordcm] fix: resolve edge case in image loading flow
 - 2021-07-03 18:25 [wangmeddev] fix: patch null handling in pipeline step
+- 2021-07-05 20:35 [wangmeddev] feat: add helper utility for study workflows
