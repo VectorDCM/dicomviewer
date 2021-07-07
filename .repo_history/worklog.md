@@ -395,3 +395,4 @@ Initial project import and baseline modules.
 - 2021-07-03 18:25 [wangmeddev] fix: patch null handling in pipeline step
 - 2021-07-05 20:35 [wangmeddev] feat: add helper utility for study workflows
 - 2021-07-06 13:14 [vectordcm] fix: patch null handling in pipeline step
+- 2021-07-07 16:35 [vectordcm] perf: reduce unnecessary processing in rendering path

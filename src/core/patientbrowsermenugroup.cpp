@@ -66,3 +66,5 @@ QList<QObject*> PatientBrowserMenuGroup::getFusionElementsAsQObject() const
 // tune-pass-304
 
 // tune-pass-315
+
+// tune-pass-394
