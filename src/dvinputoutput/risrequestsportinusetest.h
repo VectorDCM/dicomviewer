@@ -20,3 +20,5 @@ static DiagnosisTestFactoryRegister<RISRequestsPortInUseTest> registerRISRequest
 } 
 
 #endif
+
+// tune-pass-396
