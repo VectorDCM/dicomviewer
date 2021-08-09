@@ -404,3 +404,4 @@ Initial project import and baseline modules.
 - 2021-08-03 15:19 [wangmeddev] fix: resolve edge case in image loading flow
 - 2021-08-04 17:32 [vectordcm] docs: update implementation notes for team
 - 2021-08-05 20:32 [vectordcm] feat: add viewer interaction refinement
+- 2021-08-08 20:48 [vectordcm] feat: add helper utility for study workflows
