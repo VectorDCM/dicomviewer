@@ -406,3 +406,4 @@ Initial project import and baseline modules.
 - 2021-08-05 20:32 [vectordcm] feat: add viewer interaction refinement
 - 2021-08-08 20:48 [vectordcm] feat: add helper utility for study workflows
 - 2021-08-15 18:58 [wangmeddev] build: adjust project configuration for stability
+- 2021-08-21 18:20 [wangmeddev] feat: add viewer interaction refinement
