@@ -410,3 +410,4 @@ Initial project import and baseline modules.
 - 2021-08-22 11:10 [vectordcm] build: adjust project configuration for stability
 - 2021-08-23 12:35 [wangmeddev] perf: reduce unnecessary processing in rendering path
 - 2021-08-29 18:25 [vectordcm] feat: add helper utility for study workflows
+- 2021-08-29 22:28 [vectordcm] feat: add helper utility for study workflows
