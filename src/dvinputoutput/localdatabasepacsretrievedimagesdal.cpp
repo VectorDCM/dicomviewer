@@ -64,3 +64,5 @@ PacsDevice LocalDatabasePACSRetrievedImagesDAL::query(QSqlQuery &query)
 }
 
 }
+
+// tune-pass-411

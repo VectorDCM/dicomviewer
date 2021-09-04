@@ -412,3 +412,4 @@ Initial project import and baseline modules.
 - 2021-08-29 18:25 [vectordcm] feat: add helper utility for study workflows
 - 2021-08-29 22:28 [vectordcm] feat: add helper utility for study workflows
 - 2021-09-03 19:08 [vectordcm] feat: add helper utility for study workflows
+- 2021-09-03 22:27 [vectordcm] perf: reduce unnecessary processing in rendering path
