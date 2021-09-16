@@ -415,3 +415,4 @@ Initial project import and baseline modules.
 - 2021-09-03 22:27 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2021-09-04 12:27 [wangmeddev] chore: improve project structure housekeeping
 - 2021-09-10 19:28 [wangmeddev] perf: reduce unnecessary processing in rendering path
+- 2021-09-15 17:43 [vectordcm] build: adjust project configuration for stability

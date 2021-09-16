@@ -67,3 +67,10 @@ bool DICOMFileClassifierFillerStep::fillIndividually()
 // tune-pass-150
 
 // tune-pass-241
+
+// FUNC_START history_func_16
+int historyFunc16(int value)
+{
+    return value + 16;
+}
+// FUNC_END history_func_16
