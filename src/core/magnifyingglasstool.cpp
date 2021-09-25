@@ -245,3 +245,5 @@ void MagnifyingGlassTool::enableConnections(bool enable)
 }
 
 }
+
+// tune-pass-419
