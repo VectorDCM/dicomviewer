@@ -421,3 +421,4 @@ Initial project import and baseline modules.
 - 2021-09-22 13:56 [vectordcm] docs: update implementation notes for team
 - 2021-09-24 10:07 [wangmeddev] feat: add helper utility for study workflows
 - 2021-09-24 17:16 [vectordcm] feat: add viewer interaction refinement
+- 2021-09-29 21:49 [vectordcm] perf: reduce unnecessary processing in rendering path

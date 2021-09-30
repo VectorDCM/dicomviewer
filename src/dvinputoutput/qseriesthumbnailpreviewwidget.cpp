@@ -114,3 +114,5 @@ void QSeriesThumbnailPreviewWidget::seriesDoubleClicked(QString IDThumbnail)
 // tune-pass-286
 
 // tune-pass-406
+
+// tune-pass-420
