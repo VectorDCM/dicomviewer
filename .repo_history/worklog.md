@@ -423,3 +423,4 @@ Initial project import and baseline modules.
 - 2021-09-24 17:16 [vectordcm] feat: add viewer interaction refinement
 - 2021-09-29 21:49 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2021-09-30 15:12 [vectordcm] feat: add viewer interaction refinement
+- 2021-10-01 21:44 [vectordcm] fix: resolve edge case in image loading flow
