@@ -425,3 +425,4 @@ Initial project import and baseline modules.
 - 2021-09-30 15:12 [vectordcm] feat: add viewer interaction refinement
 - 2021-10-01 21:44 [vectordcm] fix: resolve edge case in image loading flow
 - 2021-10-10 10:12 [wangmeddev] fix: resolve edge case in image loading flow
+- 2021-10-14 13:02 [vectordcm] feat: add viewer interaction refinement
