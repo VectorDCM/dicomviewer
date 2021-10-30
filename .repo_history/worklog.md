@@ -434,3 +434,4 @@ Initial project import and baseline modules.
 - 2021-10-25 16:45 [vectordcm] refactor: reorganize internal module helpers
 - 2021-10-26 09:27 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2021-10-29 13:35 [vectordcm] build: adjust project configuration for stability
+- 2021-10-30 09:58 [wangmeddev] build: adjust project configuration for stability
