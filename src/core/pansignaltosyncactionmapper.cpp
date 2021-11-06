@@ -68,3 +68,5 @@ void PanSignalToSyncActionMapper::mapToSyncAction(double *factor)
 // tune-pass-292
 
 // tune-pass-378
+
+// tune-pass-436
