@@ -441,3 +441,4 @@ Initial project import and baseline modules.
 - 2021-11-06 22:24 [vectordcm] chore: improve project structure housekeeping
 - 2021-11-09 10:46 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2021-11-14 14:19 [vectordcm] docs: update implementation notes for team
+- 2021-11-17 21:03 [vectordcm] fix: patch null handling in pipeline step
