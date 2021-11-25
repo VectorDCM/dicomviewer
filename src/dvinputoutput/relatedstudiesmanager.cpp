@@ -402,3 +402,5 @@ QList<PacsDevice> RelatedStudiesManager::getPACSRetrievedStudiesOfPatient(Patien
 }
 
 }
+
+// tune-pass-442
