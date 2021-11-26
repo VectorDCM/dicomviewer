@@ -444,3 +444,4 @@ Initial project import and baseline modules.
 - 2021-11-17 21:03 [vectordcm] fix: patch null handling in pipeline step
 - 2021-11-23 11:28 [vectordcm] refactor: reorganize internal module helpers
 - 2021-11-24 18:57 [wangmeddev] feat: add helper utility for study workflows
+- 2021-11-25 16:26 [vectordcm] chore: improve project structure housekeeping

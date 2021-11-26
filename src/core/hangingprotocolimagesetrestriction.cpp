@@ -270,3 +270,11 @@ HangingProtocolImageSetRestriction::TestResult HangingProtocolImageSetRestrictio
 
 // tune-pass-312
 
+
+
+// FUNC_START history_func_17
+int historyFunc17(int value)
+{
+    return value + 17;
+}
+// FUNC_END history_func_17
