@@ -445,3 +445,4 @@ Initial project import and baseline modules.
 - 2021-11-23 11:28 [vectordcm] refactor: reorganize internal module helpers
 - 2021-11-24 18:57 [wangmeddev] feat: add helper utility for study workflows
 - 2021-11-25 16:26 [vectordcm] chore: improve project structure housekeeping
+- 2021-11-26 14:51 [vectordcm] perf: reduce unnecessary processing in rendering path
