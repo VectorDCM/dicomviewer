@@ -449,3 +449,4 @@ Initial project import and baseline modules.
 - 2021-11-29 22:42 [wangmeddev] fix: patch null handling in pipeline step
 - 2021-12-01 10:58 [vectordcm] refactor: reorganize internal module helpers
 - 2021-12-03 16:21 [wangmeddev] chore: improve project structure housekeeping
+- 2021-12-04 20:40 [wangmeddev] fix: patch null handling in pipeline step
