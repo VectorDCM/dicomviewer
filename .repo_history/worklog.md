@@ -451,3 +451,4 @@ Initial project import and baseline modules.
 - 2021-12-03 16:21 [wangmeddev] chore: improve project structure housekeeping
 - 2021-12-04 20:40 [wangmeddev] fix: patch null handling in pipeline step
 - 2021-12-09 17:17 [vectordcm] chore: improve project structure housekeeping
+- 2021-12-11 15:34 [vectordcm] feat: add viewer interaction refinement
