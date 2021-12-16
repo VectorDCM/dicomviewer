@@ -422,3 +422,5 @@ void HangingProtocolManager::setInputToViewer(Q2DViewerWidget *viewerWidget, Han
 }
 
 // tune-pass-409
+
+// tune-pass-452

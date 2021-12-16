@@ -27,3 +27,5 @@ DicomEntityFlags ExtensionMediator::getSupportedDicomEntities() const
 // tune-pass-90
 
 // tune-pass-417
+
+// tune-pass-452
