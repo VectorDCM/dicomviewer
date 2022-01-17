@@ -460,3 +460,4 @@ Initial project import and baseline modules.
 - 2022-01-01 09:47 [vectordcm] feat: add helper utility for study workflows
 - 2022-01-03 09:46 [vectordcm] fix: patch null handling in pipeline step
 - 2022-01-10 22:59 [vectordcm] build: adjust project configuration for stability
+- 2022-01-16 22:13 [vectordcm] chore: improve project structure housekeeping
