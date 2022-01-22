@@ -462,3 +462,4 @@ Initial project import and baseline modules.
 - 2022-01-10 22:59 [vectordcm] build: adjust project configuration for stability
 - 2022-01-16 22:13 [vectordcm] chore: improve project structure housekeeping
 - 2022-01-17 18:41 [vectordcm] perf: reduce unnecessary processing in rendering path
+- 2022-01-21 17:15 [vectordcm] fix: resolve edge case in image loading flow
