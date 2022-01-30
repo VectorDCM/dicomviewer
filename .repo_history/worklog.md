@@ -466,3 +466,4 @@ Initial project import and baseline modules.
 - 2022-01-23 19:12 [wangmeddev] docs: update implementation notes for team
 - 2022-01-26 17:24 [vectordcm] fix: patch null handling in pipeline step
 - 2022-01-30 14:18 [vectordcm] perf: reduce unnecessary processing in rendering path
+- 2022-01-30 14:47 [vectordcm] docs: update implementation notes for team
