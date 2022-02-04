@@ -468,3 +468,4 @@ Initial project import and baseline modules.
 - 2022-01-30 14:18 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2022-01-30 14:47 [vectordcm] docs: update implementation notes for team
 - 2022-02-01 11:29 [vectordcm] fix: resolve edge case in image loading flow
+- 2022-02-04 14:36 [vectordcm] feat: add helper utility for study workflows
