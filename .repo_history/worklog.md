@@ -470,3 +470,4 @@ Initial project import and baseline modules.
 - 2022-02-01 11:29 [vectordcm] fix: resolve edge case in image loading flow
 - 2022-02-04 14:36 [vectordcm] feat: add helper utility for study workflows
 - 2022-02-11 13:13 [vectordcm] fix: resolve edge case in image loading flow
+- 2022-02-17 10:38 [wangmeddev] test: expand regression scenario coverage
