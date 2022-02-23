@@ -472,3 +472,4 @@ Initial project import and baseline modules.
 - 2022-02-11 13:13 [vectordcm] fix: resolve edge case in image loading flow
 - 2022-02-17 10:38 [wangmeddev] test: expand regression scenario coverage
 - 2022-02-22 11:46 [wangmeddev] perf: reduce unnecessary processing in rendering path
+- 2022-02-23 10:23 [vectordcm] perf: reduce unnecessary processing in rendering path
