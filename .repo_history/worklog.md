@@ -474,3 +474,4 @@ Initial project import and baseline modules.
 - 2022-02-22 11:46 [wangmeddev] perf: reduce unnecessary processing in rendering path
 - 2022-02-23 10:23 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2022-02-25 14:22 [vectordcm] build: adjust project configuration for stability
+- 2022-02-26 21:34 [vectordcm] perf: reduce unnecessary processing in rendering path
