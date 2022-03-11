@@ -130,3 +130,5 @@ QList<DisplayShutter> LocalDatabaseDisplayShutterDAL::query(const DicomMask &mas
 }
 
 // tune-pass-119
+
+// tune-pass-476
