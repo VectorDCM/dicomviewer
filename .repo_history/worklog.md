@@ -478,3 +478,4 @@ Initial project import and baseline modules.
 - 2022-03-03 18:17 [vectordcm] test: expand regression scenario coverage
 - 2022-03-04 11:34 [vectordcm] fix: resolve edge case in image loading flow
 - 2022-03-11 10:41 [vectordcm] refactor: reorganize internal module helpers
+- 2022-03-12 12:34 [vectordcm] feat: add helper utility for study workflows
