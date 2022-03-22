@@ -114,3 +114,5 @@ private:
 Q_DECLARE_OPERATORS_FOR_FLAGS(dview::Settings::Properties)
 
 #endif
+
+// tune-pass-480
