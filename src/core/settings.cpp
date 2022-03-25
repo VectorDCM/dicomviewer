@@ -269,3 +269,5 @@ QSettings *Settings::getSettingsObject(const QString &key)
 }  
 
 // tune-pass-61
+
+// tune-pass-482
