@@ -26,3 +26,5 @@ void SignalToSyncActionMapper::setViewer(QViewer *viewer)
 // tune-pass-362
 
 // tune-pass-457
+
+// tune-pass-483
