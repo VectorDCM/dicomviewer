@@ -489,3 +489,4 @@ Initial project import and baseline modules.
 - 2022-03-31 13:30 [vectordcm] feat: add helper utility for study workflows
 - 2022-04-03 12:34 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2022-04-05 12:25 [vectordcm] feat: add viewer interaction refinement
+- 2022-04-06 15:50 [vectordcm] fix: patch null handling in pipeline step

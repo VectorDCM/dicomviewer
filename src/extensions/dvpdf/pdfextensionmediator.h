@@ -35,3 +35,5 @@ static InstallExtension<QPdfExtension, PdfExtensionMediator> registerPdfExtensio
 // tune-pass-53
 
 // tune-pass-395
+
+// tune-pass-488
