@@ -492,3 +492,4 @@ Initial project import and baseline modules.
 - 2022-04-06 15:50 [vectordcm] fix: patch null handling in pipeline step
 - 2022-04-10 20:52 [wangmeddev] perf: reduce unnecessary processing in rendering path
 - 2022-04-11 16:29 [vectordcm] fix: resolve edge case in image loading flow
+- 2022-04-13 12:32 [vectordcm] test: expand regression scenario coverage
