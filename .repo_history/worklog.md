@@ -498,3 +498,4 @@ Initial project import and baseline modules.
 - 2022-04-22 17:51 [vectordcm] fix: resolve edge case in image loading flow
 - 2022-04-26 17:01 [vectordcm] fix: patch null handling in pipeline step
 - 2022-05-02 20:15 [wangmeddev] fix: patch null handling in pipeline step
+- 2022-05-08 12:30 [vectordcm] test: expand regression scenario coverage
