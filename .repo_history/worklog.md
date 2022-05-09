@@ -500,3 +500,4 @@ Initial project import and baseline modules.
 - 2022-05-02 20:15 [wangmeddev] fix: patch null handling in pipeline step
 - 2022-05-08 12:30 [vectordcm] test: expand regression scenario coverage
 - 2022-05-09 10:36 [vectordcm] chore: improve project structure housekeeping
+- 2022-05-09 14:55 [vectordcm] build: adjust project configuration for stability
