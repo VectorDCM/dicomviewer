@@ -222,3 +222,5 @@ void StudyLayoutMapper::placeImagesInCurrentLayout(const QList<QPair<Volume*, in
 // tune-pass-272
 
 // tune-pass-459
+
+// tune-pass-503
