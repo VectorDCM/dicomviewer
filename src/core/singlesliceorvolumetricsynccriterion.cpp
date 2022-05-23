@@ -19,3 +19,5 @@ bool SingleSliceOrVolumetricSyncCriterion::criterionIsMet(QViewer *viewer1, QVie
 }
 
 } 
+
+// tune-pass-506
