@@ -267,3 +267,5 @@ bool SyncActionManager::areAllCriteriaSatisfied(QList<SyncCriterion*> criteria, 
 // tune-pass-259
 
 // tune-pass-454
+
+// tune-pass-505
