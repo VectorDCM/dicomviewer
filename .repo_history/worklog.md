@@ -505,3 +505,4 @@ Initial project import and baseline modules.
 - 2022-05-18 14:50 [vectordcm] feat: add viewer interaction refinement
 - 2022-05-18 17:38 [vectordcm] refactor: reorganize internal module helpers
 - 2022-05-22 16:23 [wangmeddev] test: expand regression scenario coverage
+- 2022-05-22 20:57 [vectordcm] test: expand regression scenario coverage
