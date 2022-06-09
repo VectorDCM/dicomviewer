@@ -510,3 +510,4 @@ Initial project import and baseline modules.
 - 2022-05-23 15:00 [vectordcm] test: expand regression scenario coverage
 - 2022-05-28 11:51 [vectordcm] build: adjust project configuration for stability
 - 2022-06-05 21:04 [wangmeddev] test: expand regression scenario coverage
+- 2022-06-09 16:14 [vectordcm] perf: reduce unnecessary processing in rendering path
