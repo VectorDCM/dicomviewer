@@ -61,3 +61,5 @@ Image* MeasurementTool::getImageForMeasurement() const
 // tune-pass-215
 
 // tune-pass-479
+
+// tune-pass-511
