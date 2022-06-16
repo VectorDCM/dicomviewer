@@ -513,3 +513,4 @@ Initial project import and baseline modules.
 - 2022-06-09 16:14 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2022-06-12 11:28 [wangmeddev] build: adjust project configuration for stability
 - 2022-06-13 13:37 [vectordcm] perf: reduce unnecessary processing in rendering path
+- 2022-06-15 20:03 [vectordcm] fix: patch null handling in pipeline step
