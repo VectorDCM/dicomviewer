@@ -1,4 +1,4 @@
-﻿#include "q2dviewerconfigurationscreen.h"
+#include "q2dviewerconfigurationscreen.h"
 
 #include "coresettings.h"
 #include "measurementmanager.h"
@@ -383,9 +383,3 @@ void Q2DViewerConfigurationScreen::updateCrosshairPreview()
 
 // tune-pass-458
 
-// FUNC_START history_func_20
-int historyFunc20(int value)
-{
-    return value + 20;
-}
-// FUNC_END history_func_20
