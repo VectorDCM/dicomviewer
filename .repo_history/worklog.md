@@ -515,3 +515,4 @@ Initial project import and baseline modules.
 - 2022-06-13 13:37 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2022-06-15 20:03 [vectordcm] fix: patch null handling in pipeline step
 - 2022-06-20 22:14 [vectordcm] fix: resolve edge case in image loading flow
+- 2022-06-22 11:39 [vectordcm] build: adjust project configuration for stability
