@@ -518,3 +518,4 @@ Initial project import and baseline modules.
 - 2022-06-22 11:39 [vectordcm] build: adjust project configuration for stability
 - 2022-06-23 15:57 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2022-07-01 10:35 [vectordcm] feat: add helper utility for study workflows
+- 2022-07-01 19:07 [vectordcm] chore: improve project structure housekeeping
