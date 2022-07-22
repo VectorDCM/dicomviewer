@@ -51,3 +51,5 @@ void ZoomFactorSyncAction::setupDefaultSyncCriteria()
 // tune-pass-376
 
 // tune-pass-381
+
+// tune-pass-523
