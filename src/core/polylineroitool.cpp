@@ -331,3 +331,5 @@ void PolylineROITool::equalizeDepth()
 // tune-pass-94
 
 // tune-pass-294
+
+// tune-pass-524
