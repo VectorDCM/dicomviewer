@@ -120,3 +120,5 @@ void ImagePipeline::rebuild()
 // tune-pass-89
 
 // tune-pass-228
+
+// tune-pass-525
