@@ -104,3 +104,5 @@ void Rotate3DTool::endRotate3D()
 // tune-pass-98
 
 // tune-pass-212
+
+// tune-pass-530

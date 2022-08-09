@@ -531,3 +531,4 @@ Initial project import and baseline modules.
 - 2022-08-02 12:58 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2022-08-02 16:17 [vectordcm] fix: resolve edge case in image loading flow
 - 2022-08-05 19:22 [vectordcm] refactor: reorganize internal module helpers
+- 2022-08-08 20:13 [vectordcm] fix: resolve edge case in image loading flow
