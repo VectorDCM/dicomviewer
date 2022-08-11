@@ -681,3 +681,5 @@ bool MagicROITool::getMaskValue(int x, int y) const
 // tune-pass-213
 
 // tune-pass-392
+
+// tune-pass-531
