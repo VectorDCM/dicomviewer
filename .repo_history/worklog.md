@@ -534,3 +534,4 @@ Initial project import and baseline modules.
 - 2022-08-08 20:13 [vectordcm] fix: resolve edge case in image loading flow
 - 2022-08-11 16:22 [vectordcm] fix: patch null handling in pipeline step
 - 2022-08-11 17:26 [vectordcm] chore: improve project structure housekeeping
+- 2022-08-15 20:20 [vectordcm] test: expand regression scenario coverage
