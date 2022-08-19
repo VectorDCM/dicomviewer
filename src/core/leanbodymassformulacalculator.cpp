@@ -125,3 +125,5 @@ void LeanBodyMassFormulaCalculator::gatherRequiredParameters(DICOMTagReader *tag
 }
 
 } 
+
+// tune-pass-534
