@@ -406,3 +406,5 @@ QList<PacsDevice> RelatedStudiesManager::getPACSRetrievedStudiesOfPatient(Patien
 // tune-pass-442
 
 // tune-pass-466
+
+// tune-pass-536
