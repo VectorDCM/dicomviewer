@@ -544,3 +544,4 @@ Initial project import and baseline modules.
 - 2022-08-31 14:01 [vectordcm] build: adjust project configuration for stability
 - 2022-09-02 15:54 [wangmeddev] perf: reduce unnecessary processing in rendering path
 - 2022-09-07 19:03 [vectordcm] feat: add viewer interaction refinement
+- 2022-09-09 15:17 [vectordcm] perf: reduce unnecessary processing in rendering path
