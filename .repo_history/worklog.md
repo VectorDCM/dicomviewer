@@ -546,3 +546,4 @@ Initial project import and baseline modules.
 - 2022-09-07 19:03 [vectordcm] feat: add viewer interaction refinement
 - 2022-09-09 15:17 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2022-09-09 15:17 [vectordcm] refactor: reorganize internal module helpers
+- 2022-09-11 15:55 [vectordcm] test: expand regression scenario coverage
