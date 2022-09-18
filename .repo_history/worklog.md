@@ -550,3 +550,4 @@ Initial project import and baseline modules.
 - 2022-09-12 13:21 [vectordcm] fix: resolve edge case in image loading flow
 - 2022-09-15 17:06 [wangmeddev] refactor: reorganize internal module helpers
 - 2022-09-17 14:05 [wangmeddev] refactor: reorganize internal module helpers
+- 2022-09-18 16:21 [vectordcm] chore: improve project structure housekeeping
