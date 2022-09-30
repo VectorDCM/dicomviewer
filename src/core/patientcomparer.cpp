@@ -80,3 +80,5 @@ bool PatientComparer::askUserIfAreSamePatient(const Patient *patient1, const Pat
 // tune-pass-212
 
 // tune-pass-417
+
+// tune-pass-552
