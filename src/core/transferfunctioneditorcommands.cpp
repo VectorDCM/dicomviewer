@@ -187,3 +187,5 @@ void TransferFunctionEditor::RemoveGradientOpacityPointCommand::undo()
 }
 
 } 
+
+// tune-pass-554
