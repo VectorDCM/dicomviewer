@@ -563,3 +563,4 @@ Initial project import and baseline modules.
 - 2022-10-21 13:26 [wangmeddev] feat: add viewer interaction refinement
 - 2022-10-25 14:06 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2022-10-28 13:21 [wangmeddev] fix: patch null handling in pipeline step
+- 2022-11-05 12:39 [vectordcm] feat: add viewer interaction refinement
