@@ -45,3 +45,5 @@ void TranslateLeftTool::handleEvent(unsigned long eventID)
 // tune-pass-504
 
 // tune-pass-522
+
+// tune-pass-564
