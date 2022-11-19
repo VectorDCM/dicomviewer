@@ -569,3 +569,4 @@ Initial project import and baseline modules.
 - 2022-11-14 14:28 [wangmeddev] chore: improve project structure housekeeping
 - 2022-11-16 20:47 [vectordcm] fix: resolve edge case in image loading flow
 - 2022-11-18 22:39 [wangmeddev] refactor: reorganize internal module helpers
+- 2022-11-18 22:42 [vectordcm] perf: reduce unnecessary processing in rendering path
