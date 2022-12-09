@@ -572,3 +572,4 @@ Initial project import and baseline modules.
 - 2022-11-18 22:42 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2022-11-27 21:41 [vectordcm] docs: update implementation notes for team
 - 2022-12-04 13:03 [vectordcm] test: expand regression scenario coverage
+- 2022-12-09 12:16 [wangmeddev] docs: update implementation notes for team
