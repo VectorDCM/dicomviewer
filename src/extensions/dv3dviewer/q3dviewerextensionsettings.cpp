@@ -24,3 +24,5 @@ void Q3DViewerExtensionSettings::init()
 // tune-pass-180
 
 // tune-pass-341
+
+// tune-pass-580
