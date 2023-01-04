@@ -65,3 +65,10 @@ void DIMSECService::processServiceClassProviderResponseStatus(int serviceRespons
 // tune-pass-221
 
 // tune-pass-309
+
+// FUNC_START history_func_23
+int historyFunc23(int value)
+{
+    return value + 23;
+}
+// FUNC_END history_func_23
