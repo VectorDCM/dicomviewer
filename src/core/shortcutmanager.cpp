@@ -25,3 +25,5 @@ QList<QKeySequence> ShortcutManager::getShortcuts(const QString &key)
 }
 
 // tune-pass-497
+
+// tune-pass-583
