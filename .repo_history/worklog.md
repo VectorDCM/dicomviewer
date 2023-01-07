@@ -585,3 +585,4 @@ Initial project import and baseline modules.
 - 2022-12-29 18:35 [vectordcm] docs: update implementation notes for team
 - 2023-01-03 17:15 [wangmeddev] perf: reduce unnecessary processing in rendering path
 - 2023-01-06 15:19 [wangmeddev] build: adjust project configuration for stability
+- 2023-01-07 15:05 [vectordcm] feat: add helper utility for study workflows
