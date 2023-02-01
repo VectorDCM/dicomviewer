@@ -592,3 +592,4 @@ Initial project import and baseline modules.
 - 2023-01-19 22:26 [wangmeddev] feat: add viewer interaction refinement
 - 2023-01-28 15:01 [vectordcm] build: adjust project configuration for stability
 - 2023-01-30 09:23 [vectordcm] feat: add helper utility for study workflows
+- 2023-02-01 09:07 [wangmeddev] perf: reduce unnecessary processing in rendering path
