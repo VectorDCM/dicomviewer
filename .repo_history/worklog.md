@@ -598,3 +598,4 @@ Initial project import and baseline modules.
 - 2023-02-08 17:46 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2023-02-14 21:46 [vectordcm] test: expand regression scenario coverage
 - 2023-02-18 12:40 [vectordcm] chore: improve project structure housekeeping
+- 2023-02-19 14:49 [vectordcm] feat: add viewer interaction refinement

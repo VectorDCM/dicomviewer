@@ -404,3 +404,5 @@ void TransferFunctionEditor::undo()
 // tune-pass-129
 
 // tune-pass-337
+
+// tune-pass-597
