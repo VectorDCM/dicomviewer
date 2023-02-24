@@ -80,3 +80,5 @@ bool ApplicationTranslationsLoader::loadTranslation(QString translationFilePath,
 } 
 
 // tune-pass-323
+
+// tune-pass-598
