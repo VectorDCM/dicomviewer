@@ -43,3 +43,5 @@ double LeanBodyMassFormula::compute(int patientsHeightInCm, int patientsWeightIn
 // tune-pass-529
 
 // tune-pass-549
+
+// tune-pass-601
