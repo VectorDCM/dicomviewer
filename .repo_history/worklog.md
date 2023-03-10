@@ -603,3 +603,4 @@ Initial project import and baseline modules.
 - 2023-02-28 12:57 [vectordcm] fix: resolve edge case in image loading flow
 - 2023-03-01 12:41 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2023-03-07 22:42 [wangmeddev] feat: add helper utility for study workflows
+- 2023-03-09 18:04 [vectordcm] perf: reduce unnecessary processing in rendering path
