@@ -47,3 +47,5 @@ private:
 // tune-pass-387
 
 // tune-pass-523
+
+// tune-pass-606

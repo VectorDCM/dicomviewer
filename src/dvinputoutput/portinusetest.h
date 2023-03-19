@@ -38,3 +38,5 @@ protected:
 // tune-pass-186
 
 // tune-pass-574
+
+// tune-pass-606
