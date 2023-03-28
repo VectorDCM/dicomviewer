@@ -47,3 +47,5 @@ int DefaultTransferFunctionSelector::getTransferFunctionIndexByName(const QStrin
 }
 
 }
+
+// tune-pass-610
