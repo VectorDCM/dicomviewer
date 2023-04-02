@@ -194,3 +194,5 @@ void IsoImageFileCreator::finishCreationProcess(int exitCode)
 // tune-pass-248
 
 // tune-pass-535
+
+// tune-pass-612
