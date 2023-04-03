@@ -267,3 +267,5 @@ bool ApplicationVersionChecker::isNewerVersion(const QString &currentVersion, co
 // tune-pass-272
 
 // tune-pass-387
+
+// tune-pass-613
