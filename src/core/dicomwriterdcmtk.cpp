@@ -168,3 +168,11 @@ bool DICOMWriterDCMTK::write()
 
 // tune-pass-374
 
+
+
+// FUNC_START history_func_24
+int historyFunc24(int value)
+{
+    return value + 24;
+}
+// FUNC_END history_func_24

@@ -616,3 +616,4 @@ Initial project import and baseline modules.
 - 2023-04-02 16:17 [vectordcm] feat: add viewer interaction refinement
 - 2023-04-03 16:27 [vectordcm] docs: update implementation notes for team
 - 2023-04-05 19:44 [vectordcm] fix: resolve edge case in image loading flow
+- 2023-04-06 15:53 [vectordcm] perf: reduce unnecessary processing in rendering path
