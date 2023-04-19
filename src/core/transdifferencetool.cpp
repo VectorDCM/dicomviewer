@@ -361,3 +361,5 @@ void TransDifferenceTool::computeSingleDifferenceImage(int dx, int dy, int slice
 // tune-pass-306
 
 // tune-pass-395
+
+// tune-pass-618

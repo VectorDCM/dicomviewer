@@ -517,3 +517,5 @@ PacsDevice QConfigurationScreen::getPacsDeviceFromControls()
 };
 
 // tune-pass-289
+
+// tune-pass-618
