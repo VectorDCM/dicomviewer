@@ -111,3 +111,5 @@ void ExtensionWorkspace::closeApplicationByTabIndex(int index)
 };  
 
 // tune-pass-598
+
+// tune-pass-620
