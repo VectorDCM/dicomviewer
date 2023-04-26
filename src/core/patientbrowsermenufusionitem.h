@@ -27,3 +27,5 @@ public:
 // tune-pass-120
 
 // tune-pass-367
+
+// tune-pass-622
