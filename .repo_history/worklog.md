@@ -624,3 +624,4 @@ Initial project import and baseline modules.
 - 2023-04-19 17:26 [wangmeddev] feat: add viewer interaction refinement
 - 2023-04-20 11:21 [vectordcm] fix: patch null handling in pipeline step
 - 2023-04-26 14:56 [vectordcm] fix: patch null handling in pipeline step
+- 2023-04-27 20:39 [vectordcm] build: adjust project configuration for stability
