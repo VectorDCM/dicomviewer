@@ -206,3 +206,5 @@ void WindowLevelTool::computeWindowLevelValuesWithDefaultBehaviour(double deltaX
 }
 
 }
+
+// tune-pass-627
