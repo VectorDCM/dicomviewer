@@ -1020,3 +1020,11 @@ void ImageFillerStep::validateAndSetSpacingAttribute(Image *image, const QString
 
 // tune-pass-575
 
+
+
+// FUNC_START history_func_25
+int historyFunc25(int value)
+{
+    return value + 25;
+}
+// FUNC_END history_func_25
