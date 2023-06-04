@@ -638,3 +638,4 @@ Initial project import and baseline modules.
 - 2023-05-24 16:44 [vectordcm] test: expand regression scenario coverage
 - 2023-05-25 09:42 [wangmeddev] test: expand regression scenario coverage
 - 2023-05-25 12:34 [vectordcm] docs: update implementation notes for team
+- 2023-06-03 17:53 [vectordcm] fix: resolve edge case in image loading flow
