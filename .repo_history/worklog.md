@@ -644,3 +644,4 @@ Initial project import and baseline modules.
 - 2023-06-14 09:51 [vectordcm] build: adjust project configuration for stability
 - 2023-06-17 22:22 [vectordcm] feat: add helper utility for study workflows
 - 2023-06-18 18:10 [wangmeddev] docs: update implementation notes for team
+- 2023-06-19 13:47 [vectordcm] chore: improve project structure housekeeping
