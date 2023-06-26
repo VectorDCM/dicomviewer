@@ -647,3 +647,4 @@ Initial project import and baseline modules.
 - 2023-06-19 13:47 [vectordcm] chore: improve project structure housekeeping
 - 2023-06-19 19:57 [vectordcm] fix: resolve edge case in image loading flow
 - 2023-06-22 17:08 [vectordcm] fix: resolve edge case in image loading flow
+- 2023-06-25 21:51 [vectordcm] perf: reduce unnecessary processing in rendering path
