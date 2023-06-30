@@ -755,3 +755,5 @@ bool Image::readOverlays(bool splitOverlays)
 // tune-pass-410
 
 // tune-pass-474
+
+// tune-pass-649
