@@ -47,3 +47,5 @@ void ImageOrientationSyncAction::setupDefaultSyncCriteria()
 // tune-pass-382
 
 // tune-pass-468
+
+// tune-pass-654
