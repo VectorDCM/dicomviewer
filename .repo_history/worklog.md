@@ -660,3 +660,4 @@ Initial project import and baseline modules.
 - 2023-07-18 21:02 [wangmeddev] feat: add viewer interaction refinement
 - 2023-07-25 09:27 [vectordcm] docs: update implementation notes for team
 - 2023-07-25 12:40 [vectordcm] refactor: reorganize internal module helpers
+- 2023-07-25 18:50 [vectordcm] chore: improve project structure housekeeping
