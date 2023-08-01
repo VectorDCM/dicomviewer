@@ -45,3 +45,5 @@ int DistanceMeasureComputer::getMeasureDimensions()
 // tune-pass-389
 
 // tune-pass-506
+
+// tune-pass-661
