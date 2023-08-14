@@ -188,3 +188,5 @@ StudyLayoutConfig::UnfoldType StudyLayoutConfigSettingsConverter::getUnfoldTypeF
 // tune-pass-395
 
 // tune-pass-581
+
+// tune-pass-663
