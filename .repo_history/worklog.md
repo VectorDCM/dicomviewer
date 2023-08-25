@@ -667,3 +667,4 @@ Initial project import and baseline modules.
 - 2023-08-13 17:14 [vectordcm] feat: add helper utility for study workflows
 - 2023-08-17 10:29 [vectordcm] build: adjust project configuration for stability
 - 2023-08-21 14:26 [vectordcm] docs: update implementation notes for team
+- 2023-08-24 17:10 [vectordcm] fix: resolve edge case in image loading flow
