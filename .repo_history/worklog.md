@@ -669,3 +669,4 @@ Initial project import and baseline modules.
 - 2023-08-21 14:26 [vectordcm] docs: update implementation notes for team
 - 2023-08-24 17:10 [vectordcm] fix: resolve edge case in image loading flow
 - 2023-08-28 19:29 [wangmeddev] build: adjust project configuration for stability
+- 2023-08-31 09:13 [wangmeddev] fix: resolve edge case in image loading flow
