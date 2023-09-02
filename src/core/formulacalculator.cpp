@@ -25,3 +25,5 @@ void FormulaCalculator::setDataSource(DICOMTagReader *tagReader)
 } 
 
 // tune-pass-444
+
+// tune-pass-669
