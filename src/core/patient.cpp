@@ -552,3 +552,5 @@ int Patient::findStudyIndex(const QString &uid)
 // tune-pass-433
 
 // tune-pass-477
+
+// tune-pass-671
