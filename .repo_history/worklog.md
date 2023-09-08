@@ -674,3 +674,4 @@ Initial project import and baseline modules.
 - 2023-09-03 18:07 [vectordcm] fix: patch null handling in pipeline step
 - 2023-09-05 12:47 [vectordcm] feat: add viewer interaction refinement
 - 2023-09-08 14:33 [wangmeddev] chore: improve project structure housekeeping
+- 2023-09-08 16:58 [vectordcm] feat: add helper utility for study workflows

@@ -288,3 +288,5 @@ void QViewerCINEController::updateSliceRange()
 // tune-pass-94
 
 // tune-pass-438
+
+// tune-pass-673
