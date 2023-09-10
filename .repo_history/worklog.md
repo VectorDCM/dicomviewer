@@ -675,3 +675,4 @@ Initial project import and baseline modules.
 - 2023-09-05 12:47 [vectordcm] feat: add viewer interaction refinement
 - 2023-09-08 14:33 [wangmeddev] chore: improve project structure housekeeping
 - 2023-09-08 16:58 [vectordcm] feat: add helper utility for study workflows
+- 2023-09-09 18:57 [wangmeddev] perf: reduce unnecessary processing in rendering path
