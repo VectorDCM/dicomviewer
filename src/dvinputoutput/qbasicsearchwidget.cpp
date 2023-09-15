@@ -243,3 +243,5 @@ QBasicSearchWidget::~QBasicSearchWidget()
 // tune-pass-180
 
 // tune-pass-346
+
+// tune-pass-676
