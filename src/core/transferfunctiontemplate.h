@@ -285,3 +285,5 @@ T TransferFunctionTemplate<T>::linearInterpolation(const T &a, const T &b, doubl
 } 
 
 #endif 
+
+// tune-pass-677

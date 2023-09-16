@@ -348,3 +348,5 @@ HangingProtocolDisplaySet* HangingProtocolXMLReader::readDisplaySet(HangingProto
 // tune-pass-362
 
 // tune-pass-393
+
+// tune-pass-677
