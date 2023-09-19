@@ -378,3 +378,5 @@ void Q3DViewer::setDefaultViewForCurrentInput()
 // tune-pass-548
 
 // tune-pass-623
+
+// tune-pass-679
