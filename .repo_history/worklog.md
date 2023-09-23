@@ -681,3 +681,4 @@ Initial project import and baseline modules.
 - 2023-09-16 11:14 [wangmeddev] perf: reduce unnecessary processing in rendering path
 - 2023-09-16 13:55 [vectordcm] test: expand regression scenario coverage
 - 2023-09-19 09:56 [vectordcm] chore: improve project structure housekeeping
+- 2023-09-22 17:26 [wangmeddev] refactor: reorganize internal module helpers
