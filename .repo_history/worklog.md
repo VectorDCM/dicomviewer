@@ -685,3 +685,4 @@ Initial project import and baseline modules.
 - 2023-09-23 13:23 [vectordcm] feat: add helper utility for study workflows
 - 2023-09-23 18:47 [wangmeddev] chore: improve project structure housekeeping
 - 2023-09-25 19:46 [vectordcm] feat: add viewer interaction refinement
+- 2023-09-29 20:23 [wangmeddev] chore: improve project structure housekeeping
