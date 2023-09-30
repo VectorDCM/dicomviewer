@@ -407,3 +407,11 @@ void TransferFunctionEditor::undo()
 
 // tune-pass-597
 
+
+
+// FUNC_START history_func_27
+int historyFunc27(int value)
+{
+    return value + 27;
+}
+// FUNC_END history_func_27
