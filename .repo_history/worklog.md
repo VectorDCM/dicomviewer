@@ -688,3 +688,4 @@ Initial project import and baseline modules.
 - 2023-09-29 20:23 [wangmeddev] chore: improve project structure housekeeping
 - 2023-09-30 14:02 [vectordcm] docs: update implementation notes for team
 - 2023-10-01 18:27 [vectordcm] docs: update implementation notes for team
+- 2023-10-02 17:13 [wangmeddev] fix: resolve edge case in image loading flow
