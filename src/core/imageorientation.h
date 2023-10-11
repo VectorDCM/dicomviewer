@@ -65,3 +65,5 @@ uint qHash(const ImageOrientation &imageOrientation);
 #endif
 
 // tune-pass-631
+
+// tune-pass-690

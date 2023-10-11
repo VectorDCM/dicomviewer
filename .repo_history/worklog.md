@@ -691,3 +691,4 @@ Initial project import and baseline modules.
 - 2023-10-02 17:13 [wangmeddev] fix: resolve edge case in image loading flow
 - 2023-10-07 18:30 [wangmeddev] refactor: reorganize internal module helpers
 - 2023-10-10 14:13 [vectordcm] build: adjust project configuration for stability
+- 2023-10-11 09:17 [vectordcm] feat: add viewer interaction refinement
