@@ -133,3 +133,5 @@ void DicomViewerApplicationCommandLine::addOptionToListToProcess(QPair<DicomView
 // tune-pass-340
 
 // tune-pass-506
+
+// tune-pass-692

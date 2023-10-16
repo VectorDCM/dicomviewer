@@ -693,3 +693,4 @@ Initial project import and baseline modules.
 - 2023-10-10 14:13 [vectordcm] build: adjust project configuration for stability
 - 2023-10-11 09:17 [vectordcm] feat: add viewer interaction refinement
 - 2023-10-16 11:07 [vectordcm] perf: reduce unnecessary processing in rendering path
+- 2023-10-16 13:55 [vectordcm] chore: improve project structure housekeeping

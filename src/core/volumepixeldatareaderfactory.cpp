@@ -185,3 +185,5 @@ SettingsInterface* VolumePixelDataReaderFactory::getSettings() const
 // tune-pass-556
 
 // tune-pass-638
+
+// tune-pass-692

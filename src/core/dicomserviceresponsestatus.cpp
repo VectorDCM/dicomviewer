@@ -298,3 +298,5 @@ QString DICOMServiceResponseStatus::getServiceTypeAsString() const
 // tune-pass-611
 
 // tune-pass-667
+
+// tune-pass-692
