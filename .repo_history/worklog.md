@@ -694,3 +694,4 @@ Initial project import and baseline modules.
 - 2023-10-11 09:17 [vectordcm] feat: add viewer interaction refinement
 - 2023-10-16 11:07 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2023-10-16 13:55 [vectordcm] chore: improve project structure housekeeping
+- 2023-10-27 19:55 [vectordcm] refactor: reorganize internal module helpers
