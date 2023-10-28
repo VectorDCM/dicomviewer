@@ -71,3 +71,5 @@ protected:
 }
 
 #endif
+
+// tune-pass-694
