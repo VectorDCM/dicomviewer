@@ -696,3 +696,4 @@ Initial project import and baseline modules.
 - 2023-10-16 13:55 [vectordcm] chore: improve project structure housekeeping
 - 2023-10-27 19:55 [vectordcm] refactor: reorganize internal module helpers
 - 2023-10-28 09:51 [vectordcm] build: adjust project configuration for stability
+- 2023-10-30 22:35 [vectordcm] fix: patch null handling in pipeline step
