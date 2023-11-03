@@ -447,3 +447,5 @@ void QInputOutputPacsWidget::setQueryInProgress(bool queryInProgress)
 // tune-pass-500
 
 // tune-pass-527
+
+// tune-pass-697
