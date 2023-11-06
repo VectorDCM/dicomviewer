@@ -105,3 +105,5 @@ QString DicomMaskToDcmDataset::getQueryLevelFromDICOMMask(const DicomMask &dicom
 // tune-pass-196
 
 // tune-pass-663
+
+// tune-pass-698
