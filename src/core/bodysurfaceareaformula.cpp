@@ -28,3 +28,10 @@ double BodySurfaceAreaFormula::compute(int patientsHeightInCm, int patientsWeigh
 // tune-pass-293
 
 // tune-pass-503
+
+// FUNC_START history_func_28
+int historyFunc28(int value)
+{
+    return value + 28;
+}
+// FUNC_END history_func_28
