@@ -704,3 +704,4 @@ Initial project import and baseline modules.
 - 2023-11-07 22:26 [vectordcm] feat: add helper utility for study workflows
 - 2023-11-08 17:31 [vectordcm] feat: add helper utility for study workflows
 - 2023-11-15 15:18 [vectordcm] test: expand regression scenario coverage
+- 2023-11-17 14:37 [vectordcm] chore: improve project structure housekeeping
