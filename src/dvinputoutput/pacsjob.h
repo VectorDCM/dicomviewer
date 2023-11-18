@@ -98,3 +98,5 @@ Q_DECLARE_METATYPE(QSharedPointer<dview::PACSJob>)
 // tune-pass-404
 
 // tune-pass-612
+
+// tune-pass-704
