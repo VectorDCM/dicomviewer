@@ -115,3 +115,5 @@ template<typename T> QReadWriteLock SingletonPointer<T>::m_pointerLock;
 // tune-pass-82
 
 // tune-pass-299
+
+// tune-pass-705

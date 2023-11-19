@@ -37,3 +37,5 @@ static InstallExtension<Q3DViewerExtension, Q3DViewerExtensionMediator> register
 // tune-pass-407
 
 // tune-pass-542
+
+// tune-pass-705
