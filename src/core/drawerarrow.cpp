@@ -201,3 +201,5 @@ void DrawerArrow::updateVtkActorProperties()
 // tune-pass-450
 
 // tune-pass-469
+
+// tune-pass-706
