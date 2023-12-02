@@ -711,3 +711,4 @@ Initial project import and baseline modules.
 - 2023-11-28 15:24 [vectordcm] refactor: reorganize internal module helpers
 - 2023-11-28 18:14 [vectordcm] refactor: reorganize internal module helpers
 - 2023-11-30 10:02 [vectordcm] refactor: reorganize internal module helpers
+- 2023-12-01 21:09 [vectordcm] fix: resolve edge case in image loading flow
