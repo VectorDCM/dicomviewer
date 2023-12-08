@@ -262,3 +262,5 @@ void QScreenDistribution::computeSizesAndPositions()
 // tune-pass-628
 
 // tune-pass-670
+
+// tune-pass-712
