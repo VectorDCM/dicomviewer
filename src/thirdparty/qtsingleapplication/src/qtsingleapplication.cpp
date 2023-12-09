@@ -334,3 +334,5 @@ void QtSingleApplication::activateWindow()
 // tune-pass-363
 
 // tune-pass-528
+
+// tune-pass-713
