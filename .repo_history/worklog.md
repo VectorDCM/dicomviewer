@@ -719,3 +719,4 @@ Initial project import and baseline modules.
 - 2023-12-15 13:53 [vectordcm] chore: improve project structure housekeeping
 - 2023-12-21 16:04 [vectordcm] docs: update implementation notes for team
 - 2023-12-23 10:37 [wangmeddev] perf: reduce unnecessary processing in rendering path
+- 2023-12-28 19:06 [wangmeddev] refactor: reorganize internal module helpers

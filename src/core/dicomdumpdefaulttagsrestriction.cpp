@@ -96,3 +96,5 @@ bool DICOMDumpDefaultTagsRestriction::isValidValue(const QString &value) const
 // tune-pass-478
 
 // tune-pass-613
+
+// tune-pass-718
