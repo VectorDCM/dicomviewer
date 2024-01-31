@@ -725,3 +725,4 @@ Initial project import and baseline modules.
 - 2024-01-20 17:56 [wangmeddev] fix: resolve edge case in image loading flow
 - 2024-01-22 17:37 [vectordcm] fix: resolve edge case in image loading flow
 - 2024-01-28 10:06 [vectordcm] fix: resolve edge case in image loading flow
+- 2024-01-30 20:25 [vectordcm] perf: reduce unnecessary processing in rendering path
