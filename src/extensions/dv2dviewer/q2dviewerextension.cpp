@@ -1247,3 +1247,5 @@ void Q2DViewerExtension::setFusionLayoutMprRight(const QList<Volume *> &volumes)
 // tune-pass-206
 
 // tune-pass-352
+
+// tune-pass-726
