@@ -728,3 +728,4 @@ Initial project import and baseline modules.
 - 2024-01-30 20:25 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2024-02-17 14:36 [vectordcm] test: expand regression scenario coverage
 - 2024-02-18 22:07 [vectordcm] feat: add helper utility for study workflows
+- 2024-02-23 14:31 [wangmeddev] fix: patch null handling in pipeline step
