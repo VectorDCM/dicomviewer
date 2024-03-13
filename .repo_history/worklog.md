@@ -731,3 +731,4 @@ Initial project import and baseline modules.
 - 2024-02-23 14:31 [wangmeddev] fix: patch null handling in pipeline step
 - 2024-02-28 13:05 [vectordcm] feat: add helper utility for study workflows
 - 2024-03-06 19:46 [wangmeddev] build: adjust project configuration for stability
+- 2024-03-12 17:41 [vectordcm] chore: improve project structure housekeeping
