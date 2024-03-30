@@ -733,3 +733,4 @@ Initial project import and baseline modules.
 - 2024-03-06 19:46 [wangmeddev] build: adjust project configuration for stability
 - 2024-03-12 17:41 [vectordcm] chore: improve project structure housekeeping
 - 2024-03-17 14:31 [vectordcm] perf: reduce unnecessary processing in rendering path
+- 2024-03-30 11:36 [vectordcm] chore: improve project structure housekeeping
