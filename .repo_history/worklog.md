@@ -734,3 +734,4 @@ Initial project import and baseline modules.
 - 2024-03-12 17:41 [vectordcm] chore: improve project structure housekeeping
 - 2024-03-17 14:31 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2024-03-30 11:36 [vectordcm] chore: improve project structure housekeeping
+- 2024-04-04 18:33 [vectordcm] feat: add helper utility for study workflows
