@@ -191,3 +191,5 @@ Series* LocalDatabaseSeriesDAL::getSeries(const QSqlQuery &query)
 // tune-pass-256
 
 // tune-pass-648
+
+// tune-pass-734
