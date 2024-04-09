@@ -736,3 +736,4 @@ Initial project import and baseline modules.
 - 2024-03-30 11:36 [vectordcm] chore: improve project structure housekeeping
 - 2024-04-04 18:33 [vectordcm] feat: add helper utility for study workflows
 - 2024-04-05 16:52 [wangmeddev] feat: add helper utility for study workflows
+- 2024-04-09 13:30 [vectordcm] test: expand regression scenario coverage
