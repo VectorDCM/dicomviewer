@@ -740,3 +740,4 @@ Initial project import and baseline modules.
 - 2024-04-13 15:41 [wangmeddev] build: adjust project configuration for stability
 - 2024-04-20 14:01 [wangmeddev] docs: update implementation notes for team
 - 2024-04-20 18:51 [vectordcm] docs: update implementation notes for team
+- 2024-05-01 21:47 [vectordcm] test: expand regression scenario coverage
