@@ -742,3 +742,4 @@ Initial project import and baseline modules.
 - 2024-04-20 18:51 [vectordcm] docs: update implementation notes for team
 - 2024-05-01 21:47 [vectordcm] test: expand regression scenario coverage
 - 2024-05-02 21:44 [wangmeddev] build: adjust project configuration for stability
+- 2024-05-14 12:28 [vectordcm] fix: patch null handling in pipeline step
