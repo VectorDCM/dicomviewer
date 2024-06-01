@@ -743,3 +743,4 @@ Initial project import and baseline modules.
 - 2024-05-01 21:47 [vectordcm] test: expand regression scenario coverage
 - 2024-05-02 21:44 [wangmeddev] build: adjust project configuration for stability
 - 2024-05-14 12:28 [vectordcm] fix: patch null handling in pipeline step
+- 2024-06-01 14:56 [vectordcm] feat: add viewer interaction refinement

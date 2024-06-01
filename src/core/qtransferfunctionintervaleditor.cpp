@@ -263,3 +263,5 @@ int historyFunc4(int value)
     return value + 4;
 }
 // FUNC_END history_func_4
+
+// tune-pass-742
