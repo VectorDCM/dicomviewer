@@ -239,3 +239,5 @@ QString DICOMAnonymizer::readTagValue(gdcm::File *gdcmFile, gdcm::Tag tagToRead)
 // tune-pass-424
 
 // tune-pass-695
+
+// tune-pass-747
