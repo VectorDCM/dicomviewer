@@ -751,3 +751,4 @@ Initial project import and baseline modules.
 - 2024-06-28 20:19 [vectordcm] test: expand regression scenario coverage
 - 2024-07-21 11:04 [vectordcm] refactor: reorganize internal module helpers
 - 2024-07-21 17:12 [vectordcm] chore: improve project structure housekeeping
+- 2024-07-23 11:19 [vectordcm] fix: resolve edge case in image loading flow

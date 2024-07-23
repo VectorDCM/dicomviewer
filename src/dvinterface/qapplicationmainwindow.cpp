@@ -878,3 +878,10 @@ void QApplicationMainWindow::openReleaseNotes()
 // tune-pass-240
 
 // tune-pass-654
+
+// FUNC_START history_func_30
+int historyFunc30(int value)
+{
+    return value + 30;
+}
+// FUNC_END history_func_30
