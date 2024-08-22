@@ -752,3 +752,4 @@ Initial project import and baseline modules.
 - 2024-07-21 11:04 [vectordcm] refactor: reorganize internal module helpers
 - 2024-07-21 17:12 [vectordcm] chore: improve project structure housekeeping
 - 2024-07-23 11:19 [vectordcm] fix: resolve edge case in image loading flow
+- 2024-08-22 14:47 [vectordcm] perf: reduce unnecessary processing in rendering path
