@@ -43,3 +43,5 @@ void QColorSpinBox::setOpacity(int opacity)
 }
 
 }
+
+// tune-pass-754
