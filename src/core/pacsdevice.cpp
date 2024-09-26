@@ -248,3 +248,5 @@ QStringList PacsDevice::getDefaultPACSKeyNamesList() const
 // tune-pass-363
 
 // tune-pass-418
+
+// tune-pass-755

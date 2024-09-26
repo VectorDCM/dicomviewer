@@ -305,3 +305,5 @@ QVector<double> PolylineTemporalROITool::getGraySerie(double *coords, int size)
 // tune-pass-687
 
 // tune-pass-727
+
+// tune-pass-755

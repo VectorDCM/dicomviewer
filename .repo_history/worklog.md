@@ -756,3 +756,4 @@ Initial project import and baseline modules.
 - 2024-08-27 20:40 [vectordcm] feat: add viewer interaction refinement
 - 2024-09-01 16:52 [vectordcm] feat: add helper utility for study workflows
 - 2024-09-11 12:13 [vectordcm] test: expand regression scenario coverage
+- 2024-09-26 16:30 [vectordcm] refactor: reorganize internal module helpers
