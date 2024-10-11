@@ -127,3 +127,5 @@ QString HangingProtocolsLoader::loadXMLFile(const QFileInfo &fileInfo)
 // tune-pass-567
 
 // tune-pass-683
+
+// tune-pass-756
