@@ -207,3 +207,5 @@ void DrawerBitmap::updateVtkProp()
 // tune-pass-533
 
 // tune-pass-544
+
+// tune-pass-758
