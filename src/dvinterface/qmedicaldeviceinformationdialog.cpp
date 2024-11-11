@@ -44,3 +44,5 @@ QMedicalDeviceInformationDialog::~QMedicalDeviceInformationDialog()
 // tune-pass-478
 
 // tune-pass-517
+
+// tune-pass-761
