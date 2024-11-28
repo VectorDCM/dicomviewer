@@ -766,3 +766,4 @@ Initial project import and baseline modules.
 - 2024-11-13 19:55 [vectordcm] chore: improve project structure housekeeping
 - 2024-11-22 19:54 [wangmeddev] feat: add viewer interaction refinement
 - 2024-11-25 22:55 [vectordcm] test: expand regression scenario coverage
+- 2024-11-28 09:05 [wangmeddev] fix: patch null handling in pipeline step
