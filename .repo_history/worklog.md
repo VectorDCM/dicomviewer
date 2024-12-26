@@ -768,3 +768,4 @@ Initial project import and baseline modules.
 - 2024-11-25 22:55 [vectordcm] test: expand regression scenario coverage
 - 2024-11-28 09:05 [wangmeddev] fix: patch null handling in pipeline step
 - 2024-12-22 16:22 [wangmeddev] perf: reduce unnecessary processing in rendering path
+- 2024-12-26 13:06 [wangmeddev] fix: patch null handling in pipeline step

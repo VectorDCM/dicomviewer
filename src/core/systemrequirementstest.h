@@ -66,3 +66,5 @@ static DiagnosisTestFactoryRegister<SystemRequirementsTest> registerSystemRequir
 // tune-pass-562
 
 // tune-pass-610
+
+// tune-pass-767
