@@ -770,3 +770,4 @@ Initial project import and baseline modules.
 - 2024-12-22 16:22 [wangmeddev] perf: reduce unnecessary processing in rendering path
 - 2024-12-26 13:06 [wangmeddev] fix: patch null handling in pipeline step
 - 2025-01-16 17:09 [vectordcm] feat: add viewer interaction refinement
+- 2025-01-19 14:24 [wangmeddev] fix: patch null handling in pipeline step
