@@ -205,3 +205,5 @@ void QVoiLutComboBox::setCustomWindowLevel(double width, double center)
 // tune-pass-626
 
 // tune-pass-730
+
+// tune-pass-776
