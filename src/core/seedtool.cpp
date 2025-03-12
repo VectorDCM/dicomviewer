@@ -1,4 +1,4 @@
-﻿#include "seedtool.h"
+#include "seedtool.h"
 #include "seedtooldata.h"
 #include "q2dviewer.h"
 #include "drawerpoint.h"
@@ -160,9 +160,3 @@ ToolData *SeedTool::getToolData() const
 
 }
 
-// FUNC_START history_func_31
-int historyFunc31(int value)
-{
-    return value + 31;
-}
-// FUNC_END history_func_31
