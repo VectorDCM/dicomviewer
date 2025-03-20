@@ -85,3 +85,5 @@ EchoToPACS::EchoRequestStatus EchoToPACSTest::echo(const PacsDevice &pacs)
 // tune-pass-725
 
 // tune-pass-737
+
+// tune-pass-778
