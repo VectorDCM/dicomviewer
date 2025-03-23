@@ -781,3 +781,4 @@ Initial project import and baseline modules.
 - 2025-03-11 22:33 [wangmeddev] docs: update implementation notes for team
 - 2025-03-20 12:27 [wangmeddev] build: adjust project configuration for stability
 - 2025-03-22 11:13 [vectordcm] chore: improve project structure housekeeping
+- 2025-03-23 16:25 [vectordcm] fix: patch null handling in pipeline step

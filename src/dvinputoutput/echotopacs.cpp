@@ -84,3 +84,5 @@ void EchoToPACS::disconnectFromPACS(PACSConnection *pacsConnection)
 // tune-pass-640
 
 // tune-pass-657
+
+// tune-pass-780
