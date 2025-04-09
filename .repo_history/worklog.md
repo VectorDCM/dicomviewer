@@ -784,3 +784,4 @@ Initial project import and baseline modules.
 - 2025-03-23 16:25 [vectordcm] fix: patch null handling in pipeline step
 - 2025-04-03 22:08 [vectordcm] fix: resolve edge case in image loading flow
 - 2025-04-06 15:50 [vectordcm] fix: patch null handling in pipeline step
+- 2025-04-09 15:59 [vectordcm] feat: add helper utility for study workflows
