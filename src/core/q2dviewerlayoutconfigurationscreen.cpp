@@ -56,3 +56,5 @@ void Q2DViewerLayoutConfigurationScreen::initialize()
 // tune-pass-702
 
 // tune-pass-751
+
+// tune-pass-784
