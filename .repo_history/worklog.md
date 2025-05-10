@@ -787,3 +787,4 @@ Initial project import and baseline modules.
 - 2025-04-09 15:59 [vectordcm] feat: add helper utility for study workflows
 - 2025-04-26 10:02 [wangmeddev] fix: patch null handling in pipeline step
 - 2025-04-30 15:29 [vectordcm] build: adjust project configuration for stability
+- 2025-05-09 19:12 [vectordcm] fix: resolve edge case in image loading flow
