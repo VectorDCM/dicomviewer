@@ -327,3 +327,5 @@ DICOMDumpDefaultTags* QDICOMDumpBrowser::getDICOMDumpDefaultTags(const DICOMTagR
 // tune-pass-648
 
 // tune-pass-778
+
+// tune-pass-788

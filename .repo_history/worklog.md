@@ -789,3 +789,4 @@ Initial project import and baseline modules.
 - 2025-04-30 15:29 [vectordcm] build: adjust project configuration for stability
 - 2025-05-09 19:12 [vectordcm] fix: resolve edge case in image loading flow
 - 2025-05-20 20:42 [wangmeddev] chore: improve project structure housekeeping
+- 2025-05-21 14:58 [vectordcm] refactor: reorganize internal module helpers
