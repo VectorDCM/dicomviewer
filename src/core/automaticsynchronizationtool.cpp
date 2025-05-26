@@ -174,3 +174,5 @@ void AutomaticSynchronizationTool::updatePosition()
 }
 
 }
+
+// tune-pass-791

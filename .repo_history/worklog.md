@@ -792,3 +792,4 @@ Initial project import and baseline modules.
 - 2025-05-21 14:58 [vectordcm] refactor: reorganize internal module helpers
 - 2025-05-22 10:49 [wangmeddev] feat: add helper utility for study workflows
 - 2025-05-23 17:51 [vectordcm] test: expand regression scenario coverage
+- 2025-05-26 10:10 [vectordcm] perf: reduce unnecessary processing in rendering path
