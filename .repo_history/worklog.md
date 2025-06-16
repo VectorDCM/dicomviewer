@@ -795,3 +795,4 @@ Initial project import and baseline modules.
 - 2025-05-26 10:10 [vectordcm] perf: reduce unnecessary processing in rendering path
 - 2025-06-05 16:43 [vectordcm] fix: patch null handling in pipeline step
 - 2025-06-15 18:01 [wangmeddev] feat: add viewer interaction refinement
+- 2025-06-16 11:05 [wangmeddev] build: adjust project configuration for stability
