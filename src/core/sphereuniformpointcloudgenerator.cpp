@@ -318,3 +318,5 @@ void SphereUniformPointCloudGenerator::createGeographicVertices()
 // tune-pass-208
 
 // tune-pass-429
+
+// tune-pass-797

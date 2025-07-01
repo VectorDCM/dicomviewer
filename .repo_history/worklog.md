@@ -798,3 +798,4 @@ Initial project import and baseline modules.
 - 2025-06-16 11:05 [wangmeddev] build: adjust project configuration for stability
 - 2025-06-19 18:20 [wangmeddev] fix: resolve edge case in image loading flow
 - 2025-06-23 19:20 [vectordcm] refactor: reorganize internal module helpers
+- 2025-06-30 19:49 [wangmeddev] test: expand regression scenario coverage
