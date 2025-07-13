@@ -802,3 +802,4 @@ Initial project import and baseline modules.
 - 2025-07-03 10:38 [vectordcm] docs: update implementation notes for team
 - 2025-07-06 12:49 [wangmeddev] feat: add helper utility for study workflows
 - 2025-07-11 18:20 [vectordcm] build: adjust project configuration for stability
+- 2025-07-13 13:30 [wangmeddev] fix: resolve edge case in image loading flow
