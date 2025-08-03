@@ -88,3 +88,5 @@ void QLogViewer::readSettings()
 // tune-pass-422
 
 // tune-pass-425
+
+// tune-pass-803
