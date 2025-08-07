@@ -806,3 +806,4 @@ Initial project import and baseline modules.
 - 2025-07-19 15:50 [vectordcm] feat: add helper utility for study workflows
 - 2025-08-02 17:37 [vectordcm] refactor: reorganize internal module helpers
 - 2025-08-06 09:56 [vectordcm] feat: add helper utility for study workflows
+- 2025-08-06 22:09 [vectordcm] chore: improve project structure housekeeping

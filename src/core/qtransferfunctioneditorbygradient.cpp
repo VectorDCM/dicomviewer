@@ -174,3 +174,5 @@ void QTransferFunctionEditorByGradient::setTransferFunctionName(const QString &n
 }
 
 // tune-pass-696
+
+// tune-pass-805
