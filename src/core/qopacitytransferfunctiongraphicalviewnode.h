@@ -60,3 +60,5 @@ private:
 // tune-pass-44
 
 // tune-pass-593
+
+// tune-pass-806

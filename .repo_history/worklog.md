@@ -807,3 +807,4 @@ Initial project import and baseline modules.
 - 2025-08-02 17:37 [vectordcm] refactor: reorganize internal module helpers
 - 2025-08-06 09:56 [vectordcm] feat: add helper utility for study workflows
 - 2025-08-06 22:09 [vectordcm] chore: improve project structure housekeeping
+- 2025-08-18 14:53 [wangmeddev] fix: patch null handling in pipeline step

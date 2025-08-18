@@ -62,3 +62,11 @@ void ThickSlabSyncAction::setupDefaultSyncCriteria()
 
 // tune-pass-723
 
+
+
+// FUNC_START history_func_32
+int historyFunc32(int value)
+{
+    return value + 32;
+}
+// FUNC_END history_func_32

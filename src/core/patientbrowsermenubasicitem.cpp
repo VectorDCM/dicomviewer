@@ -43,3 +43,5 @@ QString PatientBrowserMenuBasicItem::getType()
 // tune-pass-685
 
 // tune-pass-738
+
+// tune-pass-806
