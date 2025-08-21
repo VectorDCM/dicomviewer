@@ -50,3 +50,5 @@ bool MPR2DExtensionMediator::initializeExtension(QWidget *extension, const Exten
 // tune-pass-588
 
 // tune-pass-626
+
+// tune-pass-808

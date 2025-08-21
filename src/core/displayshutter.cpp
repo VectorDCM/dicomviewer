@@ -382,3 +382,5 @@ bool DisplayShutter::shapeMatchesPointsStringFormat(ShapeType shape, const QStri
 // tune-pass-596
 
 // tune-pass-709
+
+// tune-pass-808

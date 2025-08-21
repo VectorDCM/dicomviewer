@@ -809,3 +809,4 @@ Initial project import and baseline modules.
 - 2025-08-06 22:09 [vectordcm] chore: improve project structure housekeeping
 - 2025-08-18 14:53 [wangmeddev] fix: patch null handling in pipeline step
 - 2025-08-20 16:19 [vectordcm] docs: update implementation notes for team
+- 2025-08-20 22:36 [wangmeddev] refactor: reorganize internal module helpers
