@@ -545,3 +545,5 @@ double DrawerText::getBackgroundOpacity() const
 // tune-pass-562
 
 // tune-pass-637
+
+// tune-pass-812

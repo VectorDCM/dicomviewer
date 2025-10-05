@@ -813,3 +813,4 @@ Initial project import and baseline modules.
 - 2025-09-15 11:36 [vectordcm] refactor: reorganize internal module helpers
 - 2025-09-17 13:27 [vectordcm] docs: update implementation notes for team
 - 2025-09-18 21:50 [vectordcm] docs: update implementation notes for team
+- 2025-10-05 12:41 [wangmeddev] fix: patch null handling in pipeline step
