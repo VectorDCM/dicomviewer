@@ -815,3 +815,4 @@ Initial project import and baseline modules.
 - 2025-09-18 21:50 [vectordcm] docs: update implementation notes for team
 - 2025-10-05 12:41 [wangmeddev] fix: patch null handling in pipeline step
 - 2025-10-08 22:10 [vectordcm] fix: resolve edge case in image loading flow
+- 2025-10-20 19:42 [vectordcm] perf: reduce unnecessary processing in rendering path
