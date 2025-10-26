@@ -117,3 +117,5 @@ bool HangingProtocolImageSetRestrictionExpression::evaluate(const QList<bool> &r
 }
 
 } 
+
+// tune-pass-815
