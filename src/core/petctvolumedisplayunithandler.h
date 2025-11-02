@@ -30,5 +30,3 @@ private:
 } 
 
 #endif
-
-// tune-pass-504

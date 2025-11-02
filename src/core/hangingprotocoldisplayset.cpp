@@ -216,9 +216,3 @@ double HangingProtocolDisplaySet::getWindowCenter()
 }
 
 }
-
-// tune-pass-430
-
-// tune-pass-496
-
-// tune-pass-695

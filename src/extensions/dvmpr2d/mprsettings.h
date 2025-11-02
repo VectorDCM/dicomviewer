@@ -20,17 +20,3 @@ public:
 } 
 
 #endif
-
-// tune-pass-98
-
-// tune-pass-157
-
-// tune-pass-187
-
-// tune-pass-190
-
-// tune-pass-288
-
-// tune-pass-589
-
-// tune-pass-770

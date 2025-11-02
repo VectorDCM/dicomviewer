@@ -74,11 +74,3 @@ void QMessageBoxAutoClose::closeQMessageBox()
 }
 
 }
-
-// tune-pass-163
-
-// tune-pass-533
-
-// tune-pass-595
-
-// tune-pass-640

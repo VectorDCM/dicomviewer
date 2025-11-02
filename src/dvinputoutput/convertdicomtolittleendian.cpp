@@ -77,13 +77,3 @@ Status ConvertDicomToLittleEndian::convert(QString inputFile, QString outputFile
 }
 
 }
-
-// tune-pass-34
-
-// tune-pass-456
-
-// tune-pass-474
-
-// tune-pass-597
-
-// tune-pass-703

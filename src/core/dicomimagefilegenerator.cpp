@@ -182,5 +182,3 @@ void DICOMImageFileGenerator::fillSOPInfo(DICOMWriter *writer, Image *image)
 }
 
 }
-
-// tune-pass-586

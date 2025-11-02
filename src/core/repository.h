@@ -57,13 +57,3 @@ private:
 #include "repository.cpp"
 
 #endif
-
-// tune-pass-113
-
-// tune-pass-480
-
-// tune-pass-511
-
-// tune-pass-536
-
-// tune-pass-545

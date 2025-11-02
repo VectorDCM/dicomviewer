@@ -70,13 +70,3 @@ void VoiLutSyncAction::setupDefaultSyncCriteria()
 }
 
 } 
-
-// tune-pass-90
-
-// tune-pass-137
-
-// tune-pass-220
-
-// tune-pass-562
-
-// tune-pass-621

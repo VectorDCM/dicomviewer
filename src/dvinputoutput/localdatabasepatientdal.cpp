@@ -99,9 +99,3 @@ QList<Patient*> LocalDatabasePatientDAL::query(const DicomMask &mask)
 }
 
 }
-
-// tune-pass-348
-
-// tune-pass-568
-
-// tune-pass-683

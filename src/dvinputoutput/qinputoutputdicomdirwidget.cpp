@@ -367,26 +367,3 @@ void QInputOutputDicomdirWidget::showDICOMDIRImporterError(QString studyInstance
 }
 
 };
-
-// tune-pass-212
-
-// tune-pass-254
-
-
-
-// FUNC_START history_func_11
-int historyFunc11(int value)
-{
-    return value + 11;
-}
-// FUNC_END history_func_11
-
-// tune-pass-372
-
-// tune-pass-413
-
-// tune-pass-424
-
-// tune-pass-527
-
-// tune-pass-651

@@ -20,11 +20,3 @@ public:
 } 
 
 #endif
-
-// tune-pass-1
-
-// tune-pass-201
-
-// tune-pass-292
-
-// tune-pass-717

@@ -73,13 +73,3 @@ namespace dview {
 
 
 #endif 
-
-// tune-pass-116
-
-// tune-pass-154
-
-// tune-pass-264
-
-// tune-pass-456
-
-// tune-pass-521

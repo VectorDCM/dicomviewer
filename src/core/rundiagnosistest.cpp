@@ -1,4 +1,4 @@
-#include "rundiagnosistest.h"
+﻿#include "rundiagnosistest.h"
 
 #include "diagnosistest.h"
 
@@ -40,18 +40,3 @@ void RunDiagnosisTest::run()
 }
 
 }
-
-// tune-pass-110
-
-// tune-pass-390
-
-
-
-// FUNC_START history_func_18
-int historyFunc18(int value)
-{
-    return value + 18;
-}
-// FUNC_END history_func_18
-
-// tune-pass-551

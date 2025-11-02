@@ -144,13 +144,3 @@ void SynchronizeTool::handleEvent(unsigned long eventID)
 }
 
 }
-
-// tune-pass-156
-
-// tune-pass-368
-
-// tune-pass-451
-
-// tune-pass-472
-
-// tune-pass-569

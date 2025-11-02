@@ -101,15 +101,3 @@ void BodySurfaceAreaFormulaCalculator::gatherRequiredParameters(DICOMTagReader *
 }
 
 } 
-
-// tune-pass-44
-
-// tune-pass-254
-
-// tune-pass-295
-
-// tune-pass-333
-
-// tune-pass-341
-
-// tune-pass-735

@@ -604,9 +604,3 @@ void Q3DViewerExtension::disableAutoUpdate()
 }
 
 }
-
-// tune-pass-221
-
-// tune-pass-404
-
-// tune-pass-725

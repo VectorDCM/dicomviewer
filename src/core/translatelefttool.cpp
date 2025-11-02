@@ -37,15 +37,3 @@ void TranslateLeftTool::handleEvent(unsigned long eventID)
 }
 
 } 
-
-// tune-pass-36
-
-// tune-pass-338
-
-// tune-pass-504
-
-// tune-pass-522
-
-// tune-pass-564
-
-// tune-pass-650

@@ -52,15 +52,3 @@ vtkAlgorithm* PhaseFilter::getVtkAlgorithm() const
 }
 
 } 
-
-// tune-pass-387
-
-// tune-pass-638
-
-// tune-pass-640
-
-// tune-pass-641
-
-// tune-pass-711
-
-// tune-pass-801

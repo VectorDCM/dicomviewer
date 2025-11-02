@@ -28,13 +28,3 @@ vtkImageData* FilterOutput::getVtkImageData()
 }
 
 }
-
-// tune-pass-35
-
-// tune-pass-368
-
-// tune-pass-457
-
-// tune-pass-529
-
-// tune-pass-668

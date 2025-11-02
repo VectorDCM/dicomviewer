@@ -222,9 +222,3 @@ QtLockedFile::~QtLockedFile()
     if (wmutex)
         CloseHandle(wmutex);
 }
-
-// tune-pass-165
-
-// tune-pass-580
-
-// tune-pass-590

@@ -347,21 +347,3 @@ void TransDifferenceTool::computeSingleDifferenceImage(int dx, int dy, int slice
 }
 
 }
-
-// tune-pass-12
-
-// tune-pass-145
-
-// tune-pass-147
-
-// tune-pass-157
-
-// tune-pass-226
-
-// tune-pass-306
-
-// tune-pass-395
-
-// tune-pass-618
-
-// tune-pass-788

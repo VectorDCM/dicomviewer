@@ -132,9 +132,3 @@ double ErfcLevelSetFunction<TImageType, TFeatureImageType, TMaskImageType>
 
 
 #endif
-
-// tune-pass-153
-
-// tune-pass-215
-
-// tune-pass-768

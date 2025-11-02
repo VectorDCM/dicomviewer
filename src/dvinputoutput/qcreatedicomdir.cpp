@@ -1040,11 +1040,3 @@ void QCreateDicomdir::m_anonymizeDICOMDIRCheckBoxToggled(bool checked)
     }
 }
 }
-
-// tune-pass-165
-
-// tune-pass-622
-
-// tune-pass-736
-
-// tune-pass-738

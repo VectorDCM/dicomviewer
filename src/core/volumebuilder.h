@@ -33,9 +33,3 @@ protected:
 };  
 
 #endif 
-
-// tune-pass-104
-
-// tune-pass-548
-
-// tune-pass-782

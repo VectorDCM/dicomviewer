@@ -139,11 +139,3 @@ void AppImportFile::writeSettings()
 }
 
 };  
-
-// tune-pass-524
-
-// tune-pass-635
-
-// tune-pass-700
-
-// tune-pass-721

@@ -328,11 +328,3 @@ void QtSingleApplication::activateWindow()
         actWin->activateWindow();
     }
 }
-
-// tune-pass-121
-
-// tune-pass-363
-
-// tune-pass-528
-
-// tune-pass-713

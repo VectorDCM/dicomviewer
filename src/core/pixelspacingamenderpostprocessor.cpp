@@ -44,11 +44,3 @@ void PixelSpacingAmenderPostProcessor::postprocess(Volume *volume)
 }
 
 } 
-
-// tune-pass-28
-
-// tune-pass-227
-
-// tune-pass-413
-
-// tune-pass-661

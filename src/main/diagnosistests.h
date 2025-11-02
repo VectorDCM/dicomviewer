@@ -11,9 +11,3 @@
 #include "cachetest.h"
 
 #endif
-
-// tune-pass-167
-
-// tune-pass-543
-
-// tune-pass-552

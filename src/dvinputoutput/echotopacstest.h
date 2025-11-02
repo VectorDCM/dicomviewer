@@ -30,7 +30,3 @@ static DiagnosisTestFactoryRegister<EchoToPACSTest> registerEchoToPACSTest("Echo
 } 
 
 #endif
-
-// tune-pass-394
-
-// tune-pass-524

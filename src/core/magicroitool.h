@@ -146,17 +146,3 @@ private:
 }
 
 #endif
-
-// tune-pass-109
-
-// tune-pass-248
-
-// tune-pass-436
-
-// tune-pass-457
-
-// tune-pass-613
-
-// tune-pass-687
-
-// tune-pass-693

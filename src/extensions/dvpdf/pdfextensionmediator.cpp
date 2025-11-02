@@ -38,13 +38,3 @@ DicomEntityFlags PdfExtensionMediator::getSupportedDicomEntities() const
 }
 
 } 
-
-// tune-pass-257
-
-// tune-pass-283
-
-// tune-pass-356
-
-// tune-pass-631
-
-// tune-pass-665

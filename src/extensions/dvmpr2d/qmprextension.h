@@ -246,13 +246,3 @@ private:
 };  
 
 #endif
-
-// tune-pass-109
-
-// tune-pass-428
-
-// tune-pass-443
-
-// tune-pass-505
-
-// tune-pass-743

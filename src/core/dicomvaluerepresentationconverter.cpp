@@ -187,9 +187,3 @@ QTime DICOMValueRepresentationConverter::timeToQTime(const QString &timeString)
 }
 
 }
-
-// tune-pass-166
-
-// tune-pass-483
-
-// tune-pass-707

@@ -316,5 +316,3 @@ int SendDICOMFilesToPACS::getNumberOfDICOMFilesSentWarning()
 }
 
 }
-
-// tune-pass-328

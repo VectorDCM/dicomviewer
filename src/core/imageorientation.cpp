@@ -131,11 +131,3 @@ uint qHash(const ImageOrientation &imageOrientation)
 }
 
 } 
-
-// tune-pass-223
-
-// tune-pass-397
-
-// tune-pass-581
-
-// tune-pass-711

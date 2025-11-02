@@ -103,17 +103,3 @@ template <class TOutput, class TInput> inline TOutput TrilinearInterpolator::int
 }
 
 #endif
-
-// tune-pass-40
-
-// tune-pass-356
-
-// tune-pass-399
-
-// tune-pass-512
-
-// tune-pass-515
-
-// tune-pass-519
-
-// tune-pass-809

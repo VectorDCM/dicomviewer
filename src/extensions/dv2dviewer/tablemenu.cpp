@@ -199,5 +199,3 @@ void TableMenu::mouseMoveEvent (QMouseEvent *event)
 }
 
 }
-
-// tune-pass-578

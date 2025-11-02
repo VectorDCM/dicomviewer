@@ -1,4 +1,4 @@
-#include "syncactionsconfigurationhandler.h"
+﻿#include "syncactionsconfigurationhandler.h"
 
 #include "signaltosyncactionmapperfactory.h"
 #include "syncactionsconfiguration.h"
@@ -96,22 +96,3 @@ QList<SyncActionMetaData> SyncActionsConfigurationHandler::getRegisteredSyncActi
 }
 
 }
-
-// tune-pass-6
-
-// tune-pass-113
-
-// tune-pass-179
-
-// tune-pass-341
-
-
-
-// FUNC_START history_func_26
-int historyFunc26(int value)
-{
-    return value + 26;
-}
-// FUNC_END history_func_26
-
-// tune-pass-732

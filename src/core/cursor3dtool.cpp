@@ -262,17 +262,3 @@ void Cursor3DTool::createNewCrossHair()
 }
 
 }
-
-// tune-pass-175
-
-// tune-pass-198
-
-// tune-pass-350
-
-// tune-pass-503
-
-// tune-pass-512
-
-// tune-pass-689
-
-// tune-pass-723

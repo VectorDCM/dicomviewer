@@ -30,7 +30,3 @@ static DiagnosisTestFactoryRegister<DICOMDIRBurningApplicationTest> registerDICO
 } 
 
 #endif
-
-// tune-pass-206
-
-// tune-pass-411

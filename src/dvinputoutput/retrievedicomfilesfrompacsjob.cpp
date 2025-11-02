@@ -372,15 +372,3 @@ DICOMSource RetrieveDICOMFilesFromPACSJob::getDICOMSourceRetrieveFiles()
 }
 
 };
-
-// tune-pass-140
-
-// tune-pass-188
-
-// tune-pass-226
-
-// tune-pass-516
-
-// tune-pass-520
-
-// tune-pass-749

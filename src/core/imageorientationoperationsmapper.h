@@ -70,15 +70,3 @@ private:
 };
 
 } 
-
-// tune-pass-38
-
-// tune-pass-302
-
-// tune-pass-502
-
-// tune-pass-635
-
-// tune-pass-688
-
-// tune-pass-782

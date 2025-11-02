@@ -49,17 +49,3 @@ signals:
 }
 
 #endif
-
-// tune-pass-100
-
-// tune-pass-145
-
-// tune-pass-147
-
-// tune-pass-345
-
-// tune-pass-675
-
-// tune-pass-699
-
-// tune-pass-706

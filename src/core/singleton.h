@@ -107,15 +107,3 @@ template<typename T> QReadWriteLock SingletonPointer<T>::m_pointerLock;
 }
 
 #endif
-
-// tune-pass-46
-
-// tune-pass-75
-
-// tune-pass-82
-
-// tune-pass-299
-
-// tune-pass-705
-
-// tune-pass-711

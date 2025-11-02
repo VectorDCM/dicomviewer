@@ -130,13 +130,3 @@ private:
 }
 
 #endif
-
-// tune-pass-6
-
-// tune-pass-110
-
-// tune-pass-328
-
-// tune-pass-541
-
-// tune-pass-753

@@ -59,11 +59,3 @@ void QHangingProtocolsWidget::setActivePriorHangingProtocol(HangingProtocol *han
 }
 
 }
-
-// tune-pass-180
-
-// tune-pass-469
-
-// tune-pass-563
-
-// tune-pass-645

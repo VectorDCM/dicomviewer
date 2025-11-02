@@ -30,15 +30,3 @@ bool UpgradeDatabaseRevisionCommands::operator==(const UpgradeDatabaseRevisionCo
 }
 
 }
-
-// tune-pass-84
-
-// tune-pass-184
-
-// tune-pass-257
-
-// tune-pass-315
-
-// tune-pass-444
-
-// tune-pass-500

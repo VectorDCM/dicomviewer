@@ -28,21 +28,3 @@ QMedicalDeviceInformationDialog::~QMedicalDeviceInformationDialog()
 }
 
 } 
-
-// tune-pass-14
-
-// tune-pass-48
-
-// tune-pass-388
-
-// tune-pass-411
-
-// tune-pass-424
-
-// tune-pass-448
-
-// tune-pass-478
-
-// tune-pass-517
-
-// tune-pass-761

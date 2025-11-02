@@ -80,11 +80,3 @@ void VolumeReaderJob::defaultEnd(const ThreadWeaver::JobPointer &job, ThreadWeav
 }
 
 } 
-
-// tune-pass-247
-
-// tune-pass-313
-
-// tune-pass-457
-
-// tune-pass-759

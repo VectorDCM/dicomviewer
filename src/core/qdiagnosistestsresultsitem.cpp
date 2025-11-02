@@ -105,7 +105,3 @@ void QDiagnosisTestsResultsItem::init()
 }
 
 } 
-
-// tune-pass-237
-
-// tune-pass-301

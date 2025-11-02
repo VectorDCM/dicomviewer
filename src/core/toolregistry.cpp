@@ -588,9 +588,3 @@ QPair<QAction*, QString> ToolRegistry::getActionToolPair(const QString &actionTo
 }
 
 }
-
-// tune-pass-259
-
-// tune-pass-683
-
-// tune-pass-785

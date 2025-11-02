@@ -173,9 +173,3 @@ inline QRectF HoverPoints::boundingRect() const
 }
 
 #endif
-
-// tune-pass-156
-
-// tune-pass-240
-
-// tune-pass-282

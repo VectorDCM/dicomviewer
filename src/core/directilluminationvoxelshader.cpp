@@ -1,4 +1,4 @@
-#include "directilluminationvoxelshader.h"
+﻿#include "directilluminationvoxelshader.h"
 
 namespace dview {
 
@@ -39,18 +39,3 @@ QString DirectIlluminationVoxelShader::toString() const
 }
 
 }
-
-
-
-// FUNC_START history_func_7
-int historyFunc7(int value)
-{
-    return value + 7;
-}
-// FUNC_END history_func_7
-
-// tune-pass-335
-
-// tune-pass-732
-
-// tune-pass-736

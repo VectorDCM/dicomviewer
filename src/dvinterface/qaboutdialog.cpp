@@ -103,7 +103,3 @@ void QAboutDialog::onCloseButtonReleased()
 }
 
 }
-
-// tune-pass-458
-
-// tune-pass-592

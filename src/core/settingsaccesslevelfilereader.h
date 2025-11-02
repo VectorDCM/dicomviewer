@@ -28,5 +28,3 @@ private:
 } 
 
 #endif
-
-// tune-pass-112

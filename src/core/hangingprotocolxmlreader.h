@@ -44,11 +44,3 @@ private:
 }
 
 #endif
-
-// tune-pass-295
-
-// tune-pass-601
-
-// tune-pass-763
-
-// tune-pass-780

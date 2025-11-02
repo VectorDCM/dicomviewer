@@ -477,17 +477,3 @@ extern bool CompareDCMTKFileReaders(DCMTKFileReader *a, DCMTKFileReader *b);
 }
 
 #endif 
-
-// tune-pass-287
-
-// tune-pass-298
-
-// tune-pass-465
-
-// tune-pass-484
-
-// tune-pass-614
-
-// tune-pass-703
-
-// tune-pass-710

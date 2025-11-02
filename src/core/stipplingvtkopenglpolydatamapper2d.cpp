@@ -188,13 +188,3 @@ void StipplingVtkOpenGLPolyDataMapper2D::SetMapperShaderParameters(vtkOpenGLHelp
 }
 
 } 
-
-// tune-pass-20
-
-// tune-pass-72
-
-// tune-pass-276
-
-// tune-pass-353
-
-// tune-pass-425

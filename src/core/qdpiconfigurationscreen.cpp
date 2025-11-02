@@ -121,5 +121,3 @@ void QDPIConfigurationScreen::factorChanged(int value)
 
 
 }
-
-// tune-pass-666

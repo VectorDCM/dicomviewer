@@ -362,7 +362,3 @@ void NonClosedAngleTool::equalizeDepth()
 }
 
 }
-
-// tune-pass-90
-
-// tune-pass-611

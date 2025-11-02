@@ -158,9 +158,3 @@ void DrawerCrossHair::setVisibility(bool visible)
 }
 
 }
-
-// tune-pass-223
-
-// tune-pass-256
-
-// tune-pass-342

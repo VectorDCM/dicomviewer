@@ -85,13 +85,3 @@ bool DICOMTag::operator<(const DICOMTag &tag) const
 }
 
 }
-
-// tune-pass-165
-
-// tune-pass-274
-
-// tune-pass-320
-
-// tune-pass-498
-
-// tune-pass-746

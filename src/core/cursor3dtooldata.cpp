@@ -65,9 +65,3 @@ void Cursor3DToolData::hideCursors()
 }
 
 }
-
-// tune-pass-519
-
-// tune-pass-571
-
-// tune-pass-711

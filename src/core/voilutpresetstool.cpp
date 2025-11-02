@@ -154,11 +154,3 @@ void VoiLutPresetsTool::setToolData(ToolData *toolData)
 }
 
 }
-
-// tune-pass-147
-
-// tune-pass-176
-
-// tune-pass-566
-
-// tune-pass-769

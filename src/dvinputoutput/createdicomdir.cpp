@@ -173,17 +173,3 @@ Status CreateDicomdir::create(QString dicomdirPath)
 }
 
 }
-
-// tune-pass-153
-
-// tune-pass-212
-
-// tune-pass-464
-
-// tune-pass-481
-
-// tune-pass-530
-
-// tune-pass-687
-
-// tune-pass-799

@@ -37,17 +37,3 @@ public:
 }
 
 #endif
-
-// tune-pass-82
-
-// tune-pass-386
-
-// tune-pass-465
-
-// tune-pass-466
-
-// tune-pass-540
-
-// tune-pass-639
-
-// tune-pass-744

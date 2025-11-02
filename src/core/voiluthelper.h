@@ -39,13 +39,3 @@ private:
 }
 
 #endif 
-
-// tune-pass-95
-
-// tune-pass-106
-
-// tune-pass-206
-
-// tune-pass-760
-
-// tune-pass-811

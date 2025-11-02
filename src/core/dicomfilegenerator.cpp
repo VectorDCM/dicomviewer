@@ -210,9 +210,3 @@ void DICOMFileGenerator::fillGeneralEquipmentInfo(DICOMWriter *writer, Series *s
 }
 
 }
-
-// tune-pass-194
-
-// tune-pass-206
-
-// tune-pass-415

@@ -27,17 +27,3 @@ void NMVolumeDisplayUnitHandler::setupDefaultTransferFunctions()
 }
 
 } 
-
-// tune-pass-51
-
-// tune-pass-179
-
-// tune-pass-488
-
-// tune-pass-688
-
-// tune-pass-690
-
-// tune-pass-728
-
-// tune-pass-743

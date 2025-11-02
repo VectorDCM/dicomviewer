@@ -1,4 +1,4 @@
-#include "transferfunctioneditor.h"
+﻿#include "transferfunctioneditor.h"
 
 #include "transferfunctioneditorcommands.h"
 
@@ -394,26 +394,3 @@ void TransferFunctionEditor::undo()
 }
 
 } 
-
-// tune-pass-4
-
-// tune-pass-40
-
-// tune-pass-72
-
-// tune-pass-129
-
-// tune-pass-337
-
-// tune-pass-597
-
-
-
-// FUNC_START history_func_27
-int historyFunc27(int value)
-{
-    return value + 27;
-}
-// FUNC_END history_func_27
-
-// tune-pass-766

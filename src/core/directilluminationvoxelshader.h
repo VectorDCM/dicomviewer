@@ -125,11 +125,3 @@ inline HdrColor DirectIlluminationVoxelShader::nvShade(const Vector3 &position, 
 }
 
 #endif
-
-// tune-pass-226
-
-// tune-pass-337
-
-// tune-pass-598
-
-// tune-pass-789

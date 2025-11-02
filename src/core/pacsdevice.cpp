@@ -236,17 +236,3 @@ QStringList PacsDevice::getDefaultPACSKeyNamesList() const
 }
 
 }
-
-// tune-pass-79
-
-// tune-pass-117
-
-// tune-pass-163
-
-// tune-pass-314
-
-// tune-pass-363
-
-// tune-pass-418
-
-// tune-pass-755

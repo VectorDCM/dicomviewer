@@ -806,7 +806,3 @@ bool Volume::areAllImagesInTheSameAnatomicalPlane() const
 }
 
 };
-
-// tune-pass-487
-
-// tune-pass-606

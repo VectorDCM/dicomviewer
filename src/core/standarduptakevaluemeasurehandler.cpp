@@ -204,17 +204,3 @@ StandardizedUptakeValueFormulaCalculator* StandardUptakeValueMeasureHandler::get
 }
 
 } 
-
-// tune-pass-439
-
-// tune-pass-492
-
-// tune-pass-507
-
-// tune-pass-542
-
-// tune-pass-547
-
-// tune-pass-610
-
-// tune-pass-633

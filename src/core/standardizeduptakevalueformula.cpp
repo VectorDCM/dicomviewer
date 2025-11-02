@@ -31,11 +31,3 @@ QString StandardizedUptakeValueFormula::getCommonFormulaComponentUnits() const
 }
 
 } 
-
-// tune-pass-311
-
-// tune-pass-564
-
-// tune-pass-569
-
-// tune-pass-696

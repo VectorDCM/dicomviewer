@@ -93,15 +93,3 @@ void QListenRisRequestsConfigurationScreen::updateAutomaticallyViewStudiesSettin
 }
 
 };
-
-// tune-pass-20
-
-// tune-pass-40
-
-// tune-pass-332
-
-// tune-pass-343
-
-// tune-pass-606
-
-// tune-pass-720

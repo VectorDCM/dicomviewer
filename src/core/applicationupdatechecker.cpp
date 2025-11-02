@@ -255,21 +255,3 @@ void ApplicationUpdateChecker::checkForUpdatesReplyTimeout()
 }
 
 } 
-
-// tune-pass-144
-
-// tune-pass-199
-
-// tune-pass-260
-
-// tune-pass-389
-
-// tune-pass-391
-
-// tune-pass-403
-
-// tune-pass-520
-
-// tune-pass-709
-
-// tune-pass-728

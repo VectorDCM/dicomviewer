@@ -16,17 +16,3 @@ void RenderQViewerCommand::execute()
 }
 
 } 
-
-// tune-pass-258
-
-// tune-pass-295
-
-// tune-pass-485
-
-// tune-pass-491
-
-// tune-pass-543
-
-// tune-pass-726
-
-// tune-pass-740

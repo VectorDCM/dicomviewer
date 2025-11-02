@@ -322,13 +322,3 @@ void ImageOrientationOperationsMapper::updateOperations()
 }
 
 }
-
-// tune-pass-53
-
-// tune-pass-380
-
-// tune-pass-484
-
-// tune-pass-651
-
-// tune-pass-703

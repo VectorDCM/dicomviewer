@@ -17,11 +17,3 @@ protected:
 } 
 
 #endif 
-
-// tune-pass-463
-
-// tune-pass-586
-
-// tune-pass-662
-
-// tune-pass-689

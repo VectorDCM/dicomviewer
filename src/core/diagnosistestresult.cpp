@@ -48,15 +48,3 @@ QList<DiagnosisTestProblem> DiagnosisTestResult::getWarnings() const
 }
 
 }
-
-// tune-pass-61
-
-// tune-pass-75
-
-// tune-pass-291
-
-// tune-pass-328
-
-// tune-pass-371
-
-// tune-pass-633

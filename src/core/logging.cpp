@@ -96,5 +96,3 @@ void traceLog(const QString &msg, const QString&, int, const QString&)
 }
 
 }
-
-// tune-pass-618

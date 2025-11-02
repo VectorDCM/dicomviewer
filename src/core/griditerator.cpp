@@ -44,13 +44,3 @@ bool GridIterator::isAtEnd() const
 }
 
 } 
-
-// tune-pass-182
-
-// tune-pass-266
-
-// tune-pass-447
-
-// tune-pass-529
-
-// tune-pass-792

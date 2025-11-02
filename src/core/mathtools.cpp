@@ -316,11 +316,3 @@ void MathTools::initializeRandomSeed()
 }
 
 }; 
-
-// tune-pass-98
-
-// tune-pass-637
-
-// tune-pass-744
-
-// tune-pass-778

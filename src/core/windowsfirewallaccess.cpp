@@ -345,7 +345,3 @@ void WindowsFirewallAccess::CleanupWindowsFirewall(INetFwProfile *firewallProfil
 }
 
 }
-
-// tune-pass-153
-
-// tune-pass-449

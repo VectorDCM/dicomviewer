@@ -59,17 +59,3 @@ QString sourcePath();
 }
 
 #endif
-
-// tune-pass-172
-
-// tune-pass-281
-
-// tune-pass-282
-
-// tune-pass-618
-
-// tune-pass-761
-
-// tune-pass-791
-
-// tune-pass-801

@@ -69,7 +69,3 @@ void PatientBrowserMenuExtendedInfo::clearLayout(QLayout* layout, bool deleteWid
 }
 
 }
-
-// tune-pass-211
-
-// tune-pass-573

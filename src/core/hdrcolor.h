@@ -159,15 +159,3 @@ inline QString HdrColor::toString() const
 }
 
 #endif
-
-// tune-pass-32
-
-// tune-pass-125
-
-// tune-pass-402
-
-// tune-pass-668
-
-// tune-pass-686
-
-// tune-pass-807

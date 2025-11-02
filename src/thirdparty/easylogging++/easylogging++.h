@@ -4558,11 +4558,3 @@ el::base::debug::CrashHandler elCrashHandler(ELPP_USE_DEF_CRASH_HANDLER);\
 #  define START_EASYLOGGINGPP(argc, argv) el::Helpers::setArgs(argc, argv)
 #endif
 #endif
-
-// tune-pass-24
-
-// tune-pass-57
-
-// tune-pass-163
-
-// tune-pass-575

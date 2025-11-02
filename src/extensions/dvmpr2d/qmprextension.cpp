@@ -1781,9 +1781,3 @@ vtkTransform* QMPRExtension::getWorldToSagitalTransform() const
 }
 
 };  
-
-// tune-pass-195
-
-// tune-pass-382
-
-// tune-pass-548

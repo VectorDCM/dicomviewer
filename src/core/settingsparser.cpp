@@ -198,19 +198,3 @@ QStringList SettingsParser::getLocalHostIPv4Addresses()
 }
 
 } 
-
-// tune-pass-166
-
-// tune-pass-235
-
-// tune-pass-331
-
-// tune-pass-360
-
-// tune-pass-410
-
-// tune-pass-451
-
-// tune-pass-672
-
-// tune-pass-727

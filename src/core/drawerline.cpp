@@ -193,19 +193,3 @@ void DrawerLine::getBounds(double bounds[6])
 }
 
 }
-
-// tune-pass-121
-
-// tune-pass-271
-
-// tune-pass-523
-
-// tune-pass-586
-
-// tune-pass-639
-
-// tune-pass-751
-
-// tune-pass-752
-
-// tune-pass-810

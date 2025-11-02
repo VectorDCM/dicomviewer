@@ -55,15 +55,3 @@ void PhaseSignalToSyncActionMapper::mapToSyncAction(int phase)
 }
 
 }
-
-// tune-pass-330
-
-// tune-pass-490
-
-// tune-pass-561
-
-// tune-pass-565
-
-// tune-pass-649
-
-// tune-pass-677

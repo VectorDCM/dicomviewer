@@ -143,17 +143,3 @@ void ClippingPlanesTool::updateInput()
 }
 
 } 
-
-// tune-pass-94
-
-// tune-pass-208
-
-// tune-pass-277
-
-// tune-pass-280
-
-// tune-pass-428
-
-// tune-pass-541
-
-// tune-pass-703

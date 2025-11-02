@@ -40,7 +40,3 @@ static DiagnosisTestFactoryRegister<ApplicationVersionTest> registerApplicationV
 }
 
 #endif
-
-// tune-pass-602
-
-// tune-pass-663

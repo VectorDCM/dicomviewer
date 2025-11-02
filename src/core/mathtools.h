@@ -225,9 +225,3 @@ inline bool MathTools::almostEqual(const Vector3 &v1, const Vector3 &v2, double 
 } 
 
 #endif
-
-// tune-pass-16
-
-// tune-pass-64
-
-// tune-pass-317

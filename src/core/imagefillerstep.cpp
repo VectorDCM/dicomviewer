@@ -1,4 +1,4 @@
-#include "imagefillerstep.h"
+Ôªø#include "imagefillerstep.h"
 
 #include "dicomformattedvaluesconverter.h"
 #include "dicomsequenceattribute.h"
@@ -201,7 +201,7 @@ void fillDisplayShutterInformation(Image *image, const C *displayShutterContaine
             QStringList centreStringList = dicomValue->getValueAsQString().split("\\");
             if (centreStringList.count() != 2)
             {
-                ERROR_LOG("L'atribut Center of Circular Shutter est‡ en un format inesperat: " + dicomValue->getValueAsQString());
+                ERROR_LOG("L'atribut Center of Circular Shutter est√† en un format inesperat: " + dicomValue->getValueAsQString());
             }
             else
             {
@@ -234,7 +234,7 @@ void fillDisplayShutterInformation(Image *image, const C *displayShutterContaine
             QStringList vertices = dicomValue->getValueAsQString().split("\\");
             if (MathTools::isOdd(vertices.count()))
             {
-                ERROR_LOG("L'atribut Vertices of the Polygonal Shutter est‡ en un format inesperat: " + dicomValue->getValueAsQString());
+                ERROR_LOG("L'atribut Vertices of the Polygonal Shutter est√† en un format inesperat: " + dicomValue->getValueAsQString());
             }
             else
             {
@@ -692,7 +692,7 @@ void ImageFillerStep::fillFunctionalGroupsInformation(Image *image, DICOMSequenc
                 }
                 else
                 {
-                    DEBUG_LOG("El valor est‡ buit quan hauria de contenir algun valor!");
+                    DEBUG_LOG("El valor est√† buit quan hauria de contenir algun valor!");
                 }
             }
         }
@@ -756,7 +756,7 @@ void ImageFillerStep::fillFunctionalGroupsInformation(Image *image, DICOMSequenc
             }
             else
             {
-                ERROR_LOG("No s'ha trobat el tag Calculated Anatomy Thickness en una seq¸Ëncia que se suposa que l'ha de tenir!");
+                ERROR_LOG("No s'ha trobat el tag Calculated Anatomy Thickness en una seq√º√®ncia que se suposa que l'ha de tenir!");
             }
         }
 
@@ -776,7 +776,7 @@ void ImageFillerStep::fillFunctionalGroupsInformation(Image *image, DICOMSequenc
             }
             else
             {
-                ERROR_LOG("No s'ha trobat el tag Patient Orientation en una seq¸Ëncia que se suposa que l'ha de tenir!");
+                ERROR_LOG("No s'ha trobat el tag Patient Orientation en una seq√º√®ncia que se suposa que l'ha de tenir!");
             }
         }
     }
@@ -815,7 +815,7 @@ void ImageFillerStep::fillFunctionalGroupsInformation(Image *image, DICOMSequenc
         }
         else
         {
-            ERROR_LOG("No s'ha trobat el tag Frame Laterality en una seq¸Ëncia que se suposa que l'ha de tenir!");
+            ERROR_LOG("No s'ha trobat el tag Frame Laterality en una seq√º√®ncia que se suposa que l'ha de tenir!");
         }
     }
 }
@@ -1008,29 +1008,8 @@ void ImageFillerStep::validateAndSetSpacingAttribute(Image *image, const QString
     }
     else
     {
-        DEBUG_LOG("No s'ha trobat cap valor de pixel spacing definit de forma est‡ndar esperada: " + spacing);
+        DEBUG_LOG("No s'ha trobat cap valor de pixel spacing definit de forma est√†ndar esperada: " + spacing);
     }
 }
 
 }
-
-// tune-pass-4
-
-// tune-pass-183
-
-// tune-pass-575
-
-
-
-// FUNC_START history_func_25
-int historyFunc25(int value)
-{
-    return value + 25;
-}
-// FUNC_END history_func_25
-
-// tune-pass-669
-
-// tune-pass-792
-
-// tune-pass-808

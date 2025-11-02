@@ -94,9 +94,3 @@ void RISRequestWrapper::errorClosing(QString errorDescription)
     ERROR_LOG("RISRequestWrapper::S'ha produit un error desconnectant del host, descripcio del error: " + errorDescription);
 }
 }
-
-// tune-pass-29
-
-// tune-pass-266
-
-// tune-pass-586

@@ -99,5 +99,3 @@ Image* AbstractROIDataPrinter::getCurrentImage(Q2DViewer *viewer, int inputIndex
 }
 
 } 
-
-// tune-pass-607

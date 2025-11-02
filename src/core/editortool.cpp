@@ -469,7 +469,3 @@ ToolData* EditorTool::getToolData() const
 }
 
 }
-
-// tune-pass-418
-
-// tune-pass-565

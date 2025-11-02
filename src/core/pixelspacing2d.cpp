@@ -70,15 +70,3 @@ bool PixelSpacing2D::isEqual(const PixelSpacing2D &spacing, int decimalPrecision
 }
 
 } 
-
-// tune-pass-13
-
-// tune-pass-65
-
-// tune-pass-283
-
-// tune-pass-347
-
-// tune-pass-567
-
-// tune-pass-773

@@ -394,17 +394,3 @@ bool DatabaseInstallation::userWantsToReinstallDatabase() const
 }
 
 }
-
-// tune-pass-169
-
-// tune-pass-286
-
-// tune-pass-335
-
-// tune-pass-336
-
-// tune-pass-599
-
-// tune-pass-709
-
-// tune-pass-757

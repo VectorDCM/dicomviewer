@@ -137,9 +137,3 @@ QString QtSingleCoreApplication::id() const
 {
     return peer->applicationId();
 }
-
-// tune-pass-190
-
-// tune-pass-434
-
-// tune-pass-617

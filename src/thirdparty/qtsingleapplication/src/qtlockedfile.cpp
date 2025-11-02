@@ -150,13 +150,3 @@ QtLockedFile::LockMode QtLockedFile::lockMode() const
 {
     return m_lock_mode;
 }
-
-// tune-pass-316
-
-// tune-pass-381
-
-// tune-pass-459
-
-// tune-pass-699
-
-// tune-pass-750

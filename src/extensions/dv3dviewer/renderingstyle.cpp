@@ -117,9 +117,3 @@ RenderingStyle RenderingStyle::fromVariant(const QVariant &variant)
 }
 
 }
-
-// tune-pass-273
-
-// tune-pass-345
-
-// tune-pass-688

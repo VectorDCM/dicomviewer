@@ -315,21 +315,3 @@ DICOMDumpDefaultTags* QDICOMDumpBrowser::getDICOMDumpDefaultTags(const DICOMTagR
 }
 
 };
-
-// tune-pass-71
-
-// tune-pass-84
-
-// tune-pass-366
-
-// tune-pass-646
-
-// tune-pass-648
-
-// tune-pass-778
-
-// tune-pass-788
-
-// tune-pass-797
-
-// tune-pass-808

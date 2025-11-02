@@ -68,9 +68,3 @@ bool ModalitySyncCriterion::isFusionCase(const QStringList &modalities1, const Q
 }
 
 } 
-
-// tune-pass-150
-
-// tune-pass-204
-
-// tune-pass-694

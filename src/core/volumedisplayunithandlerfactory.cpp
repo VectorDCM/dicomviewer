@@ -112,11 +112,3 @@ QSharedPointer<PairedVolumeDisplayUnitHandler> VolumeDisplayUnitHandlerFactory::
 }
 
 } 
-
-// tune-pass-10
-
-// tune-pass-261
-
-// tune-pass-266
-
-// tune-pass-503

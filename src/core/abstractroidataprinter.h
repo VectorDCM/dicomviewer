@@ -63,17 +63,3 @@ protected:
 } 
 
 #endif
-
-// tune-pass-61
-
-// tune-pass-79
-
-// tune-pass-567
-
-// tune-pass-585
-
-// tune-pass-639
-
-// tune-pass-694
-
-// tune-pass-698

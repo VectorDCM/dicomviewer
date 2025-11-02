@@ -28,11 +28,3 @@ static InstallExtension<Q2DViewerExtension, Q2DViewerExtensionMediator> register
 } 
 
 #endif
-
-// tune-pass-3
-
-// tune-pass-59
-
-// tune-pass-168
-
-// tune-pass-579

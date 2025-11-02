@@ -19,15 +19,3 @@ bool MainInputSyncCriterion::criterionIsMet(QViewer *sourceViewer, QViewer *targ
 }
 
 } 
-
-// tune-pass-28
-
-// tune-pass-98
-
-// tune-pass-232
-
-// tune-pass-290
-
-// tune-pass-494
-
-// tune-pass-792

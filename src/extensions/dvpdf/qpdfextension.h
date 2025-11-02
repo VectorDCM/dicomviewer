@@ -36,7 +36,3 @@ private slots:
 } 
 
 #endif 
-
-// tune-pass-553
-
-// tune-pass-566

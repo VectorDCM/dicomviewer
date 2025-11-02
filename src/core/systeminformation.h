@@ -78,11 +78,3 @@ protected:
 }
 
 #endif
-
-// tune-pass-17
-
-// tune-pass-281
-
-// tune-pass-444
-
-// tune-pass-482

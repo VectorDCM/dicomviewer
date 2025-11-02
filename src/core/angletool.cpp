@@ -332,7 +332,3 @@ void AngleTool::equalizeDepth()
 }
 
 }
-
-// tune-pass-23
-
-// tune-pass-64

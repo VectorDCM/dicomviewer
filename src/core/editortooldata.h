@@ -24,13 +24,3 @@ private:
 }
 
 #endif
-
-// tune-pass-96
-
-// tune-pass-125
-
-// tune-pass-252
-
-// tune-pass-374
-
-// tune-pass-519

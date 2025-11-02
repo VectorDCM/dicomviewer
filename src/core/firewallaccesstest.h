@@ -34,11 +34,3 @@ static DiagnosisTestFactoryRegister<FirewallAccessTest> registerFirewallTest("Fi
 }
 
 #endif
-
-// tune-pass-44
-
-// tune-pass-517
-
-// tune-pass-581
-
-// tune-pass-806

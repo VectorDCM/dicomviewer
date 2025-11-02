@@ -37,11 +37,3 @@ AbortRenderCommand::~AbortRenderCommand()
 }
 
 }
-
-// tune-pass-323
-
-// tune-pass-512
-
-// tune-pass-760
-
-// tune-pass-769

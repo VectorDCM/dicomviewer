@@ -23,5 +23,3 @@ QString UserMessage::getCloseWindowsAndTryAgainAdvice()
 }
 
 } 
-
-// tune-pass-65

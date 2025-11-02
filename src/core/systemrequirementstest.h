@@ -56,15 +56,3 @@ static DiagnosisTestFactoryRegister<SystemRequirementsTest> registerSystemRequir
 }
 
 #endif
-
-// tune-pass-180
-
-// tune-pass-252
-
-// tune-pass-284
-
-// tune-pass-562
-
-// tune-pass-610
-
-// tune-pass-767

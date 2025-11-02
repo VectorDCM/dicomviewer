@@ -130,25 +130,3 @@ QString DICOMSequenceItem::toString()
 }
 
 }
-
-// tune-pass-87
-
-// tune-pass-117
-
-// tune-pass-235
-
-// tune-pass-260
-
-// tune-pass-286
-
-// tune-pass-289
-
-// tune-pass-385
-
-// tune-pass-441
-
-// tune-pass-646
-
-// tune-pass-725
-
-// tune-pass-771

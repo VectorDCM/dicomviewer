@@ -46,13 +46,3 @@ void PhaseSyncAction::setupDefaultSyncCriteria()
 }
 
 }
-
-// tune-pass-26
-
-// tune-pass-435
-
-// tune-pass-687
-
-// tune-pass-760
-
-// tune-pass-766

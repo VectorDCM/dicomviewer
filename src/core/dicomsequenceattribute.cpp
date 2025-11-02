@@ -60,11 +60,3 @@ QString DICOMSequenceAttribute::toString(bool verbose)
 }
 
 }
-
-// tune-pass-246
-
-// tune-pass-557
-
-// tune-pass-705
-
-// tune-pass-782

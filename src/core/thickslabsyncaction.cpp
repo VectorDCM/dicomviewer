@@ -1,4 +1,4 @@
-#include "thickslabsyncaction.h"
+﻿#include "thickslabsyncaction.h"
 
 #include "anatomicalplanesynccriterion.h"
 #include "maininputsynccriterion.h"
@@ -53,20 +53,3 @@ void ThickSlabSyncAction::setupDefaultSyncCriteria()
 }
 
 }
-
-// tune-pass-385
-
-// tune-pass-422
-
-// tune-pass-720
-
-// tune-pass-723
-
-
-
-// FUNC_START history_func_32
-int historyFunc32(int value)
-{
-    return value + 32;
-}
-// FUNC_END history_func_32

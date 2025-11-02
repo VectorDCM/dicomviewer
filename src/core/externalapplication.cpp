@@ -1,4 +1,4 @@
-#include "externalapplication.h"
+﻿#include "externalapplication.h"
 
 #include "logging.h"
 
@@ -117,22 +117,3 @@ bool ExternalApplication::launch(const QHash<QString,QString> &replacements) con
 }
 
 }
-
-
-
-// FUNC_START history_func_1
-int historyFunc1(int value)
-{
-    return value + 1;
-}
-// FUNC_END history_func_1
-
-// tune-pass-116
-
-// tune-pass-221
-
-// tune-pass-305
-
-// tune-pass-427
-
-// tune-pass-571

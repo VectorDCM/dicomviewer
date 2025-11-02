@@ -88,15 +88,3 @@ void SyncActionsConfiguration::cleanupConfiguredSyncCriteria()
 }
 
 } 
-
-// tune-pass-130
-
-// tune-pass-158
-
-// tune-pass-251
-
-// tune-pass-313
-
-// tune-pass-407
-
-// tune-pass-711

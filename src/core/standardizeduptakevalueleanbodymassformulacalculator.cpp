@@ -46,11 +46,3 @@ double StandardizedUptakeValueLeanBodyMassFormulaCalculator::getNormalizationFac
 }
 
 } 
-
-// tune-pass-105
-
-// tune-pass-261
-
-// tune-pass-337
-
-// tune-pass-598

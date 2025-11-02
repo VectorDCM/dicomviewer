@@ -66,15 +66,3 @@ private slots:
 };
 
 #endif
-
-// tune-pass-12
-
-// tune-pass-21
-
-// tune-pass-57
-
-// tune-pass-355
-
-// tune-pass-660
-
-// tune-pass-750

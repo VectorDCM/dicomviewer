@@ -21,13 +21,3 @@ Q_DECLARE_OPERATORS_FOR_FLAGS(DicomEntityFlags)
 }
 
 #endif 
-
-// tune-pass-119
-
-// tune-pass-394
-
-// tune-pass-442
-
-// tune-pass-491
-
-// tune-pass-727

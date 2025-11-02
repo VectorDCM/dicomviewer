@@ -35,7 +35,3 @@ void WindowLevelLeftTool::handleEvent(unsigned long eventID)
 }
 
 } 
-
-// tune-pass-451
-
-// tune-pass-693

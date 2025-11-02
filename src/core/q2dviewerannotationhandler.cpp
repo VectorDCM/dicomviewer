@@ -561,11 +561,3 @@ void Q2DViewerAnnotationHandler::addActors()
 }
 
 } 
-
-// tune-pass-106
-
-// tune-pass-198
-
-// tune-pass-673
-
-// tune-pass-699

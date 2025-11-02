@@ -28,15 +28,3 @@ void ComputeZSpacingPostprocessor::postprocess(Volume *volume)
 }
 
 } 
-
-// tune-pass-86
-
-// tune-pass-201
-
-// tune-pass-306
-
-// tune-pass-384
-
-// tune-pass-423
-
-// tune-pass-533

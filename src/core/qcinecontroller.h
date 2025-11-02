@@ -30,15 +30,3 @@ protected:
 }
 
 #endif
-
-// tune-pass-204
-
-// tune-pass-494
-
-// tune-pass-623
-
-// tune-pass-654
-
-// tune-pass-674
-
-// tune-pass-806

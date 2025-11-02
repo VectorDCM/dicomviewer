@@ -42,7 +42,3 @@ void InterfaceSettings::init()
 }
 
 } 
-
-// tune-pass-418
-
-// tune-pass-608

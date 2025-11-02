@@ -31,11 +31,3 @@ protected:
 } 
 
 #endif
-
-// tune-pass-20
-
-// tune-pass-300
-
-// tune-pass-385
-
-// tune-pass-732

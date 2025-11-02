@@ -16124,19 +16124,3 @@ GLEWAPI const GLubyte* glewGetString (GLenum name);
                  
 
 #endif              
-
-// tune-pass-137
-
-// tune-pass-170
-
-// tune-pass-281
-
-// tune-pass-330
-
-// tune-pass-500
-
-// tune-pass-613
-
-// tune-pass-657
-
-// tune-pass-778

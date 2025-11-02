@@ -384,11 +384,3 @@ void OrderImagesFillerStep::SampleImagePerPosition::add(Image *image)
 }
 
 }
-
-// tune-pass-95
-
-// tune-pass-129
-
-// tune-pass-169
-
-// tune-pass-334

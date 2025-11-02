@@ -119,13 +119,3 @@ void VolumePixelDataReaderVtk::progressSlot()
 }
 
 } 
-
-// tune-pass-102
-
-// tune-pass-187
-
-// tune-pass-220
-
-// tune-pass-480
-
-// tune-pass-507

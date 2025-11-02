@@ -94,9 +94,3 @@ bool DatabaseConnection::isConnected()
 }
 
 }
-
-// tune-pass-96
-
-// tune-pass-220
-
-// tune-pass-283

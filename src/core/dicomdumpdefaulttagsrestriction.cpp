@@ -84,17 +84,3 @@ bool DICOMDumpDefaultTagsRestriction::isValidValue(const QString &value) const
     return isValidValue;
 }
 }
-
-// tune-pass-5
-
-// tune-pass-162
-
-// tune-pass-250
-
-// tune-pass-296
-
-// tune-pass-478
-
-// tune-pass-613
-
-// tune-pass-718

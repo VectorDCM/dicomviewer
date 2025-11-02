@@ -247,11 +247,3 @@ PacsDevice LocalDatabaseEncapsulatedDocumentDAL::getPacsDevice(qlonglong retriev
 }
 
 } 
-
-// tune-pass-463
-
-// tune-pass-716
-
-// tune-pass-738
-
-// tune-pass-807

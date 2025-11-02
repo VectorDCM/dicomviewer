@@ -28,9 +28,3 @@ void TransDifferenceToolData::setDifferenceVolume(Volume *input)
     m_differenceVolume = input;
 }
 }
-
-// tune-pass-70
-
-// tune-pass-508
-
-// tune-pass-736

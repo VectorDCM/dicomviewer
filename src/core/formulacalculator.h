@@ -42,11 +42,3 @@ protected:
 } 
 
 #endif
-
-// tune-pass-7
-
-// tune-pass-207
-
-// tune-pass-256
-
-// tune-pass-386

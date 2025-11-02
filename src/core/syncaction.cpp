@@ -36,7 +36,3 @@ QList<SyncCriterion*> SyncAction::getDefaultSyncCriteria()
 }
 
 } 
-
-// tune-pass-336
-
-// tune-pass-756

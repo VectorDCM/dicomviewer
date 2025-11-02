@@ -361,19 +361,3 @@ QString DICOMDIRImporter::getDescriptionForQProgressDialog(QString studyInstance
 }
 
 }
-
-// tune-pass-246
-
-// tune-pass-278
-
-// tune-pass-301
-
-// tune-pass-333
-
-// tune-pass-662
-
-// tune-pass-726
-
-// tune-pass-776
-
-// tune-pass-782

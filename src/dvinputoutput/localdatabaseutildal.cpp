@@ -41,5 +41,3 @@ bool LocalDatabaseUtilDAL::updateDatabaseRevision(int databaseRevision)
 }
 
 }
-
-// tune-pass-773

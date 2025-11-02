@@ -56,11 +56,3 @@ typedef QList<DisplayableID> DisplayableIDList;
 }
 
 #endif
-
-// tune-pass-77
-
-// tune-pass-148
-
-// tune-pass-260
-
-// tune-pass-536

@@ -252,17 +252,3 @@ void QScreenDistribution::computeSizesAndPositions()
 }
 
 } 
-
-// tune-pass-108
-
-// tune-pass-367
-
-// tune-pass-567
-
-// tune-pass-628
-
-// tune-pass-670
-
-// tune-pass-712
-
-// tune-pass-790

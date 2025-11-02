@@ -68,15 +68,3 @@ private:
 };
 
 #endif
-
-// tune-pass-191
-
-// tune-pass-243
-
-// tune-pass-274
-
-// tune-pass-575
-
-// tune-pass-592
-
-// tune-pass-646

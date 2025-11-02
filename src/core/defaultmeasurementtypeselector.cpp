@@ -68,11 +68,3 @@ void DefaultMeasurementTypeSelector::runNoSpacingPresentSelector()
 }
 
 } 
-
-// tune-pass-48
-
-// tune-pass-621
-
-// tune-pass-750
-
-// tune-pass-810

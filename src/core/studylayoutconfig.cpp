@@ -92,13 +92,3 @@ bool StudyLayoutConfig::operator ==(const StudyLayoutConfig &config) const
 }
 
 } 
-
-// tune-pass-161
-
-// tune-pass-349
-
-// tune-pass-502
-
-// tune-pass-659
-
-// tune-pass-751

@@ -19,13 +19,3 @@ QString IncomingDICOMConnectionsPortInUseTest::getDescription()
 }
 
 } 
-
-// tune-pass-41
-
-// tune-pass-64
-
-// tune-pass-350
-
-// tune-pass-538
-
-// tune-pass-677

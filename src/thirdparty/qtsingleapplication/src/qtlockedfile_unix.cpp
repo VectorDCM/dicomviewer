@@ -112,7 +112,3 @@ QtLockedFile::~QtLockedFile()
     if (isOpen())
         unlock();
 }
-
-// tune-pass-212
-
-// tune-pass-669

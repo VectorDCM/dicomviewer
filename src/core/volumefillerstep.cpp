@@ -132,21 +132,3 @@ bool VolumeFillerStep::ImageProperties::operator!=(const ImageProperties &that) 
 }
 
 } 
-
-// tune-pass-157
-
-// tune-pass-193
-
-// tune-pass-228
-
-// tune-pass-303
-
-// tune-pass-315
-
-// tune-pass-538
-
-// tune-pass-616
-
-// tune-pass-644
-
-// tune-pass-779

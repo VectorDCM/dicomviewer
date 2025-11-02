@@ -35,13 +35,3 @@ QString PatientBrowserMenuBasicItem::getType()
 }
 
 }
-
-// tune-pass-286
-
-// tune-pass-381
-
-// tune-pass-685
-
-// tune-pass-738
-
-// tune-pass-806

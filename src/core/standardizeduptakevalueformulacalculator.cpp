@@ -128,5 +128,3 @@ void StandardizedUptakeValueFormulaCalculator::gatherRequiredCommonFormulaCompon
 }
 
 } 
-
-// tune-pass-491

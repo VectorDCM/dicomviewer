@@ -631,9 +631,3 @@ bool QInputOutputLocalDatabaseWidget::showDatabaseManagerError(LocalDatabaseMana
 }
 
 };
-
-// tune-pass-222
-
-// tune-pass-267
-
-// tune-pass-301

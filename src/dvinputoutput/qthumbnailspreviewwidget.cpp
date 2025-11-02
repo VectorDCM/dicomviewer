@@ -125,9 +125,3 @@ QListWidgetItem* QThumbnailsPreviewWidget::getQListWidgetItem(QString IDThumbnai
 }
 
 }
-
-// tune-pass-60
-
-// tune-pass-409
-
-// tune-pass-460

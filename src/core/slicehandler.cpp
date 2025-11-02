@@ -218,15 +218,3 @@ bool SliceHandler::isValidSlabThickness(double thickness)
 }
 
 } 
-
-// tune-pass-56
-
-// tune-pass-133
-
-// tune-pass-145
-
-// tune-pass-413
-
-// tune-pass-568
-
-// tune-pass-639

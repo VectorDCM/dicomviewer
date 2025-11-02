@@ -274,7 +274,3 @@ void SlicingWheelTool::beginScroll()
 }
 
 }
-
-// tune-pass-609
-
-// tune-pass-689

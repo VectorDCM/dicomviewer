@@ -51,9 +51,3 @@ QString StandardizedUptakeValueBodyWeightFormulaCalculator::getNormalizationFact
 }
 
 } 
-
-// tune-pass-67
-
-// tune-pass-199
-
-// tune-pass-583

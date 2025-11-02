@@ -1,4 +1,4 @@
-#include "volumepixeldatareaderitkgdcm.h"
+Ôªø#include "volumepixeldatareaderitkgdcm.h"
 
 #include "logging.h"
 #include "dicomtagreader.h"
@@ -40,8 +40,8 @@ int VolumePixelDataReaderITKGDCM::read(const QStringList &filenames)
 
     if (filenames.isEmpty())
     {
-        WARN_LOG("La llista de noms de fitxer per carregar Ès buida");
-        DEBUG_LOG("La llista de noms de fitxer per carregar Ès buida");
+        WARN_LOG("La llista de noms de fitxer per carregar √©s buida");
+        DEBUG_LOG("La llista de noms de fitxer per carregar √©s buida");
         errorCode = InvalidFileName;
     }
     else
@@ -85,9 +85,9 @@ int VolumePixelDataReaderITKGDCM::readMultipleFiles(const QStringList &filenames
     }
     catch (itk::ExceptionObject &e)
     {
-        WARN_LOG(QString("ExcepciÛ llegint els arxius del directori [%1] DescripciÛ: [%2]").arg(QFileInfo(filenames.at(0)).dir().path())
+        WARN_LOG(QString("Excepci√≥ llegint els arxius del directori [%1] Descripci√≥: [%2]").arg(QFileInfo(filenames.at(0)).dir().path())
                     .arg(e.GetDescription()));
-        DEBUG_LOG(QString("ExcepciÛ llegint els arxius del directori [%1] DescripciÛ: [%2]").arg(QFileInfo(filenames.at(0)).dir().path())
+        DEBUG_LOG(QString("Excepci√≥ llegint els arxius del directori [%1] Descripci√≥: [%2]").arg(QFileInfo(filenames.at(0)).dir().path())
                      .arg(e.GetDescription()));
         
         errorCode = identifyErrorMessage(QString(e.GetDescription()));
@@ -98,16 +98,16 @@ int VolumePixelDataReaderITKGDCM::readMultipleFiles(const QStringList &filenames
     }
     catch (gdcm::Exception &e)
     {
-        WARN_LOG(QString("ExcepciÛ llegint els arxius del directori [%1] DescripciÛ: [%2]")
+        WARN_LOG(QString("Excepci√≥ llegint els arxius del directori [%1] Descripci√≥: [%2]")
             .arg(QFileInfo(filenames.at(0)).dir().path()).arg(e.GetDescription()));
-        DEBUG_LOG(QString("ExcepciÛ llegint els arxius del directori [%1] DescripciÛ: [%2]")
+        DEBUG_LOG(QString("Excepci√≥ llegint els arxius del directori [%1] Descripci√≥: [%2]")
             .arg(QFileInfo(filenames.at(0)).dir().path()).arg(e.GetDescription()));
         errorCode = identifyErrorMessage(QString(e.GetDescription()));;
     }
     catch (...)
     {
-        WARN_LOG(QString("ExcepciÛ desconeguda llegint els arxius del directori [%1]").arg(QFileInfo(filenames.at(0)).dir().path()));
-        DEBUG_LOG(QString("ExcepciÛ desconeguda els arxius del directori [%1]").arg(QFileInfo(filenames.at(0)).dir().path()));
+        WARN_LOG(QString("Excepci√≥ desconeguda llegint els arxius del directori [%1]").arg(QFileInfo(filenames.at(0)).dir().path()));
+        DEBUG_LOG(QString("Excepci√≥ desconeguda els arxius del directori [%1]").arg(QFileInfo(filenames.at(0)).dir().path()));
         errorCode = UnknownError;
     }
 
@@ -153,8 +153,8 @@ int VolumePixelDataReaderITKGDCM::readSingleFile(const QString &fileName)
     }
     catch (itk::ExceptionObject &e)
     {
-        WARN_LOG(QString("ExcepciÛ llegint l'arxiu [%1] DescripciÛ: [%2]").arg(fileName).arg(e.GetDescription()));
-        DEBUG_LOG(QString("ExcepciÛ llegint l'arxiu [%1] DescripciÛ: [%2]").arg(fileName).arg(e.GetDescription()));
+        WARN_LOG(QString("Excepci√≥ llegint l'arxiu [%1] Descripci√≥: [%2]").arg(fileName).arg(e.GetDescription()));
+        DEBUG_LOG(QString("Excepci√≥ llegint l'arxiu [%1] Descripci√≥: [%2]").arg(fileName).arg(e.GetDescription()));
         
         errorCode = identifyErrorMessage(QString(e.GetDescription()));
     }
@@ -164,14 +164,14 @@ int VolumePixelDataReaderITKGDCM::readSingleFile(const QString &fileName)
     }
     catch (gdcm::Exception &e)
     {
-        WARN_LOG(QString("ExcepciÛ llegint l'arxiu [%1] DescripciÛ: [%2]").arg(fileName).arg(e.GetDescription()));
-        DEBUG_LOG(QString("ExcepciÛ llegint l'arxiu [%1] DescripciÛ: [%2]").arg(fileName).arg(e.GetDescription()));
+        WARN_LOG(QString("Excepci√≥ llegint l'arxiu [%1] Descripci√≥: [%2]").arg(fileName).arg(e.GetDescription()));
+        DEBUG_LOG(QString("Excepci√≥ llegint l'arxiu [%1] Descripci√≥: [%2]").arg(fileName).arg(e.GetDescription()));
         errorCode = identifyErrorMessage(QString(e.GetDescription()));;
     }
     catch (...)
     {
-        WARN_LOG(QString("ExcepciÛ desconeguda llegint l'arxiu [%1]").arg(fileName));
-        DEBUG_LOG(QString("ExcepciÛ desconeguda llegint l'arxiu [%1]").arg(fileName));
+        WARN_LOG(QString("Excepci√≥ desconeguda llegint l'arxiu [%1]").arg(fileName));
+        DEBUG_LOG(QString("Excepci√≥ desconeguda llegint l'arxiu [%1]").arg(fileName));
         errorCode = UnknownError;
     }
 
@@ -228,9 +228,9 @@ void VolumePixelDataReaderITKGDCM::readDifferentSizeImagesIntoOneVolume(const QS
         }
         catch (itk::ExceptionObject &e)
         {
-            WARN_LOG(QString("ExcepciÛ llegint els arxius del directori [%1] DescripciÛ: [%2]").arg(QFileInfo(filenames.at(0)).dir().path())
+            WARN_LOG(QString("Excepci√≥ llegint els arxius del directori [%1] Descripci√≥: [%2]").arg(QFileInfo(filenames.at(0)).dir().path())
                         .arg(e.GetDescription()));
-            DEBUG_LOG(QString("ExcepciÛ llegint els arxius del directori [%1] DescripciÛ: [%2]").arg(QFileInfo(filenames.at(0)).dir().path())
+            DEBUG_LOG(QString("Excepci√≥ llegint els arxius del directori [%1] Descripci√≥: [%2]").arg(QFileInfo(filenames.at(0)).dir().path())
                          .arg(e.GetDescription()));
 
             
@@ -242,16 +242,16 @@ void VolumePixelDataReaderITKGDCM::readDifferentSizeImagesIntoOneVolume(const QS
         }
         catch (gdcm::Exception &e)
         {
-            WARN_LOG(QString("ExcepciÛ llegint els arxius del directori [%1] DescripciÛ: [%2]")
+            WARN_LOG(QString("Excepci√≥ llegint els arxius del directori [%1] Descripci√≥: [%2]")
                 .arg(QFileInfo(filenames.at(0)).dir().path()).arg(e.GetDescription()));
-            DEBUG_LOG(QString("ExcepciÛ llegint els arxius del directori [%1] DescripciÛ: [%2]")
+            DEBUG_LOG(QString("Excepci√≥ llegint els arxius del directori [%1] Descripci√≥: [%2]")
                 .arg(QFileInfo(filenames.at(0)).dir().path()).arg(e.GetDescription()));
             errorCode = identifyErrorMessage(QString(e.GetDescription()));;
         }
         catch (...)
         {
-            WARN_LOG(QString("ExcepciÛ desconeguda llegint els arxius del directori [%1]").arg(QFileInfo(filenames.at(0)).dir().path()));
-            DEBUG_LOG(QString("ExcepciÛ desconeguda els arxius del directori [%1]").arg(QFileInfo(filenames.at(0)).dir().path()));
+            WARN_LOG(QString("Excepci√≥ desconeguda llegint els arxius del directori [%1]").arg(QFileInfo(filenames.at(0)).dir().path()));
+            DEBUG_LOG(QString("Excepci√≥ desconeguda els arxius del directori [%1]").arg(QFileInfo(filenames.at(0)).dir().path()));
             errorCode = UnknownError;
         }
         
@@ -319,20 +319,20 @@ void VolumePixelDataReaderITKGDCM::checkZeroSpacingException()
 
         if (spacing[0] == 0.0 || spacing[1] == 0.0)
         {
-            WARN_LOG(QString("x o y spacing Ès 0; [x,y] = [%1,%2]. Donem el volum per v‡lid igualment.").arg(spacing[0]).arg(spacing[1]));
-            DEBUG_LOG(QString("x o y spacing Ès 0; [x,y] = [%1,%2]. Donem el volum per v‡lid igualment.").arg(spacing[0]).arg(spacing[1]));
+            WARN_LOG(QString("x o y spacing √©s 0; [x,y] = [%1,%2]. Donem el volum per v√†lid igualment.").arg(spacing[0]).arg(spacing[1]));
+            DEBUG_LOG(QString("x o y spacing √©s 0; [x,y] = [%1,%2]. Donem el volum per v√†lid igualment.").arg(spacing[0]).arg(spacing[1]));
         }
         else if (spacing[2] == 0.0)
         {
-            WARN_LOG("El z-spacing de les dades llegides Ès 0. Possiblement la informaciÛ corresponent (SliceThikness/SpacingBetweenSlices) estigui dins "
-                     "de seq¸Ëncies privades. Donem el volum per v‡lid igualment.");
-            DEBUG_LOG("El z-spacing de les dades llegides Ès 0. Possiblement la informaciÛ corresponent (SliceThikness/SpacingBetweenSlices) estigui dins "
-                     "de seq¸Ëncies privades. Donem el volum per v‡lid igualment.");
+            WARN_LOG("El z-spacing de les dades llegides √©s 0. Possiblement la informaci√≥ corresponent (SliceThikness/SpacingBetweenSlices) estigui dins "
+                     "de seq√º√®ncies privades. Donem el volum per v√†lid igualment.");
+            DEBUG_LOG("El z-spacing de les dades llegides √©s 0. Possiblement la informaci√≥ corresponent (SliceThikness/SpacingBetweenSlices) estigui dins "
+                     "de seq√º√®ncies privades. Donem el volum per v√†lid igualment.");
         }
     }
     else
     {
-        DEBUG_LOG("No s'han assignat les dades vtk! No podem fer cap comprovaciÛ.");
+        DEBUG_LOG("No s'han assignat les dades vtk! No podem fer cap comprovaci√≥.");
     }
 }
 
@@ -342,16 +342,3 @@ void VolumePixelDataReaderITKGDCM::slotProgress()
 }
 
 }
-
-// tune-pass-114
-
-
-
-// FUNC_START history_func_13
-int historyFunc13(int value)
-{
-    return value + 13;
-}
-// FUNC_END history_func_13
-
-// tune-pass-594

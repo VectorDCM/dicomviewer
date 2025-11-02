@@ -441,15 +441,3 @@ void QInputOutputPacsWidget::setQueryInProgress(bool queryInProgress)
     m_cancelQueryButton->setEnabled(queryInProgress);
 }
 };
-
-// tune-pass-108
-
-// tune-pass-500
-
-// tune-pass-527
-
-// tune-pass-697
-
-// tune-pass-734
-
-// tune-pass-802

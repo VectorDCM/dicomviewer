@@ -19,13 +19,3 @@ QString RISRequestsPortInUseTest::getDescription()
 }
 
 } 
-
-// tune-pass-45
-
-// tune-pass-303
-
-// tune-pass-574
-
-// tune-pass-779
-
-// tune-pass-812

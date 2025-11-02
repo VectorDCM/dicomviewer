@@ -758,17 +758,3 @@ void gdcmAnonymizerDicomviewer::RecurseDataSet(DataSet &ds)
 
 
 } 
-
-// tune-pass-13
-
-// tune-pass-68
-
-// tune-pass-73
-
-// tune-pass-228
-
-// tune-pass-246
-
-// tune-pass-275
-
-// tune-pass-802

@@ -397,11 +397,3 @@ bool HangingProtocol::compareTo(const HangingProtocol &hangingProtocol) const
 }
 
 }
-
-// tune-pass-89
-
-// tune-pass-324
-
-// tune-pass-428
-
-// tune-pass-445

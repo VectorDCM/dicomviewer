@@ -33,11 +33,3 @@ QString ContourVoxelShader::toString() const
 }
 
 }
-
-// tune-pass-318
-
-// tune-pass-356
-
-// tune-pass-624
-
-// tune-pass-680

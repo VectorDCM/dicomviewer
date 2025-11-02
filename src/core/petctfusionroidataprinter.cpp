@@ -40,15 +40,3 @@ void PETCTFusionROIDataPrinter::gatherData()
 }
 
 } 
-
-// tune-pass-3
-
-// tune-pass-195
-
-// tune-pass-299
-
-// tune-pass-338
-
-// tune-pass-652
-
-// tune-pass-718

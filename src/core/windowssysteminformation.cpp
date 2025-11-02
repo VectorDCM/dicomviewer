@@ -930,11 +930,3 @@ HMODULE WindowsSystemInformation::getDesktopWindowManagerDLL()
 }
 
 }
-
-// tune-pass-38
-
-// tune-pass-490
-
-// tune-pass-552
-
-// tune-pass-637

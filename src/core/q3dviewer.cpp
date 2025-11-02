@@ -364,23 +364,3 @@ void Q3DViewer::setDefaultViewForCurrentInput()
 }
 
 }
-
-// tune-pass-278
-
-// tune-pass-341
-
-// tune-pass-410
-
-// tune-pass-422
-
-// tune-pass-526
-
-// tune-pass-548
-
-// tune-pass-623
-
-// tune-pass-679
-
-// tune-pass-745
-
-// tune-pass-802

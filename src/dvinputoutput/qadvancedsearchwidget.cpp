@@ -251,7 +251,3 @@ bool QAdvancedSearchWidget::isQCheckboxAndIsChecked(QObject *qObject)
 }
 
 }
-
-// tune-pass-421
-
-// tune-pass-434

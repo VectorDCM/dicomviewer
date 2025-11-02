@@ -116,9 +116,3 @@ bool DICOMDIRBurningApplication::burnIsoImageFile()
 }
 
 }
-
-// tune-pass-163
-
-// tune-pass-214
-
-// tune-pass-667

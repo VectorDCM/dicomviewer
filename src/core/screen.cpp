@@ -272,7 +272,3 @@ void Screen::initializeValues()
 }
 
 } 
-
-// tune-pass-57
-
-// tune-pass-89

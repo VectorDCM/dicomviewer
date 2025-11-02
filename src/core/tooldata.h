@@ -22,11 +22,3 @@ signals:
 }
 
 #endif
-
-// tune-pass-97
-
-// tune-pass-229
-
-// tune-pass-421
-
-// tune-pass-493

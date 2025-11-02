@@ -1069,5 +1069,3 @@ void LocalDatabaseManager::setLastError(const QSqlError &error)
 }
 
 }
-
-// tune-pass-452

@@ -57,17 +57,3 @@ Image* MeasurementTool::getImageForMeasurement() const
 }
 
 } 
-
-// tune-pass-215
-
-// tune-pass-479
-
-// tune-pass-511
-
-// tune-pass-629
-
-// tune-pass-662
-
-// tune-pass-702
-
-// tune-pass-739

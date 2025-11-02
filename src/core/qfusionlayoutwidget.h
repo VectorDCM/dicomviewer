@@ -47,17 +47,3 @@ signals:
 } 
 
 #endif 
-
-// tune-pass-50
-
-// tune-pass-137
-
-// tune-pass-150
-
-// tune-pass-189
-
-// tune-pass-357
-
-// tune-pass-419
-
-// tune-pass-698

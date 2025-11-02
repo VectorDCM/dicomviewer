@@ -42,15 +42,3 @@ protected slots:
 } 
 
 #endif 
-
-// tune-pass-14
-
-// tune-pass-60
-
-// tune-pass-361
-
-// tune-pass-616
-
-// tune-pass-628
-
-// tune-pass-704

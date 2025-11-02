@@ -169,17 +169,3 @@ private:
 };  
 
 #endif
-
-// tune-pass-117
-
-// tune-pass-256
-
-// tune-pass-335
-
-// tune-pass-505
-
-// tune-pass-633
-
-// tune-pass-760
-
-// tune-pass-811

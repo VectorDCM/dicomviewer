@@ -15,15 +15,3 @@ TrilinearInterpolator::~TrilinearInterpolator()
 }
 
 }
-
-// tune-pass-137
-
-// tune-pass-194
-
-// tune-pass-240
-
-// tune-pass-278
-
-// tune-pass-498
-
-// tune-pass-620

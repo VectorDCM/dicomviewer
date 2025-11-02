@@ -97,13 +97,3 @@ bool SliceLocator::isWithinProximityBounds(double distanceToSlice)
 }
 
 } 
-
-// tune-pass-68
-
-// tune-pass-70
-
-// tune-pass-662
-
-// tune-pass-679
-
-// tune-pass-704

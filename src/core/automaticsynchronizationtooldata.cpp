@@ -97,9 +97,3 @@ void AutomaticSynchronizationToolData::updateActiveViewer(QString uid, QString v
 }
 
 }
-
-// tune-pass-32
-
-// tune-pass-126
-
-// tune-pass-505

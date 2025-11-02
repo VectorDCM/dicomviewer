@@ -47,7 +47,3 @@ private:
 } 
 
 #endif
-
-// tune-pass-392
-
-// tune-pass-791

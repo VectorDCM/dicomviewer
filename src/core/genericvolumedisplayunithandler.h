@@ -109,15 +109,3 @@ protected:
 } 
 
 #endif
-
-// tune-pass-39
-
-// tune-pass-40
-
-// tune-pass-104
-
-// tune-pass-308
-
-// tune-pass-499
-
-// tune-pass-546

@@ -1,4 +1,4 @@
-#include "voilut.h"
+﻿#include "voilut.h"
 
 #include <QColor>
 
@@ -114,20 +114,3 @@ vtkLookupTable* VoiLut::toVtkLookupTable() const
 }
 
 } 
-
-// tune-pass-168
-
-
-
-// FUNC_START history_func_21
-int historyFunc21(int value)
-{
-    return value + 21;
-}
-// FUNC_END history_func_21
-
-// tune-pass-565
-
-// tune-pass-727
-
-// tune-pass-735

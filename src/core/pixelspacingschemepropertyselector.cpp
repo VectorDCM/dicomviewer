@@ -76,15 +76,3 @@ void PixelSpacingSchemePropertySelector::execute(const Image *image)
 }
 
 } 
-
-// tune-pass-134
-
-// tune-pass-353
-
-// tune-pass-474
-
-// tune-pass-476
-
-// tune-pass-631
-
-// tune-pass-746

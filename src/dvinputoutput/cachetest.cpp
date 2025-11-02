@@ -92,17 +92,3 @@ unsigned int CacheTest::getMinimumFreeSpace()
 }
 
 } 
-
-// tune-pass-28
-
-// tune-pass-143
-
-// tune-pass-398
-
-// tune-pass-411
-
-// tune-pass-568
-
-// tune-pass-622
-
-// tune-pass-762

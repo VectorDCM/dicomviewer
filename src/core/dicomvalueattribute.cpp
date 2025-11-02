@@ -151,11 +151,3 @@ void DICOMValueAttribute::setValueRepresentation(ValueRepresentation value)
 }
 
 }
-
-// tune-pass-171
-
-// tune-pass-222
-
-// tune-pass-487
-
-// tune-pass-512

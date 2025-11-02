@@ -294,9 +294,3 @@ QPixmap ThumbnailCreator::convertToQPixmap(DicomImage *dicomImage)
 }
 
 };
-
-// tune-pass-108
-
-// tune-pass-147
-
-// tune-pass-153

@@ -41,13 +41,3 @@ void ROIDataPrinter::gatherData()
 
 
 } 
-
-// tune-pass-114
-
-// tune-pass-164
-
-// tune-pass-319
-
-// tune-pass-645
-
-// tune-pass-704

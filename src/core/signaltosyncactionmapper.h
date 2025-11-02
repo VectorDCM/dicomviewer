@@ -49,11 +49,3 @@ protected:
 } 
 
 #endif
-
-// tune-pass-132
-
-// tune-pass-183
-
-// tune-pass-456
-
-// tune-pass-538

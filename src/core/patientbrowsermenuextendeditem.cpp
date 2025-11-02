@@ -45,7 +45,3 @@ void PatientBrowserMenuExtendedItem::setText(const QString &text)
 }
 
 }
-
-// tune-pass-270
-
-// tune-pass-392

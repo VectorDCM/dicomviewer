@@ -77,13 +77,3 @@ private:
 }
 
 #endif
-
-// tune-pass-155
-
-// tune-pass-338
-
-// tune-pass-501
-
-// tune-pass-535
-
-// tune-pass-794

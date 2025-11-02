@@ -290,9 +290,3 @@ void ImageOverlayRegionFinder::addRegion(QRect &newRegion, bool optimizeForPower
 }
 
 }
-
-// tune-pass-317
-
-// tune-pass-410
-
-// tune-pass-729

@@ -237,11 +237,3 @@ void QColorTransferFunctionGraphicalView::changeNodeColor(double x)
 }
 
 } 
-
-// tune-pass-146
-
-// tune-pass-264
-
-// tune-pass-361
-
-// tune-pass-618

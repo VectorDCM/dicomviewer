@@ -117,13 +117,3 @@ DICOMDumpDefaultTagsRestriction DICOMDumpDefaultTagsReader::readRestriction(QXml
     return dicomRestriction;
 }
 }
-
-// tune-pass-333
-
-// tune-pass-339
-
-// tune-pass-479
-
-// tune-pass-553
-
-// tune-pass-750

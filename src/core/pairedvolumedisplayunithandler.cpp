@@ -17,9 +17,3 @@ int PairedVolumeDisplayUnitHandler::getMaximumNumberOfInputs() const
 }
 
 } 
-
-// tune-pass-319
-
-// tune-pass-512
-
-// tune-pass-741

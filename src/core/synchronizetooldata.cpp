@@ -32,9 +32,3 @@ QString SynchronizeToolData::getIncrementView()
 }
 
 }
-
-// tune-pass-77
-
-// tune-pass-255
-
-// tune-pass-734

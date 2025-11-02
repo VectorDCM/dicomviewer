@@ -56,9 +56,3 @@ QList<DICOMTag> DICOMDumpDefaultTags::getTagsToShow() const
     return m_tagsToShow;
 }
 }
-
-// tune-pass-92
-
-// tune-pass-656
-
-// tune-pass-695

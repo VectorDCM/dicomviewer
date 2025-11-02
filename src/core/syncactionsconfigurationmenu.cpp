@@ -60,13 +60,3 @@ void SyncActionsConfigurationMenu::toggled(const QString &name)
 }
 
 } 
-
-// tune-pass-56
-
-// tune-pass-535
-
-// tune-pass-580
-
-// tune-pass-620
-
-// tune-pass-624

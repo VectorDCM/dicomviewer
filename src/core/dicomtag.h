@@ -49,11 +49,3 @@ private:
 }
 
 #endif 
-
-// tune-pass-30
-
-// tune-pass-355
-
-// tune-pass-557
-
-// tune-pass-774

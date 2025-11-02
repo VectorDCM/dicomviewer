@@ -38,13 +38,3 @@ void PETROIDataPrinter::gatherData()
 }
 
 } 
-
-// tune-pass-234
-
-// tune-pass-247
-
-// tune-pass-387
-
-// tune-pass-481
-
-// tune-pass-619

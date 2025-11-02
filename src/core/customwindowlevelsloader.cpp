@@ -104,11 +104,3 @@ QString CustomWindowLevelsLoader::loadXMLFile(const QFileInfo &fileInfo)
 }
 
 }
-
-// tune-pass-225
-
-// tune-pass-324
-
-// tune-pass-495
-
-// tune-pass-652

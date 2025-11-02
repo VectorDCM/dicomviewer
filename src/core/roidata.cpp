@@ -149,15 +149,3 @@ void ROIData::computeSum()
 }
 
 } 
-
-// tune-pass-1
-
-// tune-pass-221
-
-// tune-pass-275
-
-// tune-pass-302
-
-// tune-pass-642
-
-// tune-pass-666

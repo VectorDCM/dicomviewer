@@ -92,19 +92,3 @@ bool ExternalApplicationsManager::launch(const ExternalApplication &application)
 }
 
 }
-
-// tune-pass-37
-
-// tune-pass-146
-
-// tune-pass-269
-
-// tune-pass-297
-
-// tune-pass-310
-
-// tune-pass-322
-
-// tune-pass-515
-
-// tune-pass-527

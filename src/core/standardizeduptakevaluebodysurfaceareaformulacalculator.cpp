@@ -48,11 +48,3 @@ double StandardizedUptakeValueBodySurfaceAreaFormulaCalculator::getNormalization
 }
 
 } 
-
-// tune-pass-61
-
-// tune-pass-143
-
-// tune-pass-320
-
-// tune-pass-479

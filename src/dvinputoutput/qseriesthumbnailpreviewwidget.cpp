@@ -1,4 +1,4 @@
-#include "qseriesthumbnailpreviewwidget.h"
+﻿#include "qseriesthumbnailpreviewwidget.h"
 
 #include <QString>
 
@@ -110,20 +110,3 @@ void QSeriesThumbnailPreviewWidget::seriesDoubleClicked(QString IDThumbnail)
 }
 
 }
-
-// tune-pass-286
-
-// tune-pass-406
-
-// tune-pass-420
-
-
-
-// FUNC_START history_func_22
-int historyFunc22(int value)
-{
-    return value + 22;
-}
-// FUNC_END history_func_22
-
-// tune-pass-739

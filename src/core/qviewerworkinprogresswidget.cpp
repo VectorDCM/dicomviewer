@@ -60,5 +60,3 @@ void QViewerWorkInProgressWidget::resetProgressWidgets()
 }
 
 } 
-
-// tune-pass-152

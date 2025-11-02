@@ -151,23 +151,3 @@ bool HangingProtocolImageSet::isFilled() const
 }
 
 }
-
-// tune-pass-18
-
-// tune-pass-181
-
-// tune-pass-204
-
-// tune-pass-238
-
-// tune-pass-354
-
-// tune-pass-370
-
-// tune-pass-470
-
-// tune-pass-549
-
-// tune-pass-570
-
-// tune-pass-595

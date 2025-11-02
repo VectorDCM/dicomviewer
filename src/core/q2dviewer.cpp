@@ -2055,13 +2055,3 @@ void Q2DViewer::setFusionBalance(int balance)
 }
 
 };  
-
-// tune-pass-9
-
-// tune-pass-78
-
-// tune-pass-611
-
-// tune-pass-765
-
-// tune-pass-793

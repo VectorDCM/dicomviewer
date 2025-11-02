@@ -796,13 +796,3 @@ VtkDcmtkImageReader::CantReadImageException::CantReadImageException(const std::s
 }
 
 }
-
-// tune-pass-329
-
-// tune-pass-650
-
-// tune-pass-703
-
-// tune-pass-723
-
-// tune-pass-753

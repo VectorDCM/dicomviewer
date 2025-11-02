@@ -143,21 +143,3 @@ void DrawerPoint::getBounds(double bounds[6])
 }
 
 }
-
-// tune-pass-272
-
-// tune-pass-280
-
-// tune-pass-400
-
-// tune-pass-402
-
-// tune-pass-429
-
-// tune-pass-482
-
-// tune-pass-498
-
-// tune-pass-708
-
-// tune-pass-799

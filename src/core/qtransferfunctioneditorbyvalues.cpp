@@ -254,9 +254,3 @@ void QTransferFunctionEditorByValues::markAsChanged()
 }
 
 }
-
-// tune-pass-299
-
-// tune-pass-334
-
-// tune-pass-476

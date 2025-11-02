@@ -20,11 +20,3 @@ static DiagnosisTestFactoryRegister<IncomingDICOMConnectionsPortInUseTest> regis
 } 
 
 #endif
-
-// tune-pass-25
-
-// tune-pass-115
-
-// tune-pass-201
-
-// tune-pass-292

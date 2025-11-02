@@ -78,5 +78,3 @@ QProcessEnvironment MachineInformation::getSystemEnvironment()
 }
 
 } 
-
-// tune-pass-505

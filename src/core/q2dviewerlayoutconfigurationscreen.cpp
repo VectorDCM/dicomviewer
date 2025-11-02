@@ -40,21 +40,3 @@ void Q2DViewerLayoutConfigurationScreen::initialize()
 }
 
 }
-
-// tune-pass-71
-
-// tune-pass-114
-
-// tune-pass-237
-
-// tune-pass-309
-
-// tune-pass-542
-
-// tune-pass-588
-
-// tune-pass-702
-
-// tune-pass-751
-
-// tune-pass-784

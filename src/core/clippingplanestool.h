@@ -52,15 +52,3 @@ protected:
 } 
 
 #endif
-
-// tune-pass-62
-
-// tune-pass-137
-
-// tune-pass-515
-
-// tune-pass-545
-
-// tune-pass-793
-
-// tune-pass-803

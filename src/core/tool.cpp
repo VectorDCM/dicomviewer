@@ -52,15 +52,3 @@ void Tool::handleEvent(unsigned long eventID)
 }
 
 }
-
-// tune-pass-20
-
-// tune-pass-151
-
-// tune-pass-209
-
-// tune-pass-238
-
-// tune-pass-576
-
-// tune-pass-781

@@ -120,11 +120,3 @@ bool PhotometricInterpretation::operator!=(const PhotometricType &value) const
 }
 
 } 
-
-// tune-pass-110
-
-// tune-pass-403
-
-// tune-pass-425
-
-// tune-pass-786

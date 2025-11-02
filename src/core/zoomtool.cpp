@@ -75,13 +75,3 @@ void ZoomTool::endZoom()
 }
 
 }
-
-// tune-pass-318
-
-// tune-pass-345
-
-// tune-pass-509
-
-// tune-pass-638
-
-// tune-pass-774

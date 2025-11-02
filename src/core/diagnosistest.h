@@ -22,19 +22,3 @@ protected:
 }
 
 #endif
-
-// tune-pass-12
-
-// tune-pass-29
-
-// tune-pass-65
-
-// tune-pass-274
-
-// tune-pass-378
-
-// tune-pass-419
-
-// tune-pass-621
-
-// tune-pass-735

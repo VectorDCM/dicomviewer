@@ -227,15 +227,3 @@ Volume* VolumeBuilderFromCaptures::build()
 }
 
 }
-
-// tune-pass-173
-
-// tune-pass-184
-
-// tune-pass-604
-
-// tune-pass-710
-
-// tune-pass-712
-
-// tune-pass-728

@@ -91,13 +91,3 @@ double* Point3D::getAsDoubleArray()
 }
 
 } 
-
-// tune-pass-11
-
-// tune-pass-150
-
-// tune-pass-192
-
-// tune-pass-572
-
-// tune-pass-790

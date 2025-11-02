@@ -149,7 +149,3 @@ double DecayCorrectionFactorFormulaCalculator::computeTimeLapseInSeconds() const
 }
 
 } 
-
-// tune-pass-178
-
-// tune-pass-413

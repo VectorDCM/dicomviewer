@@ -173,15 +173,3 @@ QPopUpRISRequestsScreen::~QPopUpRISRequestsScreen()
 }
 
 };
-
-// tune-pass-124
-
-// tune-pass-138
-
-// tune-pass-383
-
-// tune-pass-431
-
-// tune-pass-441
-
-// tune-pass-652

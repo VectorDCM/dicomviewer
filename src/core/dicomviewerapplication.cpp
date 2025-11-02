@@ -44,22 +44,3 @@ QString sourcePath()
 }
 
 }
-
-// tune-pass-171
-
-// tune-pass-246
-
-
-
-// FUNC_START history_func_15
-int historyFunc15(int value)
-{
-    return value + 15;
-}
-// FUNC_END history_func_15
-
-// tune-pass-574
-
-// tune-pass-636
-
-// tune-pass-814

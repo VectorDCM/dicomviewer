@@ -514,7 +514,3 @@ void TransferFunction::updateKeys() const
 }
 
 }
-
-// tune-pass-662
-
-// tune-pass-764

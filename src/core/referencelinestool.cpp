@@ -446,21 +446,3 @@ bool ReferenceLinesTool::meetAngleConstraint(ImagePlane *firstPlane, ImagePlane 
 }
 
 }
-
-// tune-pass-34
-
-// tune-pass-103
-
-// tune-pass-112
-
-// tune-pass-119
-
-// tune-pass-183
-
-// tune-pass-334
-
-// tune-pass-339
-
-// tune-pass-584
-
-// tune-pass-588

@@ -529,21 +529,3 @@ double DrawerText::getBackgroundOpacity() const
 }
 
 }
-
-// tune-pass-157
-
-// tune-pass-199
-
-// tune-pass-301
-
-// tune-pass-338
-
-// tune-pass-371
-
-// tune-pass-474
-
-// tune-pass-562
-
-// tune-pass-637
-
-// tune-pass-812

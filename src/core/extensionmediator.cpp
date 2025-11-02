@@ -23,15 +23,3 @@ DicomEntityFlags ExtensionMediator::getSupportedDicomEntities() const
 }
 
 };
-
-// tune-pass-90
-
-// tune-pass-417
-
-// tune-pass-452
-
-// tune-pass-531
-
-// tune-pass-579
-
-// tune-pass-781

@@ -29,17 +29,3 @@ private:
 };
 
 #endif
-
-// tune-pass-80
-
-// tune-pass-209
-
-// tune-pass-463
-
-// tune-pass-533
-
-// tune-pass-703
-
-// tune-pass-727
-
-// tune-pass-747

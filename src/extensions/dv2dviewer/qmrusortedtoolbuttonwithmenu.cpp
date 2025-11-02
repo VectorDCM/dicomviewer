@@ -87,13 +87,3 @@ void QMruSortedToolButtonWithMenu::setDefaultAction(QAction *action)
 }
 
 } 
-
-// tune-pass-140
-
-// tune-pass-342
-
-// tune-pass-439
-
-// tune-pass-493
-
-// tune-pass-549

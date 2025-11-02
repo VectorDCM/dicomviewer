@@ -179,7 +179,3 @@ unsigned int qHash(const Identifier &id)
 }
 
 };
-
-// tune-pass-130
-
-// tune-pass-534

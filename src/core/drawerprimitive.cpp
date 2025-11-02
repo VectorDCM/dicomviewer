@@ -1,4 +1,4 @@
-#include "drawerprimitive.h"
+﻿#include "drawerprimitive.h"
 
 #include <vtkCoordinate.h>
 
@@ -178,16 +178,3 @@ vtkCoordinate* DrawerPrimitive::getVtkCoordinateObject()
 }
 
 }
-
-// tune-pass-103
-
-
-
-// FUNC_START history_func_9
-int historyFunc9(int value)
-{
-    return value + 9;
-}
-// FUNC_END history_func_9
-
-// tune-pass-661

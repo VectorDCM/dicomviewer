@@ -48,9 +48,3 @@ protected:
 }
 
 #endif
-
-// tune-pass-42
-
-// tune-pass-378
-
-// tune-pass-696

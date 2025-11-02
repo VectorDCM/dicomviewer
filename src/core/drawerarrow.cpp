@@ -187,21 +187,3 @@ void DrawerArrow::updateVtkActorProperties()
 }
 
 } 
-
-// tune-pass-153
-
-// tune-pass-180
-
-// tune-pass-331
-
-// tune-pass-359
-
-// tune-pass-423
-
-// tune-pass-450
-
-// tune-pass-469
-
-// tune-pass-706
-
-// tune-pass-743

@@ -239,11 +239,3 @@ protected:
 #endif
 
 #endif
-
-// tune-pass-95
-
-// tune-pass-100
-
-// tune-pass-130
-
-// tune-pass-286

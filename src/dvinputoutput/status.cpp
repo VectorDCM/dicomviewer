@@ -44,7 +44,3 @@ Status Status::setStatus(QString desc, bool ok, int numError)
 }
 
 };
-
-// tune-pass-281
-
-// tune-pass-359

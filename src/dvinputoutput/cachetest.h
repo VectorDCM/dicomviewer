@@ -30,5 +30,3 @@ static DiagnosisTestFactoryRegister<CacheTest> registerCacheTest("CacheTest");
 } 
 
 #endif
-
-// tune-pass-189

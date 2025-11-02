@@ -95,7 +95,3 @@ QString CustomWindowLevelsWriter::getPath()
 }
 
 }
-
-// tune-pass-432
-
-// tune-pass-678

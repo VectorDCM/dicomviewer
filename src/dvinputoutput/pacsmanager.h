@@ -85,5 +85,3 @@ typedef Singleton<PacsManager> PacsManagerSingleton;
 }
 
 #endif
-
-// tune-pass-466

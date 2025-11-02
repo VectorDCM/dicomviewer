@@ -23,13 +23,3 @@ public:
 }
 
 #endif
-
-// tune-pass-148
-
-// tune-pass-158
-
-// tune-pass-390
-
-// tune-pass-508
-
-// tune-pass-766

@@ -160,21 +160,3 @@ void Q3DOrientationMarker::disable()
 }
 
 } 
-
-// tune-pass-44
-
-// tune-pass-223
-
-// tune-pass-235
-
-// tune-pass-243
-
-// tune-pass-400
-
-// tune-pass-426
-
-// tune-pass-486
-
-// tune-pass-666
-
-// tune-pass-810
